@@ -1,0 +1,1655 @@
+/* ORIGINAL FILE css/style-01.css */
+
+:root {--green:#9C485C;--accent:#FFCED8;--deep:#493C3D;--sage:#FFDDDD;--cream:#FFF4DE;--ceramic:#FFE8C4;--white:#fff;--ink:#342D2D;--muted:#6E6262;--shadow:0 0 0.5px rgba(65,35,40,.12),0 2px 8px rgba(65,35,40,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);font-family:'Inter','Noto Sans JP',sans-serif;letter-spacing:-.01em;color:var(--ink)}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #9C485C;outline-offset:3px}header{height:82px;background:var(--white);box-shadow:0 1px 3px rgba(0,0,0,.1),0 2px 2px rgba(0,0,0,.06),0 0 2px rgba(0,0,0,.07);position:relative;z-index:3}.nav{max-width:1180px;padding:0 32px;margin:auto;height:100%;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:12px;color:var(--deep);font-size:22px;font-weight:900;letter-spacing:-.06em}.logo-mark{display:grid;place-items:center;width:43px;height:43px;border:2px solid var(--green);border-radius:50%;background:var(--accent);font-size:20px;color:var(--green)}.nav-right{display:flex;align-items:center;gap:24px}.nav-label{font-size:13px;color:var(--deep);font-weight:700}.language{border:1px solid var(--deep);border-radius:50px;padding:9px 17px;background:white;color:var(--deep);font-size:12px;font-weight:700}.topnote{background:var(--ceramic);color:var(--deep);padding:13px 24px;text-align:center;font-size:12px;font-weight:600;letter-spacing:.05em}.hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}.hero-copy{display:flex;justify-content:center;align-items:center;padding:76px 60px}.copy-inner{max-width:485px;width:100%}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.16em;margin-bottom:22px}.hero h1{font-size:clamp(64px,7vw,110px);font-weight:900;color:var(--green);line-height:1.12;letter-spacing:-.085em;margin:0}.romaji{font-size:13px;font-weight:800;letter-spacing:.34em;color:#9C485C;margin:9px 0 33px}.hero h2{font-size:clamp(26px,2.65vw,39px);font-weight:800;line-height:1.5;margin:0 0 18px;letter-spacing:-.045em}.hero h2 em{font-style:normal;color:var(--green)}.description{font-size:15px;line-height:2;color:#6E6262;margin:0 0 30px}.cta{border:1px solid var(--accent);background:var(--accent);border-radius:50px;color:var(--deep);min-height:54px;padding:15px 30px;font-size:15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:26px;transition:transform .2s ease,background .2s ease}.cta:hover{background:#F6B5C4}.cta:active,.outline:active,.group:active{transform:scale(.95)}.hero-visual{background:var(--sage);display:grid;place-items:center;padding:48px;position:relative;overflow:hidden}.illustration{width:min(100%,510px);aspect-ratio:1/1;position:relative;display:grid;place-items:center}.circle{position:absolute;inset:5%;border-radius:50%;background:#FFF4DE;box-shadow:inset 0 0 0 2px rgba(0,98,65,.07)}.city-map{width:80%;height:78%;position:relative;z-index:1;background:#fff;border-radius:18px;transform:rotate(-8deg);box-shadow:0 0 1px rgba(0,0,0,.16),0 18px 32px rgba(30,57,50,.12);overflow:hidden;border:9px solid white}.city-map svg{display:block;width:100%;height:100%}.map-tag{position:absolute;z-index:2;box-shadow:var(--shadow);background:#fff;border-radius:12px;padding:12px 15px;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--deep);font-size:12px}.map-tag span{background:var(--sage);border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-size:17px}.tag-one{top:13%;right:-1%;transform:rotate(4deg)}.tag-two{bottom:17%;left:-3%;transform:rotate(3deg)}.circle-pin{position:absolute;right:8%;bottom:10%;z-index:2;width:54px;height:54px;border-radius:50%;background:var(--accent);color:var(--deep);display:grid;place-items:center;font-size:26px;box-shadow:0 0 6px rgba(0,0,0,.24),0 8px 12px rgba(0,0,0,.14)}.benefits{background:#fff;padding:49px 24px}.benefits-inner{max-width:1040px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.benefit{display:flex;gap:15px;align-items:flex-start}.benefit-icon{flex-shrink:0;width:49px;height:49px;border-radius:50%;display:grid;place-items:center;background:var(--sage);color:var(--green);font-size:22px}.benefit strong{display:block;font-size:16px;color:var(--deep);margin:3px 0 7px}.benefit p{font-size:13px;color:var(--muted);margin:0;line-height:1.7}.footer{background:var(--deep);color:rgba(255,255,255,.74);font-size:12px;padding:26px 24px;text-align:center}.footer b{color:#fff}.selection{display:none;min-height:650px;background:var(--cream);padding:80px 24px 100px}.selection.active{display:block}.selection-inner{max-width:750px;margin:0 auto}.back{border:0;background:transparent;color:var(--green);font-size:14px;font-weight:700;padding:9px 0;margin-bottom:42px}.step{font-size:12px;font-weight:800;color:var(--green);letter-spacing:.14em}.selection h2{font-size:clamp(31px,5vw,47px);color:var(--deep);line-height:1.35;margin:14px 0}.selection .sub{font-size:15px;line-height:1.85;color:var(--muted);margin:0 0 38px}.group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.group{min-height:184px;background:#fff;border:2px solid transparent;border-radius:12px;box-shadow:var(--shadow);padding:24px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;transition:border-color .2s,transform .2s}.group:hover,.group:focus-visible{border-color:var(--accent)}.group-icon{font-size:29px;color:var(--green)}.group-bottom{display:flex;align-items:end;justify-content:space-between;gap:10px}.group strong{font-size:22px;color:var(--deep)}.group small{display:block;font-size:12px;color:var(--muted);margin-top:7px}.group .arrow{color:var(--green);font-size:23px}.notice{display:none;background:var(--sage);border-radius:12px;color:var(--deep);padding:16px 20px;font-size:13px;line-height:1.6;margin-top:22px}.notice.show{display:block}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.hero-copy{padding:65px 32px}.hero-visual{padding:25px}.illustration{width:100%}.hero{min-height:560px}.benefits-inner{gap:17px}}
+@media(max-width:700px){header{height:66px}.nav{padding:0 20px}.logo{font-size:19px}.logo-mark{width:38px;height:38px;font-size:19px}.nav-label{display:none}.topnote{font-size:10px;padding:11px 12px}.hero{display:flex;flex-direction:column}.hero-copy{padding:57px 26px 45px;text-align:center}.copy-inner{max-width:500px}.hero h1{font-size:82px}.eyebrow{font-size:11px;margin-bottom:14px}.romaji{margin-bottom:27px}.hero h2{font-size:26px}.description{font-size:13px;margin-bottom:27px}.cta{width:100%;max-width:360px}.hero-visual{min-height:330px;padding:22px 50px}.illustration{width:min(100%,340px);aspect-ratio:1/0.87}.city-map{width:77%;height:90%}.map-tag{font-size:10px;padding:8px 10px}.tag-one{right:-8%;top:8%}.tag-two{left:-8%;bottom:11%}.benefits{padding:34px 26px}.benefits-inner{grid-template-columns:1fr;gap:25px}.selection{padding:48px 24px;min-height:calc(100svh - 66px)}.group-grid{grid-template-columns:1fr;gap:13px}.group{min-height:135px}.back{margin-bottom:27px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Brand and artist-choice redesign — pastel system */
+.logo{gap:5px;flex-direction:column;align-items:flex-start;line-height:1;position:relative}
+.logo-jp{font-size:27px;font-weight:900;letter-spacing:-.1em;position:relative;color:#342d2d;white-space:nowrap}
+.logo-jp>span{color:#c96a87}.logo-spark{font-size:10px;color:#c96a87;position:absolute;top:-6px;right:-15px;font-style:normal;letter-spacing:0}
+.logo-en{font-size:8px;font-weight:800;letter-spacing:.29em;margin-top:6px;color:#9c7a7c}
+.hero-brand{display:flex;align-items:flex-start;gap:11px}
+.hero-brand h1{color:#342d2d;letter-spacing:-.09em;font-size:clamp(72px,8vw,116px)}
+.hero-brand h1 span{color:#ce7892}
+.hero-star{color:#d7859b;font-size:28px;margin-top:9px;transform:rotate(-14deg)}
+.romaji{letter-spacing:.15em;color:#ad7987;font-size:10px;margin-top:10px}
+.selection{padding:31px 24px 92px;min-height:calc(100svh - 82px);background:#FFF4DE;position:relative;overflow:hidden}
+.selection::before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:#FFE8C4;opacity:.55;top:-160px;right:-130px;pointer-events:none}
+.selection-inner{max-width:930px;position:relative;z-index:1}
+.selection-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:45px}
+.selection .back{margin:0;color:#604c4d;border:1px solid #ecd7ca;background:#fffdf8;border-radius:30px;padding:10px 19px;font-size:13px;transition:transform .2s}
+.selection .back:hover{transform:translateX(-3px)}
+.selection-index{font-size:13px;font-weight:800;color:#b56b81;letter-spacing:.12em}.selection-index span{color:#b9a5a1}
+.selection-intro{text-align:center;margin:0 auto 38px}
+.selection .step{display:inline-flex;align-items:center;gap:11px;color:#bb7890;font-size:10px;letter-spacing:.22em}
+.step-line{display:inline-block;width:21px;height:1px;background:#bb7890}
+.selection h2{font-size:clamp(39px,5.5vw,64px);font-weight:900;color:#403435;line-height:1.27;letter-spacing:-.065em;margin:17px 0 13px}
+.selection h2 em{font-style:normal;color:#cd7995}.title-heart{font-weight:500;color:#d989a2;display:inline-block;transform:rotate(13deg);padding-left:8px}
+.selection .sub{font-size:13px;line-height:2;color:#8e7b77;margin:0}
+.selection-rule{display:flex;align-items:center;justify-content:space-between;margin:0 0 16px;color:#bc9e98;font-size:10px;font-weight:800;letter-spacing:.18em}
+.selection-rule span:last-child{color:#cf9aaa;letter-spacing:.45em}
+.selection .group-grid{gap:21px}
+.selection .group{min-height:0;display:flex;padding:0;overflow:hidden;border:1px solid rgba(117,78,77,.09);border-radius:18px;box-shadow:0 1px 2px rgba(92,54,45,.05),0 7px 22px rgba(92,54,45,.055);background:#fff;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;position:relative}
+.selection .group:hover,.selection .group:focus-visible{transform:translateY(-6px);border-color:#d79da9;box-shadow:0 6px 12px rgba(92,54,45,.06),0 20px 35px rgba(92,54,45,.10)}
+.group-art{display:block;position:relative;height:260px;width:100%;overflow:hidden;isolation:isolate;text-align:left}
+.twice .group-art{background:#FFCED8}.skz .group-art{background:#FFE8C4}
+.group-art::after{content:"";position:absolute;inset:15px;border:1px solid rgba(255,255,255,.62);border-radius:10px;pointer-events:none}
+.art-orbit{position:absolute;border:1px solid rgba(255,255,255,.7);border-radius:50%;width:280px;height:280px;left:37%;top:-60%;transform:rotate(22deg)}
+.orbit-two{width:310px;height:310px;left:-28%;top:46%;border-color:rgba(255,255,255,.4)}
+.art-word{display:block;position:absolute;left:9%;top:27%;line-height:.88;letter-spacing:-.09em;font-weight:900;z-index:1;transform:rotate(-8deg)}
+.twice-word{font-size:clamp(65px,8vw,112px);color:#fff;letter-spacing:-.11em;text-shadow:0 5px 0 rgba(198,107,133,.14)}
+.skz-word{font-size:clamp(59px,7vw,93px);color:#6d5354;letter-spacing:-.095em;top:14%;transform:rotate(-5deg)}
+.skz-word span{font-size:25px;vertical-align:top;margin-left:12px;color:#bc768c}
+.art-mini{position:absolute;bottom:49px;left:9%;font-size:10px;letter-spacing:.21em;font-weight:800;color:#925d6c;z-index:2}
+.skz .art-mini{color:#77625d}.art-symbol{position:absolute;right:7%;top:8%;font-size:58px;font-weight:300;color:#fff;transform:rotate(18deg)}
+.art-counter{position:absolute;right:9%;bottom:23px;font-size:9px;font-weight:800;color:#91676b;letter-spacing:.12em;z-index:1}
+.group-info{display:flex;align-items:center;justify-content:space-between;padding:21px 23px 22px;min-height:93px;text-align:left;gap:12px}
+.group-name{display:block}.selection .group strong{display:block;font-size:23px;letter-spacing:-.04em;color:#3d3534;line-height:1.2}
+.selection .group small{font-size:12px;margin-top:6px;color:#9a8985}
+.group-arrow{background:#FFF4DE;color:#8b6770;width:43px;height:43px;display:grid;place-items:center;border-radius:50%;font-size:22px;transition:background .2s,transform .2s;flex-shrink:0}
+.group:hover .group-arrow{background:#FFCED8;transform:rotate(45deg)}
+.selection-bottom{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:27px;color:#977c7a;font-size:12px}
+.selection-bottom p{margin:0}.tiny-heart{color:#d58da1;font-size:20px}
+.selection .notice{background:#FFDDDD;max-width:580px;margin:24px auto 0;text-align:center;border:1px solid #f0c1c7}
+@media(max-width:700px){.hero-brand{justify-content:center}.hero-brand h1{font-size:83px}.hero-star{font-size:20px}.logo-jp{font-size:23px}.logo-en{font-size:7px}.selection{padding:22px 20px 65px;min-height:calc(100svh - 66px)}.selection-nav{margin-bottom:31px}.selection-intro{margin-bottom:28px}.selection h2{font-size:44px}.selection .sub{font-size:12px}.selection .group-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.selection .group{border-radius:15px}.group-art{height:190px}.group-art::after{inset:9px}.twice-word{font-size:clamp(38px,9vw,72px);left:8%;top:34%}.skz-word{font-size:clamp(37px,8vw,65px);left:9%;top:22%}.skz-word span{font-size:12px;margin-left:4px}.art-mini{font-size:7px;bottom:36px;left:8%;letter-spacing:.08em}.art-counter{font-size:7px;bottom:15px}.art-symbol{font-size:32px}.group-info{min-height:81px;padding:13px 12px}.selection .group strong{font-size:clamp(16px,4.4vw,21px)}.selection .group small{font-size:10px}.group-arrow{width:31px;height:31px;font-size:18px}.selection-rule{font-size:9px}.selection-bottom{font-size:11px;text-align:center}}
+@media(max-width:370px){.selection .group-grid{gap:9px}.group-art{height:160px}.twice-word{font-size:37px}.skz-word{font-size:36px}.group-info{padding:13px 9px}.group-arrow{width:27px;height:27px}.selection h2{font-size:39px}}
+
+/* Step 02 + bilingual controls */
+.language{transition:background .2s,transform .2s;min-height:39px}.language:hover{background:#FFF4DE}.language:active{transform:scale(.95)}
+.member-page{display:none;min-height:calc(100svh - 82px);padding:32px 24px 90px;background:#FFF4DE;position:relative;overflow:hidden}.member-page.active{display:block}.member-wrap{max-width:930px;margin:auto;position:relative;z-index:1}.member-page:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#FFDDDD;right:-170px;top:-170px;opacity:.65}.member-page .selection-nav{margin-bottom:30px}.member-header{text-align:center;margin:0 auto 30px}.member-header .step{color:#bb7890;font-size:10px;letter-spacing:.22em;font-weight:800}.member-header h2{font-size:clamp(34px,5vw,54px);line-height:1.28;letter-spacing:-.055em;margin:14px 0;color:#403435}.member-header h2 em{font-style:normal;color:#c67892}.member-header p{color:#8b7777;font-size:14px;line-height:1.8}.selected-band{margin:0 auto 27px;max-width:550px;border-radius:50px;background:#fff;box-shadow:var(--shadow);padding:12px 22px;text-align:center;font-size:13px;color:#826e6b}.selected-band strong{color:#9C485C}.member-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.member-card{border:2px solid transparent;background:white;border-radius:17px;min-height:145px;padding:20px 16px;position:relative;text-align:left;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);transition:transform .2s,border-color .2s,background .2s}.member-card:hover{transform:translateY(-4px);border-color:#e7a9b9}.member-card[aria-pressed="true"]{background:#FFDDDD;border-color:#ca7b92}.member-card .number{color:#bc8795;font-size:11px;font-weight:800;letter-spacing:.12em}.member-card .decor{position:absolute;right:16px;top:10px;color:#f0c0cb;font-size:27px}.member-card strong{font-size:21px;color:#453839;letter-spacing:-.025em}.member-card small{display:block;margin-top:5px;color:#9e8786;font-size:11px}.member-card .tick{position:absolute;right:15px;bottom:16px;border:1px solid #efc4ce;border-radius:50%;height:25px;width:25px;display:grid;place-items:center;color:#b27085;font-size:12px}.member-card[aria-pressed="true"] .tick{background:#9C485C;color:white;border-color:#9C485C}.member-footer{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:31px;flex-wrap:wrap}.member-footer .cta:disabled{opacity:.55;cursor:not-allowed}.member-caption{font-size:12px;color:#917c7b;margin-top:20px;text-align:center;line-height:1.8}.member-result{display:none;max-width:540px;margin:22px auto 0;background:#fff;border:1px solid #f1c5cf;padding:19px 22px;border-radius:13px;color:#6d5354;text-align:center;font-size:14px;line-height:1.8}.member-result.show{display:block}
+@media(max-width:700px){.member-page{min-height:calc(100svh - 66px);padding:22px 20px 55px}.member-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.member-card{min-height:125px;padding:16px 13px}.member-card strong{font-size:18px}.member-header h2{font-size:37px}.member-header p{font-size:12px}.member-page .selection-nav{margin-bottom:24px}.member-card .decor{font-size:21px}.member-card .tick{right:12px;bottom:12px}}
+
+/* Single-screen pilgrimage flow */
+.flow-page{display:none;min-height:calc(100svh - 82px);background:#FFF4DE;padding:32px 24px 90px}.flow-page.active{display:block}.flow-shell{max-width:1080px;margin:auto}.flow-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:34px}.flow-back{border:1px solid #e9c5c6;background:white;color:#805d67;border-radius:50px;padding:11px 19px;font-weight:700}.flow-progress{color:#a17b85;letter-spacing:.12em;font-weight:800;font-size:12px}.flow-eyebrow{color:#b27085;font-weight:800;letter-spacing:.18em;font-size:11px}.flow-heading{font-size:clamp(31px,5vw,52px);line-height:1.25;letter-spacing:-.05em;margin:12px 0;color:#433738}.flow-heading em{font-style:normal;color:#bd7189}.flow-sub{color:#867276;font-size:14px;line-height:1.8;margin:0 0 23px}.flow-identity{display:inline-flex;align-items:center;gap:8px;border-radius:50px;background:#FFDDDD;color:#7a4359;font-weight:700;padding:9px 16px;margin-bottom:22px;font-size:13px}.flow-toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:19px}.flow-count{color:#8d7078;font-weight:700;font-size:13px}.search-input{border:1px solid #efd8d3;background:white;border-radius:50px;padding:13px 19px;font:inherit;min-width:230px;flex:1;max-width:360px;outline-offset:2px}.map-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:20px;align-items:start}.map-box{height:460px;position:sticky;top:15px;border:7px solid #fff;border-radius:22px;overflow:hidden;background:#FFE8C4;box-shadow:var(--shadow)}#spotMap{height:100%;width:100%}.map-fallback{display:none;place-items:center;height:100%;text-align:center;padding:20px;color:#916b70;font-size:14px;line-height:1.7}.map-box.no-map #spotMap{display:none}.map-box.no-map .map-fallback{display:grid}.spot-list{display:grid;gap:12px}.spot-card{border-radius:18px;background:#fff;box-shadow:var(--shadow);padding:18px;display:grid;gap:11px;border:1px solid #f2e7e2}.spot-kicker{display:flex;justify-content:space-between;gap:10px;align-items:center;color:#b17c8c;font-size:11px;font-weight:800;letter-spacing:.07em}.spot-title{font-size:19px;font-weight:800;letter-spacing:-.035em;margin:0;color:#493b3b}.spot-meta{font-size:12px;color:#89787a;line-height:1.7}.spot-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.soft-button,.pink-button,.outline-button{border-radius:50px;min-height:43px;padding:11px 17px;font-weight:800;font-size:13px;transition:transform .18s ease,background .18s;border:1px solid #e9bfc8}.soft-button{background:#FFF4DE;color:#775965}.pink-button{background:#FFCED8;color:#68404e;border-color:#FFCED8}.outline-button{background:white;color:#86536a}.soft-button:active,.pink-button:active,.outline-button:active,.flow-back:active{transform:scale(.95)}.pink-button:disabled{opacity:.45;cursor:not-allowed}.flow-actionbar{display:flex;justify-content:center;gap:12px;margin:27px 0;flex-wrap:wrap}.flow-note{font-size:12px;line-height:1.8;color:#967d7c;padding:14px 16px;background:#fff8ec;border-radius:13px;margin-top:19px;border:1px solid #f0e1d8}.fav-list,.course-list{display:grid;gap:12px;max-width:780px}.fav-item,.course-item{background:white;border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}.fav-main,.course-main{display:grid;gap:4px}.fav-name,.course-name{font-size:17px;font-weight:800;color:#45373b}.fav-detail,.course-detail{font-size:12px;color:#927e7e;line-height:1.55}.fav-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.choose-box{accent-color:#b66b83;width:21px;height:21px;cursor:pointer}.flow-empty{max-width:780px;border-radius:20px;background:#fff;padding:42px 24px;text-align:center;color:#866d76;line-height:1.8}.flow-empty strong{display:block;font-size:20px;color:#513c43;margin-bottom:9px}.flow-empty .pink-button{margin-top:18px}.flow-map-pill{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12px;color:#8e747c;margin:18px 0}.course-number{width:43px;height:43px;background:#FFDDDD;color:#8f5569;border-radius:50%;display:grid;place-items:center;font-weight:900;flex-shrink:0}.course-item{justify-content:flex-start}.course-order{margin-left:auto;font-size:13px;color:#ae8491}.course-result{margin-top:20px}.course-route-map{height:340px;border-radius:17px;overflow:hidden;border:5px solid white;margin-top:18px;background:#FFE8C4}.course-route-map[hidden]{display:none}.route-fallback{padding:20px;background:white;border-radius:15px;color:#8d6d76}.leaflet-container{font-family:'Noto Sans JP',sans-serif}.leaflet-popup-content{line-height:1.7}.marker-bubble{background:#FFCED8;border:3px solid #fff;border-radius:50%;width:26px;height:26px;box-shadow:0 2px 8px #77505a55}.selection-index{white-space:nowrap}
+@media(max-width:760px){.flow-page{min-height:calc(100svh - 66px);padding:22px 17px 65px}.flow-top{margin-bottom:25px}.map-layout{grid-template-columns:1fr}.map-box{height:290px;position:relative;top:auto}.spot-list{grid-template-columns:1fr}.flow-heading{font-size:34px}.fav-item{align-items:flex-start}.fav-controls{flex-direction:column}.search-input{max-width:none;min-width:0;width:100%}.flow-toolbar{align-items:stretch}.flow-top .flow-progress{font-size:10px}.flow-sub{font-size:12px}}
+
+/* Unified navigation and location features */
+.logo{border:0;background:transparent;padding:7px 8px 7px 0;text-align:left;cursor:pointer;border-radius:10px}.logo:hover .logo-jp{color:#a65c76}.logo:focus-visible{outline:3px solid #b46f89;outline-offset:4px}
+.selection .back,.member-page .back,.flow-page .flow-back{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 19px;margin:0;border:1px solid #e9c5c6;background:#fffdfb;color:#805d67;border-radius:50px;font-size:13px;font-weight:800;box-shadow:0 1px 2px rgba(92,54,45,.05);transition:transform .2s,background .2s}
+.selection .back:hover,.member-page .back:hover,.flow-page .flow-back:hover{transform:translateX(-2px);background:#FFDDDD}
+.geo-panel{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 21px;margin:0 0 18px;border-radius:18px;border:1px solid #f0d5ce;background:#fff;box-shadow:var(--shadow)}
+.geo-panel strong{font-size:15px;color:#684751}.geo-panel p{margin:7px 0 0;color:#846d73;font-size:12px;line-height:1.65}.geo-panel button{flex-shrink:0}
+.spot-kicker{letter-spacing:0}.source-link{display:inline-flex;align-items:center;color:#995d76;font-size:12px;font-weight:800;text-decoration:underline;text-underline-offset:3px}.spot-address{font-size:12px;color:#856d73;line-height:1.6}.distance-pill{display:inline-flex;background:#FFF4DE;color:#7a4d60;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800;white-space:nowrap}.spot-card .spot-meta{line-height:1.7}.leaflet-popup-content .pink-button{padding:8px 11px;min-height:36px}
+@media(max-width:650px){.geo-panel{align-items:stretch;flex-direction:column}.geo-panel button{width:100%}}
+
+/* Add-on: single-file functionality while keeping the previous pastel interface */
+.extra-filters,.course-settings{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0 20px}.extra-filters label,.course-settings label{font-size:12px;color:#745661;font-weight:700;display:grid;gap:5px}.extra-filters select,.course-settings select,.course-settings input{border:1px solid #edd5d8;background:white;border-radius:13px;min-height:43px;padding:9px 12px;font:inherit;color:#513d45;max-width:100%}.extra-filters .check-filter{display:flex;align-items:center;gap:7px;padding:12px;background:white;border-radius:14px}.check-filter input{accent-color:#b76b85}.chip-status{display:inline-block;border-radius:30px;background:#fff4de;padding:5px 10px;color:#7c5965;font-size:11px;font-weight:800}.chip-status.uncertain{background:#fff1d5;color:#7e5b20}.chip-status.closed{background:#fce7e8;color:#8d343f}.place-actions{display:flex;gap:8px;flex-wrap:wrap}.detail-overlay{position:fixed;inset:0;background:rgba(45,30,38,.58);z-index:9999;display:grid;place-items:center;padding:18px}.detail-dialog{background:white;border-radius:23px;padding:24px;width:min(590px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #2d202855}.detail-dialog h2{margin:8px 0;color:#503846}.detail-dialog p{line-height:1.7;color:#77636a;font-size:13px}.detail-grid{display:grid;gap:8px;font-size:13px}.detail-grid div{padding:10px;background:#fff9f5;border-radius:10px}.detail-grid b{color:#7f5766}.detail-close{float:right}.manual-wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px;font-size:12px;color:#765b63}.manual-wrap select{background:white;border-radius:50px;border:1px solid #e9c5c6;padding:10px;max-width:100%}.photo-placeholder{height:90px;border-radius:14px;background:linear-gradient(115deg,#ffced8,#ffe8c4);display:grid;place-items:center;font-size:12px;color:#8c596d;font-weight:800}.course-config{background:white;border-radius:18px;padding:20px;margin:0 0 18px;box-shadow:var(--shadow)}.course-settings{margin:14px 0}.course-warning{background:#fff4de;border:1px solid #eedcb7;border-radius:12px;padding:12px;color:#765b43;font-size:12px;line-height:1.7;margin:10px 0}.course-controls{display:flex;gap:6px;margin-left:auto;align-items:center}.course-controls button{border-radius:50%;background:#fff4de;border:1px solid #eed5d9;width:33px;height:33px;color:#875c70;font-weight:900}.nav-link-out{display:inline-flex;margin-top:10px;margin-right:8px;color:#8d5271;font-size:12px;font-weight:800}.gender-pick{display:flex;gap:10px;justify-content:center;margin:15px auto 28px;max-width:640px}.gender-pick button{flex:1;max-width:220px;padding:15px;border:1px solid #e9c4cb;border-radius:18px;background:#fff;color:#8b6370;font-weight:800}.gender-pick button.active{background:#ffced8;border:2px solid #bd7790;color:#684153}.group.hidden-gender{display:none}.course-item{flex-wrap:wrap}.date-hint{font-size:11px;color:#9a7882}@media(max-width:700px){.gender-pick button{font-size:12px}.course-settings label{width:calc(50% - 8px)}.course-settings input,.course-settings select{width:100%}.detail-dialog{padding:17px}}
+
+/* vNext: accessible single-file enhancements */
+.future-artists{margin:55px auto 16px;max-width:850px;border-top:1px solid #eadad6;padding-top:32px}
+.future-head{font-size:22px;color:#493b3e;margin:0 0 9px;font-weight:850;letter-spacing:-.03em}
+.future-sub{font-size:13px;color:#897b81;line-height:1.75;margin:0 0 20px}
+.future-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.future-card{background:#ecebed;border:1px dashed #c7c3c5;border-radius:19px;min-height:128px;padding:22px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;color:#7a777d;text-align:left;cursor:not-allowed;box-shadow:none}
+.future-card:disabled{opacity:.95}.future-card-icon{font-size:27px;opacity:.5}.future-card strong{font-size:16px}.future-card .future-pill{border-radius:99px;background:#d8d6d9;padding:5px 11px;font-size:10px;letter-spacing:.05em;font-weight:800}
+.member-card{min-height:220px;overflow:hidden;padding:13px 14px 16px}.member-card .member-photo{height:118px;display:grid;place-items:center;overflow:hidden;position:relative;background:linear-gradient(135deg,#fff0f2,#f6e4db);border-radius:12px;margin:5px 0 12px;color:#af8793;flex-shrink:0}
+.member-card:nth-child(2n) .member-photo{background:linear-gradient(135deg,#fff1dc,#ffe0e4)}.member-card .member-photo img{width:100%;height:100%;object-fit:cover;display:block}.member-card .member-photo .person-icon{font-size:45px;line-height:1}.member-card .member-photo .photo-license{position:absolute;bottom:3px;right:5px;background:#ffffffd9;border-radius:4px;font-size:8px;padding:2px 4px;color:#514448;max-width:95%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.member-card .number,.member-card .decor{z-index:1}.member-card strong{font-size:18px}.member-card .tick{bottom:14px}.photo-library-note{font-size:11px;line-height:1.65;text-align:center;color:#9b7a82;max-width:700px;margin:14px auto 0}
+.map-box.no-map .map-fallback{display:block;padding:0}.map-fallback{position:relative;background:#f7efe9;width:100%;height:100%}.map-alternative{height:100%;display:flex;flex-direction:column}.map-alternative iframe{border:0;width:100%;flex:1;min-height:290px;background:#f5f0e8}.map-alternative .alt-caption{background:#fffdfb;padding:10px 12px;color:#72565c;font-size:11px;line-height:1.5}.map-alternative a{color:#995d76;text-decoration:underline;font-weight:800}.map-alternative .alt-static{position:absolute;inset:0;background:#f8ede4;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px;gap:10px;z-index:0;pointer-events:none}.map-alternative iframe,.map-alternative .alt-caption{position:relative;z-index:1}.map-alternative iframe:not([src]){display:none}
+.logo:focus-visible,.future-card:focus-visible,button:focus-visible{outline:3px solid #b86c8c;outline-offset:3px}
+@media(max-width:700px){.future-artists{margin-top:36px}.future-grid{gap:9px}.future-card{padding:15px;min-height:118px}.member-card{min-height:195px}.member-card .member-photo{height:100px}.member-card strong{font-size:16px}}
+
+/* Offline-first: map never blocks the app, all screens remain bright */
+html,body { background-color:#FFF4DE!important; color:#493b3e; color-scheme:light; }
+.map-box.no-map .map-fallback { display:block!important; }
+.offline-map { width:100%;min-height:325px;position:relative;overflow:hidden;border-radius:16px;background:#f4e8db; }
+.offline-map svg {width:100%;height:325px;display:block;}
+.offline-label{position:absolute;top:10px;left:12px;background:#fffef9e8;color:#765260;padding:9px 12px;border-radius:20px;font-size:12px;font-weight:800;}
+
+/* Ensure hidden steps & Coming Soon cards really disappear */
+.future-artists[hidden],.future-card[hidden]{display:none!important}
+.future-grid{grid-template-columns:minmax(0,1fr);max-width:410px}
+.member-card .member-photo{background:#fff0f2}
+.member-card .member-photo img{object-position:center 25%}
+.member-card .member-photo .photo-license{color:#624552;font-size:9px;text-decoration:none}
+
+/* STEP 02 TWICE: photo is built into each card at render time (no external network needed). */
+.member-card .oshi-embedded-photo{display:block!important;position:relative!important;width:100%!important;aspect-ratio:4/5!important;height:auto!important;min-height:0!important;margin:8px 0 13px!important;border-radius:14px!important;overflow:hidden!important;background:#ffe4ed!important}
+.member-card .oshi-embedded-photo img{display:block!important;width:100%!important;height:100%!important;aspect-ratio:4/5!important;object-fit:cover!important;object-position:center 24%!important;opacity:1!important;visibility:visible!important}
+.member-card{display:flex!important;flex-direction:column!important;align-items:stretch!important;text-align:left!important}
+.member-card .number{align-self:flex-start!important}
+.member-card .oshi-embedded-photo ~ span:not(.tick){position:relative!important;z-index:2!important}
+.member-card .tick{z-index:3!important}
+.coord-warning{margin-top:9px;border-radius:9px;padding:9px 11px;background:#fff4de;color:#76526b;font-size:12px;line-height:1.5}.unverified-link{cursor:default;opacity:.65;text-decoration:none}a[aria-disabled="true"]{pointer-events:none}
+
+/* First-screen group photo composition. The rest of the site is unchanged. */
+.hero-visual.oshi-hero-visual{background:#FFDDDD;padding:34px 12px 24px;min-width:0;min-height:610px;isolation:isolate;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.oshi-hero-aura{position:absolute;z-index:-1;inset:10% 6%;background:#FFF4DE;border-radius:48% 52% 51% 49%/54% 48% 52% 46%;transform:rotate(-7deg);box-shadow:0 0 0 25px #FFCED855}
+.oshi-hero-collage{display:block;position:relative;z-index:1;width:min(113%,820px);max-width:none;height:auto;max-height:540px;object-fit:contain;filter:drop-shadow(0 13px 17px rgba(110,71,88,.10));margin:auto;pointer-events:none}
+.oshi-hero-sticker{position:absolute;z-index:2;letter-spacing:.17em;font-size:11px;font-weight:900;color:#975A72;background:#FFF4DE;padding:11px 18px;border:1px solid #ffffffaa;border-radius:40px;box-shadow:0 7px 17px #955d7314}
+.oshi-hero-sticker-top{top:8%;left:8%;transform:rotate(-7deg)}
+.oshi-hero-caption{position:absolute;z-index:2;bottom:5%;right:7%;font-size:10px;color:#965d71;font-weight:900;letter-spacing:.15em}
+.oshi-hero-caption span{color:#C77B9A;font-size:19px;vertical-align:middle}
+@media(max-width:900px){.hero-visual.oshi-hero-visual{min-height:450px;padding:25px 6px}.oshi-hero-collage{width:112%;max-height:450px}.oshi-hero-sticker{font-size:9px}}
+@media(max-width:700px){.hero-visual.oshi-hero-visual{min-height:310px;padding:14px 0 27px}.oshi-hero-aura{inset:15% 8%}.oshi-hero-collage{width:min(108%,560px);max-height:370px}.oshi-hero-sticker-top{top:6%;left:5%}.oshi-hero-caption{bottom:4%;right:5%;font-size:8px}}
+@media(max-width:390px){.hero-visual.oshi-hero-visual{min-height:260px}.oshi-hero-sticker-top{font-size:8px;padding:7px 10px}}
+/* STEP 02: multi-selection, preserve original palette and layout */
+.member-card[aria-pressed="true"]{border-color:#C77891!important;background:#FFF0F4!important;box-shadow:0 0 0 2px #FFCED8,0 8px 20px rgba(156,72,92,.10)!important}
+.member-card[aria-pressed="true"] .tick{background:#C77891;color:#fff;border-color:#C77891}
+
+/* New artist cards share the same visual language as TWICE / Stray Kids. */
+.ive .group-art{background:#FFDDDD}.seventeen .group-art{background:#EAE6E8}
+.ive-word{top:31%;left:9%;font-size:clamp(76px,8vw,111px);font-weight:900;letter-spacing:-.08em;color:#fff;text-shadow:0 4px 0 #9f698044}
+.ive-word span{font-size:.32em;vertical-align:top;color:#ae6886}
+.seventeen-word{top:21%;left:7%;font-size:clamp(49px,5.9vw,84px);font-weight:900;line-height:.91;letter-spacing:-.09em;color:#fff;text-shadow:0 4px 0 #9f698044}
+.seventeen-word span{font-size:.25em;color:#ad7184}
+.member-card .oshi-photo-awaiting{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:4/5!important;height:auto!important;border-radius:14px!important;background:linear-gradient(145deg,#ffced8,#fff4de)!important;color:#946679;text-align:center;margin:8px 0 13px!important;padding:8px}
+.member-card .oshi-photo-awaiting .photo-icon{font-size:33px;line-height:1}
+.member-card .oshi-photo-awaiting .photo-caption{font-size:10px;line-height:1.5;font-weight:700}
+.member-card .oshi-photo-awaiting.ive-placeholder{background:linear-gradient(145deg,#ffe2ea,#fff4de)!important}
+.member-card .oshi-photo-awaiting.svt-placeholder{background:linear-gradient(145deg,#f0e8ec,#fff4de)!important}
+@media(max-width:700px){.ive-word{font-size:clamp(43px,9vw,70px)}.seventeen-word{font-size:clamp(32px,7vw,53px)}.member-card .oshi-photo-awaiting .photo-caption{font-size:9px}}
+
+
+/* ORIGINAL FILE css/style-02.css */
+
+/* TWICE uploaded-photo cards: consistent photo geometry and crop */
+.member-card .member-photo{height:auto!important;aspect-ratio:4/5;min-height:0!important;width:100%;border-radius:13px;margin:8px 0 13px;overflow:hidden;background:#fff0f2}
+.member-card .member-photo img{width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}
+.member-card .member-photo img[src^="data:"]{object-position:center 22%}
+.member-card .member-photo .person-icon{font-size:42px}
+.member-card{min-height:0!important;padding:12px 12px 15px!important}
+.member-card strong{overflow-wrap:anywhere}
+@media(max-width:700px){.member-grid{gap:10px}.member-card .member-photo{aspect-ratio:4/5}.member-card{padding:9px 9px 13px!important}}
+
+
+/* ORIGINAL FILE css/style-03.css */
+
+/* TWICE only: screenshot-inspired but original Oshimichi pink/cream identity */
+.oshi-detail-overlay{padding:14px;align-items:center}
+.oshi-detail-panel{width:min(760px,100%);max-height:94dvh;overflow-y:auto;border-radius:26px;background:#fff;box-shadow:0 24px 70px #4b273553;color:#382a32}
+.oshi-detail-hero{position:relative;background:#fff4de;min-height:380px;padding:14px 14px 0;display:flex;align-items:flex-end}
+.oshi-detail-art{position:absolute;inset:0 0 56px;background:#ffdddf;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:#9e687a}
+.oshi-detail-art>span{font-size:36px;font-weight:800;letter-spacing:-.07em;color:#ae6986}.oshi-detail-art strong{font-size:11px;letter-spacing:.2em}.oshi-detail-art small{font-size:12px}
+.oshi-detail-back,.oshi-detail-heart{position:absolute;top:18px;border:0;background:#fff;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;font-size:26px;color:#3e3039;z-index:2;box-shadow:0 2px 7px #5e495322;cursor:pointer}
+.oshi-detail-back{left:18px}.oshi-detail-heart{right:18px;color:#b96586}
+.oshi-detail-maincard{position:relative;width:100%;padding:23px;background:white;border-radius:23px 23px 16px 16px;box-shadow:0 8px 22px #42212e1c;margin:0 0 12px;z-index:1}
+.oshi-detail-tag{font-size:11px;font-weight:800;letter-spacing:.12em;color:#b76f86}
+.oshi-detail-maincard h2{font-size:clamp(21px,4vw,31px);line-height:1.3;margin:7px 0 15px;color:#392d35;overflow-wrap:anywhere}
+.oshi-detail-summary{display:grid;gap:9px;font-size:13px;color:#5b4b52}.oshi-detail-summary>div{display:flex;gap:12px;align-items:flex-start}.oshi-detail-summary span{min-width:0;overflow-wrap:anywhere}
+.oshi-detail-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #eedfe2;position:sticky;top:0;background:white;z-index:3}
+.oshi-detail-tabs button{background:white;border:0;border-bottom:3px solid transparent;padding:16px 5px;color:#93848b;font-size:14px;font-weight:800;cursor:pointer}.oshi-detail-tabs button.active{color:#ad617e;border-bottom-color:#d88da6}
+.oshi-detail-tabbody{padding:22px}.oshi-detail-tabbody[hidden]{display:none!important}.oshi-detail-desc{font-size:14px;line-height:1.85;color:#5d5156;margin:0 0 20px}
+.oshi-detail-rows{display:grid;gap:8px}.oshi-detail-rows>div{display:grid;grid-template-columns:minmax(95px,34%) 1fr;gap:14px;padding:11px 13px;border-radius:12px;background:#fff8f5;font-size:12px;line-height:1.7;overflow-wrap:anywhere}.oshi-detail-rows b{color:#a76b81}.oshi-detail-rows span{color:#483e43;min-width:0}.oshi-detail-rows a{color:#a6587b}
+.oshi-detail-caution{margin:17px 0;padding:13px;border-radius:12px;background:#fff4de;font-size:12px;color:#795957;line-height:1.6}
+.oshi-detail-link,.oshi-detail-disabled{display:inline-flex;background:#ffced8;padding:12px 15px;border-radius:100px;color:#6e3c55;font-weight:800;font-size:12px;text-decoration:none;margin-top:14px}
+.oshi-detail-disabled{background:#ece8e7;color:#8b8286}.oshi-photo-empty{min-height:220px;background:#fff4de;border-radius:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#a46b80;text-align:center;padding:25px;font-size:28px}.oshi-photo-empty p{font-size:14px;font-weight:800;margin:10px 0 5px}.oshi-photo-empty small{font-size:11px}
+.oshi-mini-map{margin:20px 0 0;height:230px;border-radius:14px;overflow:hidden;background:#fff4de}.oshi-mini-map iframe{border:0;width:100%;height:100%}
+.oshi-detail-bottom{padding:15px 22px 24px;display:flex;gap:10px;flex-wrap:wrap}.oshi-detail-bottom button{border:0;border-radius:50px;padding:13px 18px;cursor:pointer;font-weight:800;font-size:13px}.oshi-detail-action{background:#ffced8;color:#77465d;flex:1}.oshi-detail-close{background:#f5f2f2;color:#736970}
+@media(max-width:600px){.oshi-detail-overlay{padding:0}.oshi-detail-panel{width:100%;max-height:100dvh;height:100dvh;border-radius:0}.oshi-detail-hero{min-height:345px}.oshi-detail-maincard{padding:17px}.oshi-detail-tabbody{padding:17px}.oshi-detail-rows>div{grid-template-columns:105px 1fr;gap:8px;padding:10px;font-size:11px}}
+
+
+/* ORIGINAL FILE css/style-04.css */
+
+#mapBox{position:relative}
+#oshiEmbeddedAddressMap[hidden]{display:none!important}
+#oshiEmbeddedAddressMap{
+ position:absolute;inset:0;z-index:1200;overflow:hidden;display:flex;flex-direction:column;
+ background:#fffaf7;border:2px solid #eec1d1;border-radius:17px;
+ box-shadow:0 6px 24px #6f415226;
+}
+.oshi-embedded-map-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px 3px}
+.oshi-embedded-map-title{font-weight:900;color:#684556;font-size:14px}
+.oshi-embedded-map-close{border:0;border-radius:50%;width:31px;height:31px;background:#ffced8;color:#684556;font-size:24px;cursor:pointer;flex-shrink:0}
+.oshi-embedded-map-caption{margin:0;padding:0 14px 9px;color:#876a77;font-size:11px;line-height:1.4}
+#oshiEmbeddedAddressMap iframe{border:0;display:block;width:100%;flex:1;min-height:230px;background:#f5f0ec}
+@media(max-width:600px){.oshi-embedded-map-title{font-size:12px}.oshi-embedded-map-caption{font-size:10px}}
+
+
+/* ORIGINAL FILE css/style-05.css */
+
+/* Homepage / persistent header quick navigation */
+.nav-right{gap:12px}
+.oshi-quick-nav{display:flex;align-items:center;gap:8px}
+.oshi-quick-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;border:1px solid #e8b9c5;border-radius:50px;background:#fff8f6;color:#835568;padding:9px 14px;font-size:12px;font-family:inherit;font-weight:800;cursor:pointer;transition:background .2s,box-shadow .2s,transform .2s}
+.oshi-quick-link:hover{background:#ffced8;box-shadow:0 4px 12px #ce829328;transform:translateY(-1px)}
+.oshi-quick-link:focus-visible{outline:3px solid #a96184;outline-offset:2px}
+.oshi-quick-link[aria-current="page"]{background:#ffced8;border-color:#c88ba1}
+@media(max-width:760px){.nav{gap:8px}.nav-right{gap:7px;flex-wrap:wrap;justify-content:flex-end}.nav-label{display:none}.oshi-quick-link{padding:8px 10px;font-size:11px}.language{padding:8px 10px;font-size:11px}}
+@media(max-width:400px){.oshi-quick-nav{gap:4px}.oshi-quick-link{padding:7px 8px;font-size:10px}.oshi-quick-link .oshi-quick-text{max-width:65px}.language{font-size:10px;padding:7px 8px}}
+
+
+/* ORIGINAL FILE css/style-06.css */
+
+/* STEP 00 UX refinement. Scope all overrides to the original hero. */
+.hero{min-height:580px}
+.hero .hero-copy{padding:52px clamp(24px,4.3vw,64px)}
+.hero .copy-inner{max-width:520px}
+.hero .eyebrow{margin-bottom:14px}
+.hero .romaji{font-size:13px;letter-spacing:.27em;margin:7px 0 23px}
+.hero h2{margin-bottom:14px;line-height:1.4}
+.hero .description{font-size:15px;line-height:1.7;margin:0 0 0;max-width:470px}
+.hero .cta{
+  margin-top:32px;min-height:66px;min-width:295px;padding:18px 35px;
+  border:2px solid #A83D6D;background:#B54476;color:white;
+  border-radius:999px;font-size:17px;font-weight:850;letter-spacing:.01em;
+  gap:22px;box-shadow:0 12px 24px rgba(161,60,105,.22);
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+.hero .cta span[aria-hidden="true"]{font-size:23px;line-height:1}
+.hero .cta:hover{background:#9C315F;transform:translateY(-2px);box-shadow:0 15px 28px rgba(161,60,105,.29)}
+.hero .cta:active{transform:scale(.97)}
+.hero .cta:focus-visible{outline:3px solid #81315B;outline-offset:4px}
+@media(max-width:900px){
+ .hero .hero-copy{padding:38px 26px}
+ .hero .cta{min-width:0;width:100%;max-width:360px}
+}
+@media(max-width:700px){
+ .hero{min-height:0}
+ .hero .hero-copy{padding:23px 22px 26px;text-align:center}
+ .hero .copy-inner{max-width:440px}
+ .hero .eyebrow{font-size:10px;margin-bottom:8px}
+ .hero .hero-brand h1{font-size:clamp(55px,15vw,78px);line-height:1}
+ .hero .romaji{font-size:11px;margin:4px 0 13px;letter-spacing:.25em}
+ .hero h2{font-size:clamp(21px,5.6vw,27px);line-height:1.34;margin:0 0 10px}
+ .hero .description{font-size:12px;line-height:1.55;margin:0 auto;max-width:360px}
+ .hero .cta{margin-top:20px;min-height:58px;padding:13px 22px;font-size:15px;width:100%;max-width:360px;gap:14px}
+ .hero .cta span[aria-hidden="true"]{font-size:21px}
+}
+@media(max-width:390px){
+ .hero .hero-copy{padding:19px 18px 22px}
+ .hero .eyebrow{margin-bottom:6px}
+ .hero .hero-brand h1{font-size:59px}
+ .hero .romaji{margin-bottom:10px}
+ .hero h2{font-size:21px;margin-bottom:8px}
+ .hero .description{font-size:11.5px}
+ .hero .cta{margin-top:17px;min-height:55px}
+}
+
+
+/* ORIGINAL FILE css/style-07.css */
+
+/* Four-group collage: responsive image-only enhancement of STEP 00. */
+.hero-visual.oshi-hero-visual{overflow:hidden}
+.hero-visual .oshi-hero-collage{width:min(122%,860px);max-width:none;max-height:600px;height:auto;object-fit:contain;object-position:center center;filter:drop-shadow(0 14px 17px rgba(110,71,88,.12))}
+@media(max-width:900px){.hero-visual .oshi-hero-collage{width:115%;max-height:470px}}
+@media(max-width:700px){.hero-visual.oshi-hero-visual{min-height:260px;padding:18px 2px 22px}.hero-visual .oshi-hero-collage{width:min(107%,600px);max-height:350px}}
+@media(max-width:390px){.hero-visual.oshi-hero-visual{min-height:215px}.hero-visual .oshi-hero-collage{max-height:300px}}
+
+
+/* ORIGINAL FILE css/style-08.css */
+
+.oshi-editorial-hero.oshi-has-place-photo{background-size:cover!important;background-position:center center!important}
+.oshi-unified-photos:has(.oshi-proof-figure){padding:0!important;display:block!important;background:transparent!important;border:0!important}
+.oshi-proof-figure{margin:0;width:100%;display:grid;gap:12px}
+.oshi-proof-direct{display:block;width:100%;max-height:650px;object-fit:contain;border-radius:18px;background:#fff3e8}
+.oshi-proof-figure figcaption{font-size:12px;line-height:1.6;color:#826e78;text-align:center;padding:0 8px 12px}
+
+
+/* ORIGINAL FILE css/style-09.css */
+
+/* Use the exact map-pin visual language in the STEP 05 recommendation list. */
+.oshi-improved-course{gap:0;max-width:850px}
+.oshi-course-spot{margin:0;gap:12px;position:relative;align-items:center;padding:16px 18px}
+.oshi-course-pin{width:46px;height:46px;border-radius:50% 50% 50% 9px;border:2px solid #cf8fa7;background:#fff;display:grid;place-items:center;box-shadow:0 3px 11px #593c4a24;font-size:25px;flex-shrink:0;transform:rotate(-45deg);line-height:1}
+.oshi-course-pin{font-family:'Apple Color Emoji','Segoe UI Emoji',sans-serif}
+.oshi-course-pin-emoji{display:block;transform:rotate(45deg)}
+.oshi-course-sequence{font-size:12px;font-weight:900;color:#a66179;background:#fff2f5;padding:6px 9px;border-radius:99px;flex-shrink:0}
+.oshi-course-spot-name{font-size:15px;color:#503b48;overflow-wrap:anywhere}
+.oshi-course-spot .course-main{flex:1;min-width:0;gap:5px}
+.oshi-course-spot .course-main small{font-size:11px;line-height:1.55;color:#8f747d}
+.oshi-course-spot .course-controls{margin-left:0;flex-shrink:0}
+.oshi-route-leg{margin:5px 20px 5px 43px;padding:12px 15px;border-left:3px dashed #dba9b9;background:#fff9fa;border-radius:0 15px 15px 0;display:grid;gap:7px}
+.oshi-leg-heading{display:flex;align-items:center;gap:10px}
+.oshi-leg-heading b{display:block;font-size:12px;color:#765267}
+.oshi-leg-heading small{display:block;font-size:11px;color:#99828c;margin-top:3px}
+.oshi-leg-mode{font-size:22px;width:35px;height:35px;display:grid;place-items:center;border-radius:50%;background:#ffebf1}
+.oshi-leg-details{margin:0;font-size:11px;line-height:1.7;color:#816f75}
+.oshi-leg-link{display:inline-flex;align-items:center;justify-content:center;justify-self:start;text-decoration:none;background:#a64b73;color:white;border-radius:30px;padding:10px 14px;font-size:12px;font-weight:800;min-height:39px}
+.oshi-leg-link:hover{background:#8f365d}
+.oshi-leg-link:focus-visible{outline:3px solid #ad6587;outline-offset:3px}
+.oshi-course-map-caption,.oshi-no-origin{font-size:12px;line-height:1.65;color:#876d78}
+.oshi-course-map-fallback{height:auto;min-height:90px;padding:16px 19px;background:#fffaf8;line-height:2;color:#765267}
+.oshi-course-map-fallback p{margin:0 0 8px}
+@media(max-width:640px){.oshi-course-spot{gap:7px;padding:12px 10px}.oshi-course-pin{width:37px;height:37px;font-size:21px}.oshi-course-sequence{font-size:10px;padding:4px 6px}.oshi-course-spot-name{font-size:13px}.oshi-course-spot .course-controls{width:100%;margin-left:44px;justify-content:flex-start}.oshi-route-leg{margin-left:22px;margin-right:5px;padding:12px}.oshi-leg-link{width:100%}}
+
+
+/* ORIGINAL FILE css/style-10.css */
+
+.oshi-supplied-station-list{display:grid;gap:9px}
+.oshi-supplied-station-line{display:flex;gap:7px 14px;align-items:baseline;flex-wrap:wrap;padding:8px 10px;border-radius:10px;background:#fff5f7}
+.oshi-supplied-station-line strong{font-weight:800;color:#874c65}
+.oshi-supplied-station-line span{color:#60515a}
+.oshi-supplied-station-caption{display:block;color:#937b87;font-size:11px;line-height:1.6;margin-top:10px}
+.oshi-supplied-station-note{background:#fff4de;border-radius:9px;padding:9px 11px;margin-top:8px;font-size:12px;color:#725450;line-height:1.65}
+
+
+/* ORIGINAL FILE css/style-11.css */
+
+/* STEP 05: playful feedback while retaining native label/checkbox accessibility */
+#courseSelectList .fav-item{position:relative;isolation:isolate;transition:background-color .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease;border:2px solid transparent;overflow:visible}
+#courseSelectList .fav-item:has(.choose-box:checked){background:#fff3f6;border-color:#edb7c6;box-shadow:0 5px 20px rgba(173,92,124,.12)}
+#courseSelectList .fav-item:has(.choose-box:focus-visible){outline:3px solid #a85b7b;outline-offset:3px}
+#courseSelectList .choose-box{appearance:none;-webkit-appearance:none;width:28px;height:28px;flex-shrink:0;position:relative;border:2px solid #d8a1b2;border-radius:50%;background:#fff;cursor:pointer;display:inline-grid;place-items:center;transition:background .22s,border-color .22s,transform .22s,box-shadow .22s;margin:0}
+#courseSelectList .choose-box::after{content:'✓';display:block;color:white;font-weight:900;font-size:17px;line-height:1;opacity:0;transform:scale(.25) rotate(-25deg);transition:opacity .16s,transform .25s cubic-bezier(.2,1.8,.35,1)}
+#courseSelectList .choose-box:checked{background:#bc6688;border-color:#bc6688;box-shadow:0 3px 10px #bc66884d}
+#courseSelectList .choose-box:checked::after{opacity:1;transform:scale(1) rotate(0)}
+#courseSelectList .fav-controls>.fav-detail{transition:color .2s ease,font-weight .2s ease}
+#courseSelectList .fav-item:has(.choose-box:checked) .fav-controls>.fav-detail{color:#a34c72;font-weight:900}
+#courseSelectList .fav-item.oshi-visit-pop{animation:oshiVisitCardPop .54s cubic-bezier(.16,.84,.3,1)}
+#courseSelectList .fav-item.oshi-visit-pop .choose-box{animation:oshiVisitCheckPop .53s cubic-bezier(.15,1.5,.4,1)}
+#courseSelectList .fav-item.oshi-visit-off{animation:oshiVisitCardOff .35s ease}
+#courseSelectList .fav-item.oshi-visit-pop::before,#courseSelectList .fav-item.oshi-visit-pop::after{content:'✦';position:absolute;color:#d47e9d;font-size:20px;pointer-events:none;z-index:3;right:28px;top:-9px;animation:oshiVisitSpark .68s ease-out both}
+#courseSelectList .fav-item.oshi-visit-pop::after{content:'♥';right:4px;top:8px;font-size:14px;animation-delay:.08s}
+@keyframes oshiVisitCardPop{0%{transform:scale(1)}35%{transform:scale(1.018)}65%{transform:scale(.995)}100%{transform:scale(1)}}
+@keyframes oshiVisitCheckPop{0%{transform:scale(.65) rotate(-25deg)}45%{transform:scale(1.35) rotate(12deg)}75%{transform:scale(.92) rotate(-4deg)}100%{transform:scale(1)}}
+@keyframes oshiVisitCardOff{0%{transform:scale(1)}40%{transform:scale(.985)}100%{transform:scale(1)}}
+@keyframes oshiVisitSpark{0%{transform:translate(0,9px) scale(.35);opacity:0}25%{opacity:1}100%{transform:translate(10px,-22px) scale(1.15);opacity:0}}
+@media(prefers-reduced-motion:reduce){#courseSelectList .fav-item,#courseSelectList .choose-box,#courseSelectList .choose-box::after{animation:none!important;transition:none!important}#courseSelectList .fav-item::before,#courseSelectList .fav-item::after{animation:none!important;content:none!important}}
+
+
+/* ORIGINAL FILE css/style-12.css */
+
+/* Consistent typographic four-point star in place of platform-dependent starburst. */
+.logo-spark,.hero-star,.oshi-hero-sticker,.oshi-hero-caption span,.selection-rule span:last-child{font-family:Arial,"Helvetica Neue",sans-serif;font-variant-emoji:text;}
+.hero-star{font-size:23px;transform:rotate(-10deg);color:#c57b98;}
+.logo-spark{font-size:11px;right:-13px;top:-5px;}
+@media(max-width:700px){.hero-star{font-size:19px}}
+
+
+/* ORIGINAL FILE css/style-13.css */
+
+#oshiStep06{width:100%;box-sizing:border-box}
+#oshiStep06 .step06-leg{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:3px 0 3px 19px;padding:9px 16px 9px 24px;border-left:2px dashed #e3aec1;color:#866678;font-size:13px;font-weight:650}
+#oshiStep06 .step06-leg a{color:#b35e83;text-decoration:underline;text-underline-offset:3px}
+#oshiStep06 .step06-stop small{display:block;line-height:1.75;margin-top:5px;color:#85737b}
+#oshiStep06 .step06-stop a{display:inline-block;margin:10px 0 0;color:#ab6280;font-size:13px;font-weight:650}
+#oshiSaveArea .oshi-save-actions button{min-height:48px;cursor:pointer}
+#oshiSaveArea .oshi-progress-track{margin-top:18px}
+
+
+/* ORIGINAL FILE css/style-14.css */
+
+#courseResult #oshiSaveArea{display:block!important;max-width:850px;margin:28px 0 25px;padding:27px 29px;border:2px solid #d78fad;border-radius:23px;background:linear-gradient(145deg,#fff,#fff0f5);box-shadow:0 12px 28px rgba(147,72,99,.13);box-sizing:border-box}
+#oshiSaveArea #oshiSaveTitle{font-size:21px;line-height:1.4;font-weight:850;color:#754254;margin:0 0 9px}
+#oshiSaveArea #oshiSaveDesc{font-size:14px;margin:0 0 14px;line-height:1.7}
+#oshiSaveArea .oshi-save-actions{display:flex;justify-content:center;margin-top:14px}
+#oshiSaveArea #oshiSaveButton{display:block!important;width:100%;max-width:560px;padding:17px 20px;border:0;border-radius:15px;background:#a84575;color:white!important;font-size:17px;font-weight:850;box-shadow:0 6px 16px #b76f8d40}
+#oshiSaveArea #oshiSaveButton:hover{background:#923760;transform:translateY(-1px)}
+#oshiSaveArea #oshiSaveButton:disabled{cursor:progress;opacity:.8}
+#oshiSaveArea .oshi-progress-track{height:17px;border:1px solid #ead1dc;background:#eedee5;overflow:hidden;border-radius:999px}
+#oshiSaveArea .oshi-progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#eac2d3,#c15c87);transition:none}
+#oshiSaveArea .oshi-progress-number{text-align:center;font-size:22px;color:#a84575;font-weight:850;font-variant-numeric:tabular-nums;margin-top:9px}
+@media(max-width:640px){#courseResult #oshiSaveArea{padding:22px 16px;margin:20px 0}#oshiSaveArea #oshiSaveButton{font-size:15px}}
+
+
+/* ORIGINAL FILE css/style-15.css */
+
+/* Oshimichi extension: design tokens are borrowed from the existing site. */
+.oshi-tiers{margin:18px 0 24px}.oshi-tier-switch{display:grid;grid-template-columns:1fr 1fr;gap:9px;background:#fff;border:1px solid #f0dce0;padding:7px;border-radius:20px;box-shadow:0 3px 13px #75405b0b}
+.oshi-tier{min-height:66px;padding:12px 17px;border:1px solid transparent;background:transparent;border-radius:15px;text-align:left;color:#806b74;display:flex;flex-direction:column;justify-content:center;gap:4px;transition:background .25s,transform .2s,box-shadow .2s}
+.oshi-tier b{font-size:15px;letter-spacing:.02em}.oshi-tier span{font-size:11px;font-weight:650;line-height:1.45}
+.oshi-tier[aria-pressed="true"]{background:#fff2f4;border-color:#f0c6d2;color:#864660;box-shadow:0 2px 9px #a75e8033}
+.oshi-tier.oshi-tier-premium[aria-pressed="true"]{background:linear-gradient(115deg,#a85478,#bc7b96);border-color:#b06482;color:white;box-shadow:0 6px 18px #a4547c38}
+.oshi-tier .oshi-tier-caption{font-size:11px}
+.oshi-mode-summary{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:17px 20px;margin:14px 0 18px;border-radius:17px;background:#fffdfc;border:1px solid #ecd9dc;color:#785c67}
+.oshi-mode-summary b{font-size:15px;color:#5d3c4a}.oshi-mode-summary p{font-size:12px;line-height:1.75;margin:5px 0 0}
+.oshi-premium-mode .oshi-mode-summary{background:linear-gradient(110deg,#fff4f4,#fff8eb);border-color:#e5bbc9}
+.oshi-mode-note{font-size:11px;color:#926d7b;font-weight:700}
+.oshi-promo-btn{border-radius:999px;border:1px solid #ba7f98;background:#fff;color:#945271;padding:10px 16px;font-size:12px;font-weight:800}
+.oshi-premium-body{display:none;animation:oshiTierIn .3s ease}.oshi-premium-mode .oshi-premium-body{display:block}.oshi-premium-mode .oshi-free-body{display:none}
+.oshi-premium-board{background:#fff;border:1px solid #edcbd5;border-radius:22px;padding:22px;box-shadow:0 10px 28px #8f567014}
+.oshi-premium-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.oshi-premium-badge{background:#ad5b7e;color:white;border-radius:99px;padding:6px 11px;letter-spacing:.08em;font-size:10px;font-weight:900}
+.oshi-premium-head h3{font-size:19px;margin:0;color:#513943}
+.oshi-premium-sub{font-size:12px;line-height:1.8;color:#866b77;margin:0 0 14px}
+.oshi-premium-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:15px 0}
+.oshi-premium-controls label{font-size:12px;font-weight:800;color:#765965;display:grid;gap:7px}
+.oshi-premium-controls select,.oshi-premium-controls input{width:100%;min-height:44px;border:1px solid #e9cdd7;border-radius:12px;padding:9px 11px;background:#fff;color:#513d45;font-size:13px;font-family:inherit}
+.oshi-artist-fieldset{border:0;padding:0;margin:15px 0 12px}.oshi-artist-fieldset legend{font-size:12px;font-weight:850;color:#69495a;margin-bottom:10px}
+.oshi-artist-chips{display:flex;flex-wrap:wrap;gap:8px}.oshi-artist-chips label{display:inline-flex;gap:6px;align-items:center;border:1px solid #e9cbd5;border-radius:50px;padding:9px 12px;font-size:12px;font-weight:800;background:#fff9fa;color:#745363;cursor:pointer}
+.oshi-artist-chips input{accent-color:#af5a80}
+.oshi-premium-actions{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+.oshi-auto-btn{border:0;background:#a85176;color:white;font-size:14px;font-weight:850;padding:14px 23px;border-radius:100px;box-shadow:0 7px 18px #a8517630;min-height:46px;transition:transform .2s,background .2s}.oshi-auto-btn:hover{background:#954065;transform:translateY(-1px)}
+.oshi-auto-btn:disabled{opacity:.55;cursor:not-allowed}
+.oshi-mini-btn{background:#fff;border:1px solid #e2b7c6;color:#8c5270;padding:10px 14px;border-radius:100px;font-size:12px;font-weight:800;min-height:40px}
+.oshi-premium-hint,.oshi-premium-status{font-size:12px;line-height:1.75;color:#765b68;margin:10px 0;background:#fff7f1;padding:11px 13px;border-radius:11px}
+.oshi-premium-status{background:#fef4f7;border:1px solid #efd1da}
+.oshi-itinerary{display:grid;gap:11px;margin-top:17px}.oshi-itinerary-item{border:1px solid #f0dfe5;border-radius:16px;padding:16px;background:#fff;animation:oshiTierIn .32s ease both}
+.oshi-itinerary-row{display:flex;align-items:center;gap:12px}.oshi-itinerary-num{display:grid;place-items:center;border-radius:50%;background:#ffe1e8;color:#904c6d;font-size:12px;font-weight:900;min-width:40px;height:40px}
+.oshi-itinerary-title{flex:1;min-width:0}.oshi-itinerary-title b{display:block;font-size:15px;color:#48323d;margin-bottom:5px}.oshi-itinerary-title small{display:block;color:#826b74;font-size:11px;line-height:1.7}
+.oshi-itinerary-leg{margin:7px 0;padding:10px 13px;background:#fff8f4;border-radius:11px;font-size:11px;line-height:1.7;color:#7e626b;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:7px}
+.oshi-itinerary-leg a{color:#a45277;font-weight:800;text-decoration:underline}
+.oshi-plan-list{display:grid;gap:9px;margin-top:12px}.oshi-saved-row{padding:12px;border:1px solid #eedbe1;border-radius:13px;display:flex;align-items:center;gap:9px;justify-content:space-between;flex-wrap:wrap;background:#fff}
+.oshi-saved-row small{display:block;color:#947b85;margin-top:4px;font-size:11px}
+.oshi-promo-sheet{position:fixed;inset:0;background:#30222d99;z-index:99991;display:none;place-items:center;padding:18px}.oshi-promo-sheet[aria-hidden="false"]{display:grid}
+.oshi-promo-dialog{position:relative;background:#fffdfc;border-radius:24px;padding:26px;width:min(600px,100%);max-height:92dvh;overflow:auto;box-shadow:0 20px 80px #30112a44}
+.oshi-promo-dialog h3{font-size:23px;color:#4e3643;margin:9px 0}.oshi-promo-dialog p{font-size:12px;color:#7f6773;line-height:1.8}
+.oshi-close{position:absolute;top:17px;right:17px;width:35px;height:35px;border:0;border-radius:50%;background:#fff0f3;color:#975d78;font-size:22px}
+.oshi-plan-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.oshi-plan-card{background:#fff7f8;color:#784b64;border:2px solid #eed3df;border-radius:16px;padding:16px;text-align:left;display:grid;gap:7px}
+.oshi-plan-card[aria-pressed="true"]{border-color:#b56589;background:#ffeaf0}
+.oshi-plan-card strong{font-size:17px}.oshi-plan-card span{font-size:12px}.oshi-plan-detail{background:#fff7ef;border-radius:14px;padding:15px;color:#664f58;font-size:12px;line-height:2}
+.oshi-plan-detail b{color:#8c4e6b}.oshi-note-demo{font-size:11px;color:#996376;line-height:1.65;margin:11px 0}
+@keyframes oshiTierIn{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:620px){.oshi-tier{padding:10px 11px;min-height:72px}.oshi-tier b{font-size:13px}.oshi-tier span{font-size:10px}.oshi-mode-summary{padding:13px}.oshi-premium-board{padding:15px}.oshi-premium-controls{gap:10px}.oshi-premium-controls label{font-size:11px}.oshi-premium-head h3{font-size:17px}.oshi-plan-card{padding:13px}.oshi-promo-dialog{padding:20px}}
+@media(max-width:390px){.oshi-premium-controls{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.oshi-premium-body,.oshi-itinerary-item{animation:none!important}.oshi-tier,.oshi-auto-btn{transition:none!important}}
+
+
+/* ORIGINAL FILE css/style-16.css */
+
+.oshi-origin-feedback{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 2px;padding:11px 14px;border:1px solid #ead5da;border-radius:13px;background:#fff9f7;color:#795b69;font-size:12px;line-height:1.6}
+.oshi-origin-feedback[data-mode="gps"]{background:#fff0f5;border-color:#e3aac1}
+.oshi-origin-feedback[data-mode="warn"]{background:#fff8e9;border-color:#ead7bb}
+.oshi-origin-feedback .oshi-origin-message{flex:1 1 235px}
+.oshi-origin-feedback button{background:#ffced8;border:1px solid #ddaabb;border-radius:30px;min-height:36px;padding:8px 13px;color:#754658;font-size:12px;font-weight:800;cursor:pointer}
+.oshi-origin-feedback button:disabled{opacity:.55;cursor:wait}
+@media(max-width:600px){.oshi-origin-feedback{align-items:stretch}.oshi-origin-feedback button{width:100%}}
+
+
+/* ORIGINAL FILE css/style-17.css */
+
+.oshi-premium-confirm{margin:18px 0 8px;padding:19px 21px;background:linear-gradient(140deg,#fff,#fff2f6);border:1px solid #e9bbcd;border-radius:18px;box-shadow:0 8px 20px #9b69801a}
+.oshi-premium-confirm h4{margin:0 0 6px;font-size:16px;color:#784b60;letter-spacing:-.025em}
+.oshi-premium-confirm p{margin:0 0 15px;font-size:12px;line-height:1.75;color:#8d7280}
+.oshi-premium-confirm-button{display:block;width:100%;min-height:47px;padding:12px 19px;border:0;border-radius:13px;background:#ad537d;color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:background .2s,transform .2s}
+.oshi-premium-confirm-button:hover{background:#99406a;transform:translateY(-1px)}
+.oshi-premium-confirm-button:disabled{opacity:.65;cursor:wait}
+.oshi-premium-confirm-progress{margin:0 0 12px}.oshi-premium-confirm-progress[hidden]{display:none}
+.oshi-home-confirmed{display:block;margin:12px 0 0;padding:11px 17px;background:#fffaf8;border:1px solid #d5a0b7;border-radius:40px;color:#975273;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;text-align:center}
+.oshi-home-confirmed[hidden]{display:none!important}
+@media(max-width:700px){.oshi-premium-confirm{padding:16px}.oshi-premium-confirm h4{font-size:15px}.oshi-home-confirmed{margin:13px auto 0;max-width:360px;width:100%}}
+@media(prefers-reduced-motion:reduce){.oshi-premium-confirm-button{transition:none!important}}
+
+
+/* ORIGINAL FILE css/style-18.css */
+
+/* Same premium confirm visual language for the manual (FREE) course. */
+#courseResult #oshiSaveArea{
+  width:100%;max-width:850px;box-sizing:border-box;
+  margin:22px 0 20px;padding:25px 25px 23px;
+  border:1px solid #e9bbcd;border-radius:20px;
+  background:linear-gradient(140deg,#fff,#fff2f6);
+  box-shadow:0 8px 20px #9b69801a;
+}
+#oshiSaveArea #oshiSaveTitle{font-size:18px;line-height:1.4;color:#754254;font-weight:850;margin:0 0 8px}
+#oshiSaveArea #oshiSaveDesc{font-size:13px;line-height:1.7;color:#8e7581;margin:0 0 17px}
+#oshiSaveArea .oshi-save-actions{margin-top:0;display:block;width:100%}
+#oshiSaveArea #oshiSaveButton{
+  width:100%!important;max-width:none!important;display:block!important;
+  min-height:54px;padding:15px 18px!important;border:0;border-radius:14px;
+  background:#ad537d;color:#fff!important;font-family:inherit;
+  font-size:15px;font-weight:850;box-shadow:none;
+  transition:background .2s,transform .2s;
+}
+#oshiSaveArea #oshiSaveButton:hover{background:#99406a;transform:translateY(-1px)}
+#oshiSaveArea .oshi-progress-track,#oshiSaveArea .oshi-progress-number{display:none}
+#oshiSaveArea.oshi-confirm-running .oshi-progress-track{display:block;margin:13px 0 0}
+#oshiSaveArea.oshi-confirm-running .oshi-progress-number{display:block;margin:7px 0 12px}
+/* Match STEP 05 navigation in typography, dimensions and mobile behavior. */
+#oshiStep06 #step06Back{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:10px 19px;min-height:44px;margin:0;
+  border:1px solid #e9c5c6;border-radius:50px;background:#fffdfb;
+  color:#805d67;font-size:13px;font-weight:800;
+  box-shadow:0 1px 2px rgba(92,54,45,.05);
+  transition:transform .2s,background .2s;
+}
+#oshiStep06 #step06Back:hover{transform:translateX(-2px);background:#ffdddd}
+@media(max-width:650px){
+ #courseResult #oshiSaveArea{padding:19px 16px;margin:18px 0}
+ #oshiSaveArea #oshiSaveTitle{font-size:16px}
+ #oshiSaveArea #oshiSaveButton{font-size:14px;min-height:50px}
+}
+@media(prefers-reduced-motion:reduce){#oshiSaveArea #oshiSaveButton,#oshiStep06 #step06Back{transition:none}}
+
+
+/* ORIGINAL FILE css/style-19.css */
+
+#oshiViewPlans{white-space:normal;min-width:fit-content}
+.oshi-map-source-status{display:inline-block;margin:6px 0 4px;padding:4px 8px;border-radius:30px;background:#fff1f5;color:#875269;font-size:11px;font-weight:800}
+.oshi-popup-evidence{display:grid;gap:5px;margin:5px 0}
+.oshi-popup-evidence a{color:#a14d74;font-size:11px;font-weight:700;text-decoration:underline;overflow-wrap:anywhere}
+
+
+/* ORIGINAL FILE css/style-20.css */
+
+.oshi-a7-map-link{display:inline-flex;align-items:center;justify-content:center;min-height:33px;padding:7px 11px;margin:4px 6px 4px 0;border-radius:999px;background:#fff1f6;border:1px solid #e9c4d2;color:#85516b;text-decoration:none;font-size:11px;font-weight:800;line-height:1.4}
+.oshi-a7-map-link:hover{background:#ffdae7}.oshi-route-leg .oshi-a7-map-link{justify-self:start;max-width:100%}
+.oshi-course-spot .oshi-a7-map-link{font-size:10px}
+@media(max-width:640px){.oshi-a7-map-link{font-size:10px;padding:7px 9px}.oshi-route-leg .oshi-a7-map-link{width:100%}}
+
+
+/* ORIGINAL FILE css/style-21.css */
+
+#oshiSaveToast{position:fixed;left:50%;bottom:23px;transform:translate(-50%,18px);opacity:0;pointer-events:none;z-index:10090;max-width:min(92vw,540px);background:#74445b;color:white;border-radius:14px;padding:13px 18px;font-size:13px;font-weight:750;line-height:1.55;box-shadow:0 9px 28px #63334445;transition:transform .22s,opacity .22s;text-align:center}
+#oshiSaveToast.visible{transform:translate(-50%,0);opacity:1}#oshiSaveToast[data-kind="error"]{background:#873a4b}
+.oshi-shared-save-note{font-size:11px;line-height:1.65;color:#947283;margin:8px 0 12px;max-width:650px}
+@media(prefers-reduced-motion:reduce){#oshiSaveToast{transition:none}}
+
+
+/* ORIGINAL FILE css/style-22.css */
+
+/* Four-step main journey. The existing saved-route archive retains its original implementation. */
+#favorites .flow-progress{display:none!important}
+#favorites .flow-eyebrow{font-size:11px;letter-spacing:.1em}
+.oshi-step-enter{animation:oshiStepSlide .24s cubic-bezier(.2,.7,.2,1) both}
+@keyframes oshiStepSlide{from{opacity:.65;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
+/* Larger reachable touch targets without oversized typography. Keep the original palette. */
+@media (pointer:coarse){
+ button,.soft-button,.pink-button,.outline-button,.outline,.language,.oshi-quick-link,.oshi-mini-btn,.oshi-promo-btn,.oshi-tier,.course-controls button,.oshi-fav-actions button,.oshi-save-actions button,.oshi-leg-link,.nav-link-out,.oshi-detail-tabs button{min-height:44px}
+ .course-controls button,.oshi-detail-back,.oshi-detail-heart,.oshi-embedded-map-close,.detail-close{min-width:44px;min-height:44px}
+ .choose-box,#courseSelectList .choose-box,input[type=checkbox]{min-width:24px;min-height:24px}
+ .member-card,.group{min-height:110px}
+}
+/* Only visual button labels must remain single-line; allow button groups to move to next row. */
+button,.soft-button,.pink-button,.outline-button,.oshi-quick-link,.oshi-mini-btn,.oshi-promo-btn,.oshi-leg-link,.nav-link-out{white-space:nowrap;overflow-wrap:normal;word-break:keep-all;text-overflow:clip;flex-shrink:0}
+button span,button b,button strong,button small{white-space:nowrap}
+.flow-actionbar,.spot-actions,.place-actions,.oshi-fav-actions,.fav-controls,.course-controls,.oshi-save-actions,.member-footer,.selection-nav,.nav-right,.oshi-quick-nav,.oshi-mode-summary,.oshi-tier-switch{flex-wrap:wrap;min-width:0}
+.fav-item,.course-item,.spot-card,.course-config,.oshi-mode-summary{min-width:0;max-width:100%}
+.fav-main,.course-main,.spot-title,.course-name{min-width:0;overflow-wrap:anywhere}
+.flow-page,.selection,.member-page{overflow-x:clip}
+#spots .flow-actionbar .outline-button{background:#ffced8;color:#68404e;border-color:#e9bfc8;font-weight:800}
+@media(max-width:700px){
+ .flow-actionbar{gap:9px}
+ .flow-actionbar button{max-width:100%;font-size:clamp(11px,3vw,13px)}
+ .spot-actions button,.spot-actions a,.oshi-fav-actions button,.fav-controls button,.course-controls button{font-size:12px;padding:10px 12px}
+ .oshi-quick-link{font-size:clamp(10px,2.8vw,12px);padding:10px 11px}
+ .language{font-size:11px;padding:10px 11px}
+ .oshi-tier{padding:10px 12px}
+ .course-settings,.extra-filters{min-width:0}
+ .course-settings label{min-width:0;max-width:100%}
+ .course-settings select,.course-settings input{min-width:0}
+ .fav-item{flex-wrap:wrap;align-items:center;gap:10px}
+ .fav-controls,.oshi-fav-actions{margin-left:0;max-width:100%}
+ .flow-top{flex-wrap:wrap}
+}
+@media(max-width:370px){
+ .nav{padding:0 10px;gap:6px}.nav-right{gap:4px}.oshi-quick-nav{gap:4px}
+ .oshi-quick-link{padding:9px 7px;font-size:10px}.language{font-size:10px;padding:9px 7px}
+ .flow-page{padding-left:11px;padding-right:11px}
+ .flow-actionbar button{font-size:11px;padding:11px 12px}
+ .oshi-mode-summary{gap:8px}
+ .oshi-promo-btn{font-size:11px}
+ .course-settings label{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.oshi-step-enter{animation:none!important}}
+
+
+/* ORIGINAL FILE css/style-23.css */
+
+/* Keep the FREE creation action discoverable after the 4-step navigation change. */
+#oshiFreeBody .flow-actionbar:has(#createCourse){flex-wrap:wrap;align-items:center}
+#oshiCreateCourseMessage[hidden]{display:none!important}
+#oshiCreateCourseMessage{flex:0 0 100%;width:100%;max-width:720px;margin:7px auto 0;padding:12px 15px;border:1px solid #e6b2c1;border-radius:13px;background:#fff8fa;color:#8d4b68;font-size:12px;line-height:1.65;text-align:center;box-sizing:border-box}
+#originSelect[aria-invalid="true"]{border-color:#bc6589!important;outline:2px solid #f4c5d4;outline-offset:1px}
+@media(max-width:430px){#oshiCreateCourseMessage{padding:11px 13px;font-size:12px}#createCourse{max-width:100%;white-space:nowrap}}
+
+
+/* ORIGINAL FILE css/style-24.css */
+
+/* STEP 01 only: compact information, no modification to existing artist cards. */
+#selection .oshi-supported-artist-note{max-width:720px;margin:-11px auto 22px;padding:14px 20px 15px;border:1px solid #efcbd4;border-radius:17px;background:#fffaf8;text-align:center;box-shadow:0 2px 10px #9d65700c}
+#selection .oshi-supported-artist-note p{margin:0}
+#selection .oshi-supported-head{font-size:13px;font-weight:850;color:#8f526b;line-height:1.6}
+#selection .oshi-supported-names{display:flex;justify-content:center;gap:5px 13px;flex-wrap:wrap;margin:8px 0!important;font-size:11px;font-weight:850;color:#755563}
+#selection .oshi-supported-names span{white-space:nowrap;display:inline-block}
+#selection .oshi-supported-foot{font-size:11px;color:#927b82;line-height:1.6}
+#selection #futureArtists{display:block!important;max-width:760px;margin:20px auto 0;padding:21px 25px 19px;background:#fff8fa;border:1px solid #edc3d0;border-radius:19px;text-align:center;box-shadow:0 3px 14px rgba(130,70,90,.045)}
+#selection #futureArtists .future-head{font-size:17px;font-weight:850;line-height:1.55;color:#825068;margin:12px 0 7px}
+#selection #futureArtists .future-sub{font-size:12px;color:#806c75;line-height:1.7;margin:0}
+#selection .oshi-coming-badge{display:inline-block;background:#ffdfeb;color:#a65d7c;border:1px solid #edc0d0;border-radius:999px;padding:5px 12px;font-size:10px;font-weight:850;letter-spacing:.08em}
+#selection .oshi-coming-foot{font-size:10px;font-weight:800;color:#a66c83;margin:12px 0 0;line-height:1.5}
+#selection #futureArtists .oshi-future-compat{display:none!important}
+#selection .selection-bottom{margin-top:17px}
+@media(max-width:700px){#selection .gender-pick{margin-bottom:23px}#selection .oshi-supported-artist-note{margin:-8px auto 19px;padding:13px 12px}#selection .oshi-supported-head{font-size:12px}#selection .oshi-supported-names{gap:5px 10px;font-size:10px}#selection #futureArtists{margin-top:15px;padding:17px 14px}#selection #futureArtists .future-head{font-size:15px}#selection #futureArtists .future-sub{font-size:11px}}
+@media(max-width:350px){#selection .oshi-supported-head{font-size:11px}#selection .oshi-supported-names{gap:5px 8px}#selection #futureArtists .future-head{font-size:14px}}
+
+
+/* ORIGINAL FILE css/style-25.css */
+
+/* STEP 01 only. Never alter original gender tabs, group cards, or their handlers. */
+#selection #oshiSupportedArtistNote{
+  box-sizing:border-box;
+  max-height:190px;
+  overflow:hidden;
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+  transition:max-height 260ms ease,opacity 230ms ease,transform 260ms ease,
+             margin 260ms ease,padding 260ms ease,border-width 260ms ease;
+}
+#selection #oshiSupportedArtistNote.oshi-note-collapsed{
+  max-height:0!important;
+  margin-top:0!important;
+  margin-bottom:0!important;
+  padding-top:0!important;
+  padding-bottom:0!important;
+  border-top-width:0!important;
+  border-bottom-width:0!important;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-9px);
+  pointer-events:none;
+}
+@media (prefers-reduced-motion:reduce){
+  #selection #oshiSupportedArtistNote{transition:none!important;transform:none!important}
+}
+
+
+/* ORIGINAL FILE css/style-26.css */
+
+/* Phase 1: selection control clarity without changing the brand's pastel cards. */
+.save-spot,.oshi-unified-heart,.oshi-detail-heart{transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+.save-spot[aria-pressed="true"],.oshi-unified-heart.oshi-saved{background:#b95f84!important;color:#fff!important;border-color:#b95f84!important}
+#toCourse,#createCourse{white-space:nowrap;max-width:100%;width:auto;min-width:min(100%,290px);padding-inline:19px}
+#oshiPhase1Count{font-size:12px;line-height:1.6;color:#9d627e;margin:7px 0 9px;text-align:center;font-weight:800}
+.oshi-phase1-travel-note{margin:12px 0 18px;font-size:11px;line-height:1.7;color:#927985}
+.oshi-phase1-total{margin:18px 0 5px;font-size:13px;font-weight:800;color:#86536b}
+@media(max-width:420px){#toCourse,#createCourse{width:100%;font-size:12px;padding:13px 12px}.flow-actionbar{min-width:0;max-width:100%}}
+
+
+/* ORIGINAL FILE css/style-27.css */
+
+/* PHASE 4-2: demo coupon UI; isolated from routes and premium content */
+.oshi-coupon-nav{position:relative;min-height:40px}.oshi-coupon-count{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;border-radius:18px;background:#be6588;color:#fff;font-size:11px;display:grid;place-items:center;padding:0 4px;border:2px solid white}.oshi-coupon-count[hidden]{display:none!important}
+.oshi-coupon-spot-tag{display:inline-flex;gap:5px;align-items:center;background:#fff1f5;border:1px solid #e7c2cf;border-radius:20px;color:#a05e78;padding:4px 9px;font-size:11px;font-weight:750;white-space:nowrap;width:max-content;max-width:100%}
+.oshi-coupon-detail-btn{border:1px solid #e3b8c6;border-radius:28px;background:#fff5f8;color:#89526d;font:700 13px inherit;padding:9px 13px;min-height:42px;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:6px;justify-content:center}
+.oshi-coupon-detail-bar{position:relative;display:flex;justify-content:flex-end;padding:7px 8px;z-index:3;gap:8px}
+.oshi-coupon-shade{position:fixed;inset:0;background:rgba(37,24,34,.56);z-index:2147483400;display:grid;place-items:center;padding:14px}
+.oshi-coupon-shade[hidden]{display:none!important}
+.oshi-coupon-dialog{background:#fffdfb;border:1px solid #ebccd5;border-radius:23px;box-shadow:0 22px 75px #32182755;padding:22px;width:min(520px,100%);max-height:min(88dvh,800px);overflow-y:auto;overscroll-behavior:contain;color:#523b48}
+.oshi-coupon-dialog.wide{width:min(680px,100%)}
+.oshi-coupon-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.oshi-coupon-heading h2{font-size:19px;margin:0;color:#764f65}.oshi-coupon-x{border:1px solid #edd3dc;background:white;border-radius:50%;width:40px;height:40px;flex:none;cursor:pointer;color:#80566a;font-size:20px}
+.oshi-coupon-ticket{border:2px dashed #e8b7c8;background:linear-gradient(130deg,#fff9f7,#ffeff4);border-radius:18px;padding:18px;display:grid;gap:9px;margin-bottom:14px}
+.oshi-coupon-kicker{font-size:11px;letter-spacing:.09em;font-weight:900;color:#986782}.oshi-coupon-value{font-size:clamp(21px,5vw,28px);font-weight:900;color:#a65c78;line-height:1.3;overflow-wrap:anywhere}.oshi-coupon-place{font-size:16px;font-weight:800}.oshi-coupon-benefit{font-size:14px;line-height:1.6}
+.oshi-coupon-note{font-size:12px;color:#836e79;line-height:1.6;margin:8px 0 14px}
+.oshi-coupon-actions{display:flex;gap:8px;flex-wrap:wrap}.oshi-coupon-actions button,.oshi-coupon-tabs button{font-family:inherit;border-radius:14px;padding:12px 15px;min-height:44px;cursor:pointer;font-weight:800;font-size:13px;white-space:nowrap}.oshi-coupon-primary{background:#bd7894;border:1px solid #bd7894;color:white;flex:1}.oshi-coupon-secondary{background:white;border:1px solid #e2becb;color:#805368}.oshi-coupon-actions button:disabled{opacity:.66;cursor:default}
+.oshi-coupon-tabs{display:flex;gap:8px;margin:12px 0}.oshi-coupon-tabs button{flex:1;background:#fff7f9;border:1px solid #edcad7;color:#835b70}.oshi-coupon-tabs button[aria-selected="true"]{background:#bd7894;color:white;border-color:#bd7894}
+.oshi-coupon-list{display:grid;gap:12px}.oshi-coupon-item{border:1px solid #f0d1dc;border-radius:16px;padding:14px;background:#fffbf9}.oshi-coupon-item.used{filter:saturate(.65);background:#f8f5f5}.oshi-coupon-item .oshi-coupon-ticket{padding:12px;margin:8px 0}.oshi-coupon-item .oshi-coupon-value{font-size:21px}.oshi-coupon-empty{padding:26px 10px;color:#886c7b;text-align:center;line-height:1.8}
+.oshi-coupon-confirm{display:grid;gap:12px}.oshi-coupon-confirm h3{margin:0;color:#85566c;font-size:18px}.oshi-coupon-confirm p{margin:0;line-height:1.7}
+@media(max-width:540px){.oshi-coupon-nav{padding:9px 8px!important}.oshi-coupon-nav .oshi-quick-text{font-size:11px}.oshi-coupon-dialog{padding:15px}.oshi-coupon-actions{flex-direction:column}.oshi-coupon-actions button{width:100%}.oshi-coupon-detail-bar{padding:6px}.nav-right:has(.oshi-coupon-nav){gap:5px}.oshi-quick-nav:has(.oshi-coupon-nav){gap:4px;flex-wrap:wrap;justify-content:flex-end}.oshi-quick-nav:has(.oshi-coupon-nav) .oshi-quick-link{padding:8px 9px;font-size:11px}}
+
+
+/* ORIGINAL FILE css/style-28.css */
+
+/* Phase 5 – lightweight hero copy, controls and mobile header polish. */
+.oshi-hero-audience{margin:9px 0 8px;color:#9e6376;font-weight:700;font-size:clamp(12px,1.8vw,15px);line-height:1.55;letter-spacing:.01em}
+.hero .description{line-height:1.8;overflow-wrap:anywhere;max-width:39em}
+@media(max-width:430px){.hero .oshi-hero-audience{margin-top:7px}.hero .description{font-size:clamp(12px,3.7vw,14px);line-height:1.7}.oshi-quick-link,.oshi-coupon-nav{max-width:100%}.oshi-quick-text{white-space:nowrap}.oshi-coupon-nav{flex-shrink:0}}
+@media(max-width:430px){#navFavorites .oshi-quick-text{font-size:0!important;white-space:nowrap}#navFavorites .oshi-quick-text::after{content:"コース";font-size:12px;font-weight:650}html[lang="ko"] #navFavorites .oshi-quick-text::after{content:"코스"}}
+@media(max-width:375px){.oshi-quick-link{padding-inline:8px!important;gap:4px!important}.oshi-quick-text{font-size:11px!important}}
+@media(prefers-reduced-motion:reduce){.oshi-coupon-ticket,.oshi-p41-premium{transition:none!important}}
+
+
+/* ORIGINAL FILE css/style-29.css */
+
+/* OSHIMICHI V6 – only map/spot cards and existing control polish */
+#spotList .spot-card{position:relative;box-sizing:border-box;border:2px solid #DB6397!important;box-shadow:0 0 0 1px #F8C8DD,0 5px 17px rgba(219,99,151,.17)!important;transition:border-color .22s,box-shadow .22s,background-color .22s,transform .2s;padding-top:max(62px,3.55rem)}
+#spotList .spot-card:hover{border-color:#C74780!important;box-shadow:0 0 0 2px #F8C8DD,0 5px 22px rgba(199,71,128,.26)!important;transform:translateY(-1px)}
+#spotList .spot-card.oshi-v6-picked{border-color:#C74780!important;background-color:#FFF9FC;box-shadow:0 0 0 2px #F8C8DD,0 3px 17px rgba(199,71,128,.28)!important}
+#spotList .spot-card.oshi-v6-mapfocus{border-color:#D74A8C!important;box-shadow:0 0 0 3px #D74A8C,0 4px 20px #F8C8DD!important}
+#spotList .spot-card .spot-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#spotList .spot-card .spot-actions>.save-spot{width:max-content!important;position:absolute;top:12px;right:12px;max-width:calc(100% - 24px);min-height:44px;min-width:0;padding:9px 14px;white-space:nowrap;z-index:2;box-sizing:border-box;transition:transform .2s,background-color .2s}
+#spotList .spot-card .spot-actions>.save-spot[aria-pressed="true"]{background:#C74780!important;color:white!important;border-color:#C74780!important}
+#spotList .spot-card .spot-actions>.save-spot.oshi-v6-pop{animation:oshi-v6-pop .48s ease-out both}
+@keyframes oshi-v6-pop{0%{transform:scale(1)}40%{transform:scale(1.09)}80%{transform:scale(.98)}100%{transform:scale(1)}}
+#spotList .spot-card .oshi-v6-spark{position:absolute;top:0;right:10%;color:#C74780;pointer-events:none;animation:oshi-v6-spark .48s ease-out both;z-index:3}
+@keyframes oshi-v6-spark{0%{opacity:0;transform:translateY(18px) scale(.6)}35%{opacity:1}100%{opacity:0;transform:translateY(-15px) scale(1.2)}}
+#spotList .spot-card:has(.oshi-v6-coupon)>.oshi-coupon-spot-tag{display:none!important}
+#spotList .spot-card .oshi-v6-coupon{margin:10px 0;padding:11px 12px;border:1px solid #DB6397;border-radius:13px;background:#FFF0F6;display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.oshi-v6-coupon .oshi-v6-coupon-copy{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 155px}
+.oshi-v6-coupon-copy strong{font-size:1.05rem;color:#99315D;line-height:1.3}
+.oshi-v6-coupon-copy small{font-size:.76rem;line-height:1.4;color:#78455D}
+.oshi-v6-coupon button{white-space:nowrap;border-radius:999px;border:1px solid #C74780;background:#C74780;color:white;min-height:42px;padding:9px 13px;font-weight:700;cursor:pointer}
+.oshi-v6-coupon button:focus-visible,#spotList .spot-card button:focus-visible{outline:3px solid #C74780;outline-offset:3px}
+.oshi-v6-map-links{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;align-items:center}
+.oshi-v6-map-links a{font-size:.77rem;text-decoration:none;padding:8px 10px;border-radius:999px;border:1px solid #DDD;white-space:nowrap;min-height:38px;box-sizing:border-box;display:inline-flex;align-items:center}
+.oshi-v6-map-links .v6-kakao{background:#FFF4BB;color:#4C3A1D;border-color:#E9D16E}.oshi-v6-map-links .v6-naver{background:#E8F8EC;color:#167B3B;border-color:#A9DAB6}.oshi-v6-map-links .v6-google{background:white;color:#305FA9;border-color:#B7C5DF}
+.oshi-map-compact{border:1.5px solid #DB6397;border-radius:12px;box-shadow:0 0 8px #F8C8DD;max-width:100%;box-sizing:border-box}
+#detailRoot .oshi-detail-heart,#detailRoot .oshi-original-fav,#detailRoot .detail-save{min-height:42px;white-space:nowrap}
+#detailRoot .oshi-v6-detail-links{margin:12px 0}
+#detailRoot .oshi-v6-detail-course{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+#detailRoot .oshi-v6-detail-course button{border:1px solid #C74780;background:#FFF0F6;color:#9B3866;padding:9px 12px;border-radius:999px;min-height:42px;font-weight:700;white-space:nowrap}
+#detailRoot .oshi-coupon-detail-bar{position:relative;z-index:4}
+.oshi-v6-removed{padding:8px 10px;background:#FFF3F6;color:#8A4A65;border-radius:8px;margin-top:6px;font-size:.82rem}
+#oshiPhase2Selected{display:none!important}.oshi-v6-mode-hint{font-size:.85rem;line-height:1.5;color:#815F72;margin:8px 0 9px}
+.flow-back,.back,#step06Back{min-height:44px!important;padding:10px 18px!important;font-size:14px!important;font-weight:700!important;border-radius:999px!important;white-space:nowrap!important;box-sizing:border-box}
+@media(max-width:430px){#spotList .spot-card{padding-top:66px}#spotList .spot-card .spot-actions>.save-spot{font-size:12px;padding:9px 12px}#spotList .spot-card .oshi-v6-coupon{padding:9px}.oshi-v6-map-links a{font-size:.73rem;padding:8px 9px}#detailRoot .oshi-v6-detail-course{justify-content:flex-end}}
+@media(prefers-reduced-motion:reduce){#spotList .spot-card,#spotList .spot-card .spot-actions>.save-spot{transition:none!important;transform:none!important}#spotList .spot-card .spot-actions>.save-spot.oshi-v6-pop,#spotList .spot-card .oshi-v6-spark{animation:none!important}}
+
+
+/* ORIGINAL FILE css/style-30.css */
+
+/* Phase 7 — additive styles; existing cards and navigation remain intact */
+#selection #futureArtists{display:none!important}
+#selection .group-grid>.oshi-v7-coming{min-width:0;min-height:225px;border:2px dashed #d98bae;border-radius:22px;background:linear-gradient(155deg,#fff8fb,#f8eaf0);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;text-align:center;padding:20px;color:#985172;box-shadow:0 8px 20px #d780ad18}
+.oshi-v7-coming-glow{font-size:30px;color:#d16b9e}.oshi-v7-coming strong{font-size:1.14rem;letter-spacing:.09em}.oshi-v7-coming p{margin:0;line-height:1.5;font-size:.86rem}
+.oshi-v7-route-coupon{margin:8px 0;padding:9px 11px;border:1px solid #e4a2bd;border-radius:12px;background:#fff3f8;color:#8c3d67;font-size:.82rem;display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}.oshi-v7-route-coupon button{padding:7px 12px;min-height:38px;background:#fff;border:1px solid #cf81a5;border-radius:999px;color:#923a68;cursor:pointer}
+#oshiV7RequestOpen,.oshi-v7-mainbutton{min-height:44px;border:1px solid #d27c9c;border-radius:999px;background:#fff;color:#9d3569;padding:10px 14px;font-weight:750;cursor:pointer;white-space:normal;max-width:100%}
+#oshiV7RequestOpen:hover,.oshi-v7-mainbutton:hover{background:#ffeaf2}
+.oshi-v7-detail-action{width:100%;min-height:44px;margin-top:10px;background:#fce7f0;color:#8d295a;border:1px solid #d68aaa;border-radius:12px;font-weight:750;cursor:pointer}
+.oshi-v7-review{margin:18px 0;padding:18px;border:1px solid #e8c4d3;border-radius:17px;background:#fffbfc;color:#684357}
+.oshi-v7-review h3{margin:0 0 8px;font-size:1.08rem;color:#9b4571}.oshi-v7-review small{display:block;font-size:.78rem;line-height:1.6;color:#886b78;margin-top:10px}
+.oshi-v7-review-list{margin:12px 0;display:grid;gap:10px}.oshi-v7-review-entry{padding:11px;border:1px solid #edd4df;border-radius:12px;background:#fff;overflow-wrap:anywhere}.oshi-v7-review-entry p{white-space:pre-wrap;margin:6px 0}
+.oshi-v7-review form{display:grid;gap:9px}.oshi-v7-review input,.oshi-v7-review textarea,.oshi-v7-review select,.oshi-v7-modal input,.oshi-v7-modal textarea{font:inherit;width:100%;box-sizing:border-box;border:1px solid #dfb8c8;border-radius:10px;padding:10px;min-height:44px;background:#fff;color:#513445}
+.oshi-v7-review textarea,.oshi-v7-modal textarea{min-height:76px;resize:vertical}.oshi-v7-review button{min-height:40px;border-radius:10px;padding:7px 12px;border:1px solid #d99fba;background:#fff4f8;color:#853b60;cursor:pointer}.oshi-v7-review-btns{display:flex;flex-wrap:wrap;gap:8px}.oshi-v7-review .oshi-v7-primary{background:#d75990;color:#fff}
+.oshi-v7-modal-shade[hidden]{display:none!important}.oshi-v7-modal-shade{position:fixed;inset:0;z-index:100200;background:#2d19288a;display:grid;place-items:center;padding:14px}.oshi-v7-modal{width:min(470px,100%);max-height:calc(100dvh - 32px);overflow:auto;box-sizing:border-box;background:#fffafc;border:2px solid #df99b6;border-radius:22px;padding:20px;box-shadow:0 18px 60px #2e112a44}.oshi-v7-modal h3{margin-top:0}.oshi-v7-modal form{display:grid;gap:12px}.oshi-v7-modal label{display:grid;gap:5px}.oshi-v7-modal-actions{display:flex;flex-wrap:wrap;gap:8px}.oshi-v7-modal-actions button{min-height:44px;border-radius:999px;padding:8px 17px;border:1px solid #d99bb8;background:#fff;cursor:pointer}.oshi-v7-modal-actions .oshi-v7-primary{background:#d65b8f;color:#fff}.oshi-v7-rebook{padding:14px;border:1px solid #e8c5d4;border-radius:16px;background:#fff9fc;margin:14px 0}.oshi-v7-rebook h3{margin:0 0 9px}.oshi-v7-rebook .oshi-v7-rebook-controls{display:flex;gap:8px;flex-wrap:wrap}.oshi-v7-rebook p{font-size:.84rem;margin:5px 0 12px}.oshi-v7-reserve{padding:12px;border:1px solid #efd6df;border-radius:12px;background:#fffbfc;margin:16px 0;line-height:1.6}.oshi-v7-reserve a{color:#a33868;font-weight:700;text-decoration:underline}
+@media(min-width:600px){#selection .group-grid>.oshi-v7-coming{min-height:356px}}
+@media(min-width:360px) and (max-width:599px){#selection .group-grid>.oshi-v7-coming{min-height:273px}}
+@media(max-width:359px){#selection .group-grid>.oshi-v7-coming{min-height:243px;padding:7px;gap:5px}.oshi-v7-coming-glow{font-size:22px}.oshi-v7-coming strong{font-size:.87rem}.oshi-v7-coming p{font-size:.72rem}#oshiV7RequestOpen{min-height:38px;padding:5px;font-size:.68rem;line-height:1.15;overflow-wrap:anywhere}}
+@media(min-width:360px) and (max-width:430px){#selection .group-grid>.oshi-v7-coming{padding:12px;gap:7px}.oshi-v7-coming strong{font-size:1rem}.oshi-v7-coming p{font-size:.77rem}#oshiV7RequestOpen{padding:8px 9px;font-size:.77rem;overflow-wrap:anywhere}}
+@media(max-width:430px){.oshi-v7-review{padding:12px}}
+
+
+/* ORIGINAL FILE css/style-31.css */
+
+/* Phase 8: animations are only triggered by real selection events. */
+@keyframes oshiV8Bounce{0%{transform:scale(1)}28%{transform:scale(1.15)}57%{transform:scale(.96)}78%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes oshiV8Flash{0%,100%{box-shadow:0 0 12px #f8c8dd}45%{box-shadow:0 0 22px 5px #db6397}}
+@keyframes oshiV8Float{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:1}100%{opacity:0;transform:translate(calc((var(--i) - 1.5)*15px),-31px) scale(1.15)}}
+.oshi-v8-bounce{animation:oshiV8Bounce .63s ease-out!important;transform-origin:center;position:relative;z-index:2}
+.spot-card.oshi-v8-flash{animation:oshiV8Flash .65s ease-out!important}
+.oshi-v8-burst{position:absolute;pointer-events:none;inset:0;overflow:visible;z-index:9}
+.oshi-v8-burst span{position:absolute;left:75%;top:0;color:#d74a8c;font-size:16px;animation:oshiV8Float .62s ease-out both;animation-delay:calc(var(--i)*25ms)}
+.oshi-v8-review{margin:12px 0!important;padding:11px 12px!important;border:1px solid #eddce2!important;background:#fffefa!important;border-radius:14px!important}
+.oshi-v8-review-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.oshi-v8-review h3{font-size:14.5px!important;margin:0!important;color:#87566c}
+.oshi-v8-review-write,.oshi-v8-review-more{font-size:12px!important;min-height:44px!important;white-space:nowrap}
+.oshi-v8-review .oshi-v7-review-list{margin:7px 0!important;gap:6px!important}
+.oshi-v8-review .oshi-v7-review-entry{padding:8px 10px!important;border-color:#f0e3e7!important}
+.oshi-v8-review .oshi-v7-review-entry p{font-size:13px;margin:4px 0!important}
+.oshi-v8-review small{font-size:12px!important;margin-top:4px!important}
+.oshi-v8-review form[hidden]{display:none!important}
+.oshi-v8-review-form{margin-top:9px;display:grid;gap:6px!important}
+.oshi-v8-review-form label{font-size:13px}
+.oshi-v8-review-form textarea{min-height:62px!important;resize:vertical}
+.oshi-v8-review-stars{display:flex;gap:3px}.oshi-v8-review-stars .oshi-v8-star{border:0;background:transparent;color:#ae8954;font-size:25px;min-width:42px;min-height:44px;padding:0}
+/* Locked cards contain only neutral labels, no photo, venue name or address. */
+#spotList .spot-card.oshi-v8-locked{border:2px solid #c5a36a!important;background:#fffcf7!important;box-shadow:0 0 13px #ecd7ac!important;min-width:0}
+.oshi-v8-lock-art{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:115px;background:#f1e4d8;color:#80633f;border-radius:14px;margin:8px 0;gap:5px}
+.oshi-v8-lock-art span{font-size:34px}.oshi-v8-lock-art strong{font-size:14px;letter-spacing:.1em}
+.oshi-v8-lock-note{color:#80633f;font-size:13px}
+.oshi-v8-lock-cta{border:1px solid #b69760!important;background:#b69760!important;color:white!important;min-height:44px;white-space:nowrap;border-radius:11px;padding:8px 12px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.oshi-v8-bounce,.spot-card.oshi-v8-flash,.oshi-v8-burst span{animation:none!important}.oshi-v8-burst{display:none}}
+
+
+/* ORIGINAL FILE css/style-32.css */
+
+/* v8.1: relocate existing controls onto the image, with no spacer row */
+#detailRoot .oshi-detail-panel,#detailRoot .oshi-unified-dialog,#detailRoot .detail-dialog{position:relative;box-sizing:border-box}
+#detailRoot .oshi-detail-hero,#detailRoot .oshi-editorial-hero{position:relative;isolation:isolate}
+#detailRoot .oshi-v81-close-slot{position:absolute;right:12px;top:12px;z-index:23;display:flex;align-items:center;justify-content:flex-end}
+#detailRoot .oshi-v81-actions{position:absolute;right:12px;top:65px;z-index:22;display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:7px;max-width:calc(100% - 24px);pointer-events:none}
+#detailRoot .oshi-v81-actions>*{pointer-events:auto}
+#detailRoot .oshi-v81-actions .oshi-v6-detail-course,#detailRoot .oshi-v81-actions .oshi-coupon-detail-bar{position:static!important;display:flex!important;align-items:center;justify-content:flex-end!important;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;gap:6px}
+#detailRoot .oshi-v81-actions .oshi-v6-detail-course:empty,#detailRoot .oshi-v81-actions .oshi-coupon-detail-bar:empty{display:none!important}
+#detailRoot .oshi-v81-close-slot .oshi-detail-close,#detailRoot .oshi-v81-close-slot .oshi-unified-close,#detailRoot .oshi-v81-close-slot .detail-close,#detailRoot .oshi-detail-back,#detailRoot .oshi-editorial-back{box-sizing:border-box!important;float:none!important;position:absolute;top:12px!important;left:12px!important;right:auto!important;margin:0!important;min-width:44px!important;width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;border-radius:50%!important;border:1px solid rgba(231,204,217,.95)!important;background:rgba(255,255,255,.95)!important;box-shadow:0 3px 13px rgba(68,37,52,.17)!important;display:grid!important;place-items:center!important;color:#9a4d73!important;font-size:20px!important;line-height:1!important;z-index:24!important;cursor:pointer}
+#detailRoot .oshi-v81-close-slot .oshi-detail-close,#detailRoot .oshi-v81-close-slot .oshi-unified-close,#detailRoot .oshi-v81-close-slot .detail-close{position:static!important}
+#detailRoot .oshi-v81-actions .oshi-detail-heart,#detailRoot .oshi-v81-actions .oshi-unified-heart,#detailRoot .oshi-v81-actions .detail-save,#detailRoot .oshi-v81-actions .oshi-original-fav,#detailRoot .oshi-v81-actions .oshi-coupon-detail-btn{position:relative!important;top:auto!important;right:auto!important;left:auto!important;width:auto!important;min-width:0!important;max-width:100%!important;height:38px!important;min-height:38px!important;border-radius:999px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;padding:7px 12px!important;font-size:12.5px!important;font-weight:750!important;line-height:1!important;letter-spacing:-.02em!important;white-space:nowrap!important;border:1px solid #db6397!important;background:rgba(255,245,250,.97)!important;color:#a03b70!important;box-shadow:0 2px 8px rgba(83,35,59,.14)!important;transform-origin:center!important;isolation:isolate}
+#detailRoot .oshi-v81-actions .oshi-v81-picked{background:#c74780!important;border-color:#c74780!important;color:white!important}
+#detailRoot .oshi-v81-actions button:focus-visible,#detailRoot .oshi-v81-close-slot button:focus-visible{outline:3px solid #bc608b!important;outline-offset:3px!important}
+#detailRoot .oshi-v81-actions .oshi-v6-detail-course button,#detailRoot .oshi-v81-actions .oshi-coupon-detail-bar button{box-sizing:border-box}
+#detailRoot .oshi-detail-maincard,#detailRoot .oshi-editorial-card{box-sizing:border-box}
+#detailRoot .oshi-detail-panel>.oshi-v6-detail-course,#detailRoot .oshi-detail-panel>.oshi-coupon-detail-bar,#detailRoot .oshi-unified-dialog>.oshi-v6-detail-course,#detailRoot .oshi-unified-dialog>.oshi-coupon-detail-bar{height:0!important;padding:0!important;margin:0!important}
+#detailRoot .oshi-v81-generic-hero{position:relative;min-height:80px;isolation:isolate}
+#detailRoot .oshi-v81-generic-hero .oshi-v81-actions{top:62px}
+/* Tiny, natural review summary; keep touch targets accessible */
+#detailRoot .oshi-v7-review.oshi-v8-review{width:auto!important;max-width:680px!important;box-sizing:border-box!important;margin:13px clamp(14px,3vw,24px) 16px!important;padding:11px 12px!important;min-height:0!important;height:auto!important;display:block!important;background:#fffafc!important;border:1px solid #efdae3!important;border-radius:13px!important;box-shadow:none!important;flex:none!important}
+#detailRoot .oshi-v8-review-head{min-height:38px;gap:5px;align-items:center}
+#detailRoot .oshi-v8-review h3{margin:0!important;display:inline-flex;align-items:center;gap:5px;font-size:14.5px!important;line-height:1.35!important;font-weight:750;color:#765461!important}
+#detailRoot .oshi-v81-chat-icon{width:16px;height:16px;stroke:#b56c8a;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+#detailRoot .oshi-v8-review-write{height:36px!important;min-height:36px!important;padding:7px 10px!important;border:1px solid #e6bdd0!important;background:#fff!important;color:#b04f80!important;border-radius:999px!important;font-size:12px!important;line-height:1!important;font-weight:700!important;white-space:nowrap!important;box-shadow:none!important}
+#detailRoot .oshi-v8-review-write::before{content:'+';font-size:14px;margin-right:5px;font-weight:700}
+#detailRoot .oshi-v7-review-list{margin:3px 0!important;gap:6px!important;display:grid!important}
+#detailRoot .oshi-v7-review-list>p{margin:1px 0!important;font-size:12.5px!important;line-height:1.5!important;color:#a17a8a}
+#detailRoot .oshi-v8-review small{margin:4px 0 0!important;font-size:11.5px!important;line-height:1.4!important;color:#a17a8a!important}
+#detailRoot .oshi-v7-review-entry{padding:8px 10px!important;border:1px solid #f1dce5!important;background:#fff!important;border-radius:10px!important;font-size:12.5px!important;line-height:1.55!important}
+#detailRoot .oshi-v7-review-entry p{margin:4px 0!important}
+#detailRoot .oshi-v8-review-form[hidden],#detailRoot .oshi-v8-review-more[hidden]{display:none!important}
+#detailRoot .oshi-v8-review-form{margin-top:8px!important;padding-top:8px!important;gap:6px!important}
+#detailRoot .oshi-v8-review-form textarea{min-height:60px!important;resize:vertical!important}
+#detailRoot .oshi-v8-review-more{margin-top:5px!important;padding:5px 8px!important;font-size:12px!important;min-height:32px!important}
+#detailRoot .oshi-v6-detail-links,#detailRoot .oshi-v7-reserve{margin-bottom:12px}
+/* Only the legacy course-add toast is suppressed; coupon, route-save and review notices remain. */
+#oshiUnifiedToast{display:none!important}
+/* A single stable heart animation – no extra status bubble */
+@keyframes oshiV81Bop{0%,100%{transform:scale(1)}32%{transform:scale(1.1)}59%{transform:scale(.96)}76%{transform:scale(1.03)}}
+@keyframes oshiV81Hearts{0%{opacity:0;transform:translate(-50%,-50%) scale(.25)}20%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.03) rotate(var(--rot))}}
+.oshi-v81-pop{animation:oshiV81Bop .70s cubic-bezier(.2,.8,.2,1) both!important}
+.oshi-v81-float{position:fixed!important;top:var(--y);left:var(--x);color:var(--color);font-size:var(--size);line-height:1;z-index:12080;pointer-events:none!important;user-select:none;animation:oshiV81Hearts .75s ease-out both;will-change:transform,opacity}
+@media(max-width:430px){#detailRoot .oshi-v81-actions{top:63px;right:10px;gap:5px}#detailRoot .oshi-v81-actions .oshi-detail-heart,#detailRoot .oshi-v81-actions .oshi-unified-heart,#detailRoot .oshi-v81-actions .detail-save,#detailRoot .oshi-v81-actions .oshi-coupon-detail-btn{font-size:11.5px!important;padding:7px 9px!important;height:37px!important;min-height:37px!important}#detailRoot .oshi-v81-close-slot{right:10px;top:10px}#detailRoot .oshi-v7-review.oshi-v8-review{margin-left:15px!important;margin-right:15px!important}}
+@media(prefers-reduced-motion:reduce){.oshi-v81-pop,.oshi-v81-float{animation:none!important}.oshi-v81-float{display:none!important}}
+
+
+/* ORIGINAL FILE css/style-33.css */
+
+/* A stable-width control: only the icon/wording varies with selection. */
+#detailRoot .oshi-v81-actions .oshi-detail-heart,
+#detailRoot .oshi-v81-actions .oshi-unified-heart,
+#detailRoot .oshi-v81-actions .detail-save,
+#detailRoot .oshi-v81-actions .oshi-original-fav{
+ box-sizing:border-box!important;width:163px!important;min-width:163px!important;max-width:163px!important;
+ height:38px!important;min-height:38px!important;white-space:nowrap!important;
+ flex:none!important;text-align:center!important;letter-spacing:-.035em!important;
+}
+#spotList .save-spot,.oshi-map-compact-favorite{white-space:nowrap;box-sizing:border-box}
+/* Photo labels have been removed from the source template, no empty placeholder. */
+@media(max-width:430px){
+ #detailRoot .oshi-v81-actions .oshi-detail-heart,
+ #detailRoot .oshi-v81-actions .oshi-unified-heart,
+ #detailRoot .oshi-v81-actions .detail-save,
+ #detailRoot .oshi-v81-actions .oshi-original-fav{
+  width:155px!important;min-width:155px!important;max-width:155px!important;
+  height:37px!important;min-height:37px!important;padding:7px 6px!important;font-size:11.5px!important;
+ }
+}
+
+
+/* ORIGINAL FILE css/style-34.css */
+
+/* A single pill language/status style for every existing course-add control. */
+#spotList .spot-card .save-spot,
+#spotMap .oshi-map-compact .oshi-map-compact-favorite,
+#detailRoot .oshi-v81-actions .oshi-detail-heart,
+#detailRoot .oshi-v81-actions .oshi-unified-heart,
+#detailRoot .oshi-v81-actions .detail-save,
+#detailRoot .oshi-v81-actions .oshi-original-fav{
+  box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  flex:0 0 auto!important;width:174px!important;min-width:174px!important;max-width:174px!important;
+  min-height:38px!important;height:38px!important;padding:7px 8px!important;border-radius:999px!important;
+  white-space:nowrap!important;line-height:1.1!important;font-size:12px!important;font-weight:750!important;
+  letter-spacing:-.04em!important;background:#fff0f6!important;border:1px solid #db6397!important;
+  color:#a03b70!important;box-shadow:0 2px 8px #53233b18!important;
+}
+#spotList .spot-card .save-spot[aria-pressed="true"],
+#spotMap .oshi-map-compact .oshi-map-compact-favorite[aria-pressed="true"],
+#detailRoot .oshi-v81-actions .oshi-v81-picked{background:#c74780!important;color:white!important;border-color:#c74780!important}
+#spotList .spot-card .save-spot .oshi-heart-icon{display:none!important}
+#spotMap .oshi-map-compact .oshi-v6-map-links,
+#spotMap .oshi-map-compact .oshi-v6-detail-links{display:none!important}
+/* Only the STEP 03 marker popup, not the route/map view, has two compact actions. */
+#spotMap .oshi-map-compact{gap:7px!important}
+#spotMap .oshi-map-compact .oshi-map-compact-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.62fr)!important;align-items:center;gap:7px!important;min-width:0;}
+#spotMap .oshi-map-compact .oshi-map-compact-actions>button{height:42px!important;min-height:42px!important;max-width:100%!important;min-width:0!important;font-size:11.5px!important;line-height:1!important;white-space:nowrap!important;box-sizing:border-box!important;padding:7px 5px!important}
+#spotMap .oshi-map-compact .oshi-map-compact-actions .oshi-map-compact-favorite{width:100%!important;max-width:100%!important;font-size:11px!important;letter-spacing:-.055em!important}
+/* Move supplementary map shortcuts into the original location tab rather than below reviews. */
+#detailRoot .oshi-v82-location-links{margin:12px 0 2px!important;padding:0!important}
+#detailRoot .oshi-unified-body [data-panel="1"] .oshi-v82-location-links{display:flex;flex-wrap:wrap;gap:7px}
+
+#detailRoot #oshiV7Review{display:block;box-sizing:border-box!important;width:calc(100% - 32px)!important;max-width:680px!important;margin:12px auto 16px!important;min-width:0!important;flex:none!important;}
+#detailRoot .oshi-v8-review-head{display:flex;align-items:center;justify-content:space-between;gap:7px;}
+#detailRoot .oshi-v8-review h3,#detailRoot .oshi-v8-review-list,#detailRoot .oshi-v8-review-list p{text-align:left!important}
+@media(max-width:430px){#spotList .spot-card .save-spot{width:174px!important;min-width:174px!important;max-width:174px!important;font-size:11.3px!important}
+ #spotMap .oshi-map-compact{width:min(275px,calc(100vw - 70px))!important}
+ #spotMap .oshi-map-compact .oshi-map-compact-actions .oshi-map-compact-favorite{font-size:10.5px!important}
+ #detailRoot #oshiV7Review{width:calc(100% - 30px)!important;max-width:calc(100% - 30px)!important;margin:12px auto 16px!important}}
+@media(prefers-reduced-motion:reduce){#spotList .spot-card .save-spot,#spotMap .oshi-map-compact-favorite{transition:none!important}}
+
+
+/* ORIGINAL FILE css/style-35.css */
+
+/* The reservation box follows the existing centered review box, not the full dialog. */
+#detailRoot #oshiV7Reservation,
+#detailRoot #oshiV7Review{
+ box-sizing:border-box!important;width:calc(100% - 32px)!important;max-width:680px!important;
+ margin-inline:auto!important;min-width:0!important;flex:none!important;
+}
+#detailRoot #oshiV7Reservation{
+ margin-top:12px!important;margin-bottom:8px!important;padding:11px 12px!important;
+ border:1px solid #EFDAE3!important;border-radius:14px!important;background:#FFFAFC!important;
+ color:#765461!important;line-height:1.5!important;
+}
+#detailRoot #oshiV7Reservation>strong{display:flex;align-items:center;gap:6px;font-size:14.5px!important;font-weight:750!important;color:#765461!important;margin:0 0 5px!important;}
+#detailRoot #oshiV7Reservation .oshi-v83-reserve-icon{width:16px;height:16px;flex:0 0 16px;stroke:#c74780;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#detailRoot #oshiV7Reservation p{font-size:12.5px!important;line-height:1.5!important;margin:0 0 5px!important;color:#A17A8A!important}
+#detailRoot #oshiV7Reservation a{font-size:12.5px!important;display:inline-block;max-width:100%;overflow-wrap:anywhere;vertical-align:baseline;line-height:1.5!important}
+#detailRoot #oshiV7Reservation + #oshiV7Review{margin-top:8px!important}
+/* Use a real layout row instead of pinning the action over member information. */
+#spotList .spot-card .oshi-v83-card-head{
+ display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;
+ align-items:start!important;column-gap:7px!important;row-gap:3px!important;
+ min-width:0!important;position:relative!important;padding:0!important;
+ margin:0 0 6px!important;
+}
+#spotList .spot-card .oshi-v83-card-head>.oshi-v83-group-label{grid-column:1!important;min-width:0;overflow-wrap:anywhere;align-self:center;letter-spacing:normal;line-height:1.5}
+#spotList .spot-card .oshi-v83-card-head>.distance-pill{grid-column:1!important;justify-self:start;max-width:100%;overflow-wrap:anywhere}
+#spotList .spot-card .oshi-v83-card-head>.save-spot{
+ grid-column:2!important;grid-row:1 / span 2!important;position:static!important;inset:auto!important;
+ width:145px!important;min-width:145px!important;max-width:145px!important;
+ height:44px!important;min-height:44px!important;padding:7px 5px!important;
+ white-space:nowrap!important;box-sizing:border-box!important;margin:0!important;
+ font-size:11.2px!important;line-height:1.1!important;letter-spacing:-.045em!important;
+ z-index:2!important;align-self:start!important;justify-self:end!important;
+}
+#spotList .spot-card .spot-meta,#spotList .spot-card .oshi-member-tags,#spotList .spot-card .oshi-spot-members{
+ position:relative!important;inset:auto!important;max-width:100%!important;min-width:0!important;
+ overflow-wrap:anywhere!important;white-space:normal!important;
+}
+@media(max-width:430px){
+ #detailRoot #oshiV7Reservation,#detailRoot #oshiV7Review{width:calc(100% - 30px)!important;max-width:calc(100% - 30px)!important}
+ #spotList .spot-card .oshi-v83-card-head>.save-spot{
+  width:140px!important;min-width:140px!important;max-width:140px!important;font-size:10.8px!important;padding-inline:4px!important
+ }
+}
+
+
+/* ORIGINAL FILE css/style-36.css */
+
+#oshiStep06 .oshi-rebook-v2,#oshiStep06 .oshi-route-title-v2{width:100%;max-width:100%;box-sizing:border-box;background:#fff8fb;border:1px solid #eac6d5;border-radius:16px;padding:13px 15px;margin:12px 0;box-shadow:none}
+#oshiStep06 .oshi-rebook-v2{display:block!important;min-height:0!important}
+#oshiStep06 .oshi-rebook-toggle{width:100%;border:0;background:transparent;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 0 8px;color:#78485e;cursor:pointer;text-align:left;font-size:14px;font-weight:800;min-height:35px}
+#oshiStep06 .oshi-rebook-chevron{font-size:23px;line-height:1;transition:transform .2s ease}
+#oshiStep06 .oshi-rebook-toggle[aria-expanded="true"] .oshi-rebook-chevron{transform:rotate(180deg)}
+#oshiStep06 .oshi-rebook-badges{display:flex;flex-wrap:wrap;gap:6px}
+#oshiStep06 .oshi-rebook-badge{display:inline-flex;max-width:100%;align-items:center;min-height:28px;border-radius:30px;background:#ffeef5;padding:4px 9px;color:#935573;font-size:11px;font-weight:650;overflow-wrap:anywhere;box-sizing:border-box}
+#oshiStep06 .oshi-rebook-collapse[hidden]{display:none!important}
+#oshiStep06 .oshi-rebook-collapse{padding-top:12px;animation:oshi-rebook-in .18s ease both}
+@keyframes oshi-rebook-in{from{opacity:.4;transform:translateY(-3px)}to{opacity:1;transform:none}}
+#oshiStep06 .oshi-rebook-fields{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end}
+#oshiStep06 .oshi-rebook-field{display:grid;gap:6px;min-width:0;color:#81586a;font-size:12px;font-weight:750}
+#oshiStep06 .oshi-rebook-field select{width:100%;max-width:100%;min-height:46px;padding:8px 34px 8px 12px;border-radius:13px;border:1px solid #d9a5ba;color:#664b57;background:#fff;box-sizing:border-box;font:inherit;appearance:auto}
+#oshiStep06 .oshi-rebook-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#oshiStep06 .oshi-rebook-actions button{flex:1 1 155px;min-height:44px;border-radius:99px;padding:10px 12px;font-size:12px;font-weight:800;white-space:nowrap;cursor:pointer}
+#oshiStep06 .oshi-rebook-primary{background:#c74780;color:white;border:1px solid #c74780}
+#oshiStep06 .oshi-rebook-secondary{background:white;color:#9d4772;border:1px solid #e6b9ce}
+#oshiStep06 .oshi-rebook-footnote{display:block;margin-top:8px;font-size:11px;color:#967581}
+#oshiStep06 .oshi-route-title-v2{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#oshiStep06 .oshi-route-title-text{display:grid;gap:3px;min-width:0}
+#oshiStep06 .oshi-route-save-date{color:#987b86;font-size:11px}
+#oshiStep06 .oshi-route-title-text strong{font-size:17px;color:#684656;overflow-wrap:anywhere}
+#oshiStep06 .step06-stop a.oshi-a7-map-link,#oshiStep06 .step06-stop a[href*="map.naver.com"],#oshiStep06 .step06-stop a[href*="map.kakao.com"],#oshiStep06 .step06-stop a[href*="google.com/maps"]{display:none!important}
+#oshiStep06 .oshi-transit-leg{display:flex;flex-direction:column;align-items:stretch;gap:7px;padding:10px 12px;margin:6px 4px 6px 17px}
+#oshiStep06 .oshi-transit-caption{font-weight:800;color:#825770;font-size:12px}
+#oshiStep06 .oshi-transit-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+#oshiStep06 .oshi-transit-links a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:39px;margin:0!important;border:1px solid #e4a8c2;border-radius:11px;padding:7px 5px;text-decoration:none!important;font-size:11px!important;font-weight:800;white-space:nowrap;box-sizing:border-box;background:#fff!important;color:#985276!important}
+#oshiStep06 .oshi-transit-links .oshi-transit-kakao{background:#fff8df!important;border-color:#ebd88d;color:#735b18!important}
+#oshiStep06 .oshi-transit-links .oshi-transit-naver{background:#eaf8ef!important;border-color:#b4ddc0;color:#236941!important}
+#oshiStep06 .oshi-transit-links .oshi-transit-google{background:#fff!important;border-color:#d6d9e5;color:#526078!important}
+#oshiStep06 .oshi-naver-guide{display:flex;flex-wrap:wrap;gap:7px;align-items:center;padding:8px 0}
+#oshiStep06 .oshi-naver-guide p{flex-basis:100%;margin:0;font-size:11px;color:#866474}
+#oshiStep06 .oshi-naver-guide button,#oshiStep06 .oshi-naver-guide a{border:1px solid #e2bdd1;border-radius:10px;padding:7px 9px;font-size:11px;min-height:34px;background:white;color:#96526e;text-decoration:none}
+#oshiStep06 .oshi-mode-difference{color:#997b87;font-size:10px}
+@media(max-width:450px){#oshiStep06 .oshi-rebook-fields{grid-template-columns:1fr}#oshiStep06 .oshi-rebook-v2,#oshiStep06 .oshi-route-title-v2{padding:12px}#oshiStep06 .oshi-route-title-text strong{font-size:15px}#oshiStep06 .oshi-transit-links a{font-size:10px!important;letter-spacing:-.3px}#oshiStep06 .oshi-rebook-badge{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#oshiStep06 .oshi-rebook-collapse{animation:none}#oshiStep06 .oshi-rebook-chevron{transition:none}}
+
+
+/* ORIGINAL FILE css/style-37.css */
+
+#oshiPlansModal .oshi-pass-dialog{background:#fffcf8;border:1px solid #c5a36a;width:min(590px,calc(100vw - 24px));padding:23px 22px 18px;color:#80633f;box-shadow:0 14px 48px #604b2526}
+#oshiPlansModal .oshi-pass-heading{text-align:center;padding:1px 20px 3px}
+#oshiPlansModal .oshi-pass-badge{display:inline-flex;align-items:center;gap:6px;background:#fcf2de;border:1px solid #c5a36a;color:#80633f;border-radius:99px;padding:5px 13px;font-size:11px;font-weight:800}
+#oshiPlansModal .oshi-pass-heading h3{font-size:22px;color:#80633f;margin:10px 0 4px;font-weight:800}
+#oshiPlansModal .oshi-pass-heading p{font-size:12px;color:#937a59;line-height:1.6;margin:3px 0}
+#oshiPlansModal .oshi-pass-choices{margin:13px 0 9px;gap:10px}
+#oshiPlansModal .oshi-pass-choices .oshi-plan-card{background:#fffdf8;border:1.5px solid #ddcba8;border-radius:14px;padding:13px 12px;text-align:left;gap:5px;cursor:pointer;min-width:0;color:#80633f;transition:border-color .2s,background-color .2s}
+#oshiPlansModal .oshi-pass-choices .oshi-plan-card[aria-pressed="true"]{background:#fcf2de;border-color:#b69760;box-shadow:inset 0 0 0 1px #c5a36a}
+#oshiPlansModal .oshi-pass-choices strong{font-size:14px}
+#oshiPlansModal .oshi-pass-price{font-size:21px;font-weight:900;letter-spacing:-.03em;color:#80633f}
+#oshiPlansModal .oshi-pass-choices small{font-size:11px;line-height:1.5;color:#8e795b}
+#oshiPlansModal .oshi-pass-choices em{font-size:10px;font-style:normal;font-weight:750;background:#f3e4c5;color:#80633f;padding:5px 8px;border-radius:8px;line-height:1.4;width:fit-content}
+#oshiPlansModal .oshi-pass-benefits{padding:10px 12px;margin:8px 0;background:#fff9ee;border:1px solid #eadbbe;border-radius:12px;line-height:1.7}
+#oshiPlansModal .oshi-pass-benefits strong,#oshiPlansModal .oshi-pass-counts strong{display:block;margin-bottom:4px;font-size:12px;color:#80633f}
+#oshiPlansModal .oshi-pass-benefit-row{display:flex;gap:7px;margin:3px 0;font-size:11px;color:#80633f;align-items:flex-start}
+#oshiPlansModal .oshi-pass-benefit-row span:first-child{color:#b69760;flex:none}
+#oshiPlansModal .oshi-pass-counts{padding:9px 11px;background:#fffdf8;border:1px solid #f0e5ce;border-radius:12px;margin:8px 0}
+#oshiPlansModal .oshi-pass-count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#oshiPlansModal .oshi-pass-count-grid span{font-size:10px;text-align:center;padding:7px 3px;background:#fcf2de;color:#80633f;border-radius:9px;white-space:nowrap}
+#oshiPlansModal .oshi-pass-comparison{padding:9px 11px;border:1px solid #eadbbe;border-radius:12px;background:#fffdf8;margin:8px 0}
+#oshiPlansModal .oshi-pass-comparison strong{font-size:12px;color:#80633f;margin:0 0 6px}
+#oshiPlansModal .oshi-pass-comparison table{width:100%;border-collapse:collapse;font-size:10px;line-height:1.5}
+#oshiPlansModal .oshi-pass-comparison th,#oshiPlansModal .oshi-pass-comparison td{padding:4px 3px;text-align:center;border-bottom:1px solid #f0e8d8;color:#80633f}
+#oshiPlansModal .oshi-pass-comparison th:first-child,#oshiPlansModal .oshi-pass-comparison td:first-child{text-align:left}
+#oshiPlansModal .oshi-pass-comparison tbody tr:last-child td{border-bottom:0}
+#oshiPlansModal .oshi-pass-status{font-size:11px;background:#fcf2de;border:1px solid #c5a36a;border-radius:12px;padding:10px 12px;margin:9px 0;line-height:1.75;color:#80633f}
+#oshiPlansModal .oshi-pass-status[hidden]{display:none}
+#oshiPlansModal .oshi-pass-activate{width:100%;background:#b69760;color:white;border:1px solid #a88a55;border-radius:99px;font-weight:800;min-height:43px;margin:9px 0 5px;white-space:normal;line-height:1.4;padding:10px 13px}
+#oshiPlansModal .oshi-pass-activate:hover{background:#9c7e4e}
+#oshiPlansModal .oshi-pass-free{display:block;width:100%;background:#fffdf8;color:#80633f;border:1px solid #c5a36a;border-radius:99px;min-height:38px;margin:5px 0 10px;font-size:12px;font-weight:750;cursor:pointer}
+#oshiPlansModal .oshi-pass-disclaimer{font-size:10px;text-align:center;color:#947f61;line-height:1.5;margin:6px 0 0}
+#oshiPlansModal .oshi-close{background:#fcf2de;color:#80633f}
+#oshiViewPlans.oshi-pass-on{color:#80633f;border-color:#c5a36a;background:#fcf2de}
+@media(max-width:390px){#oshiPlansModal .oshi-pass-dialog{padding:17px 13px 13px;max-height:94dvh}#oshiPlansModal .oshi-pass-heading h3{font-size:19px}#oshiPlansModal .oshi-pass-choices .oshi-plan-card{padding:10px 8px}#oshiPlansModal .oshi-pass-price{font-size:18px}#oshiPlansModal .oshi-pass-count-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){#oshiPlansModal .oshi-pass-choices{grid-template-columns:1fr}#oshiPlansModal .oshi-pass-choices .oshi-plan-card{grid-template-columns:1fr 1fr;align-items:center}#oshiPlansModal .oshi-pass-choices small,#oshiPlansModal .oshi-pass-choices em{grid-column:1/-1}#oshiPlansModal .oshi-pass-price{text-align:right;font-size:18px}}
+@media(prefers-reduced-motion:reduce){#oshiPlansModal .oshi-pass-choices .oshi-plan-card{transition:none}}
+
+/* Canonical STEP 04 PREMIUM modal: no duplicated count card, unified gold theme. */
+#oshiPlansModal .oshi-pass-counts[hidden]{display:none!important}
+#oshiPlansModal .oshi-pass-badge{letter-spacing:.055em}
+#oshiPlansModal .oshi-pass-dialog{background:#FFFCF8;border-color:#C5A36A;color:#80633F}
+#oshiPlansModal .oshi-pass-choices .oshi-plan-card[aria-pressed="true"]{background:#FCF2DE;border-color:#B69760}
+#oshiPlansModal .oshi-pass-activate{background:#927044;border-color:#80633F;color:#FFF}
+#oshiPlansModal .oshi-pass-activate:hover{background:#80633F}
+#oshiPlansModal .oshi-pass-benefits{margin-block:9px}
+#oshiPlansModal .oshi-pass-comparison{margin-block:9px}
+#oshiPlansModal .oshi-pass-comparison table td:nth-child(n+2){font-weight:800;color:#926C3A}
+#oshiPlansModal .oshi-pass-activate:focus-visible,#oshiPlansModal button:focus-visible{outline:2px solid #80633F;outline-offset:3px}
+
+
+/* ORIGINAL FILE css/style-38.css */
+
+.oshi-hours-warning{display:block;font-size:11px;line-height:1.6;color:#985274;background:#fff0f4;border:1px solid #efcfda;border-radius:9px;padding:5px 9px;margin-top:5px}
+.oshi-hours-unknown{background:#fff8e9;border-color:#edddbd;color:#8a6c41}
+.oshi-premium-excluded{margin:14px 0;padding:15px;border:1px solid #efccd9;border-radius:13px;background:#fff8fa;color:#795265;font-size:12px;line-height:1.8}
+.oshi-premium-excluded b{display:block;margin-bottom:6px}
+
+
+/* ORIGINAL FILE css/style-39.css */
+
+/* STEP 03: artist association first on each spot card. */
+.spot-card .oshi-relation-first{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  margin:0 0 13px;line-height:1.45;
+  font-size:13px;font-weight:800;color:#a15d78;
+}
+.spot-card .oshi-relation-first .oshi-relation-pill{
+  padding:7px 13px;background:#ffedf1;border:1px solid #ffd6df;
+  border-radius:999px;color:#89536b;
+}
+@media(max-width:550px){.spot-card .oshi-relation-first{font-size:12px;margin-bottom:10px}}
+
+
+/* ORIGINAL FILE css/style-40.css */
+
+/* STEP 03 only: concise spot cards; the detailed information remains in the detail modal. */
+#spotList .spot-card.oshi-compact-card{
+  position:relative;gap:15px;padding:22px 23px 24px;
+  border-radius:23px;border:1px solid #f1e0e0;
+  box-shadow:0 8px 22px rgba(101,66,73,.07);
+  overflow:visible;
+}
+#spotList .oshi-compact-card .oshi-relation-first{margin:0;gap:9px;font-size:13px}
+#spotList .oshi-compact-card .oshi-relation-pill{background:#fff0f3;border-color:#f8d7e0}
+#spotList .oshi-compact-card .spot-title{
+  font-size:clamp(23px,3vw,30px);line-height:1.34;font-weight:850;
+  color:#493a40;letter-spacing:-.045em;margin:0;
+}
+#spotList .oshi-compact-card .oshi-source-status{
+  display:inline-flex;align-items:center;gap:7px;justify-self:start;
+  padding:7px 13px;border-radius:99px;background:#fff4de;
+  color:#805a65;font-size:12px;font-weight:750;
+}
+#spotList .oshi-compact-card .oshi-source-status.needs-check{background:#f5f2f1;color:#8b777e}
+#spotList .oshi-compact-card .oshi-source-status svg{flex-shrink:0}
+#spotList .oshi-compact-card .spot-actions{gap:9px;margin-top:3px}
+#spotList .oshi-compact-card .spot-actions button{min-height:44px;white-space:normal;line-height:1.35}
+#spotList .oshi-compact-card .save-spot{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  position:relative;overflow:visible;isolation:isolate;
+  transition:background .18s ease,transform .2s cubic-bezier(.2,.9,.3,1);
+}
+#spotList .oshi-compact-card .save-spot .oshi-heart-icon{
+  font-size:19px;display:inline-block;line-height:1;transform-origin:center;
+  transition:transform .2s ease;
+}
+#spotList .oshi-compact-card .save-spot.oshi-saved{
+  background:#fbd9e4;color:#8d4767;border:1px solid #f5bdd1;
+}
+#spotList .oshi-compact-card .save-spot.oshi-burst{animation:oshi-button-bounce .5s ease-out}
+#spotList .oshi-compact-card .save-spot.oshi-burst .oshi-heart-icon{animation:oshi-heart-bounce .65s cubic-bezier(.2,1.6,.4,1)}
+#spotList .oshi-compact-card .oshi-floating-heart{
+  position:absolute;left:50%;top:43%;pointer-events:none;z-index:5;
+  color:#e86d99;font-size:17px;font-weight:900;
+  animation:oshi-heart-float .92s ease-out forwards;
+  transform:translate(-50%,-50%);
+}
+@keyframes oshi-button-bounce{0%{transform:scale(1)}32%{transform:scale(1.065)}62%{transform:scale(.96)}100%{transform:scale(1)}}
+@keyframes oshi-heart-bounce{0%{transform:scale(.7) rotate(-14deg)}40%{transform:scale(1.55) rotate(12deg)}75%{transform:scale(.88)}100%{transform:scale(1)}}
+@keyframes oshi-heart-float{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}18%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(var(--rot)) scale(1.18)}}
+.oshi-favorite-toast{
+  position:fixed;z-index:11000;left:50%;bottom:calc(25px + env(safe-area-inset-bottom));
+  width:max-content;max-width:calc(100vw - 32px);padding:12px 19px;
+  background:#513d48;color:#fff;border-radius:99px;
+  box-shadow:0 12px 32px #493a4050;font-size:13px;font-weight:750;
+  transform:translate(-50%,20px) scale(.96);opacity:0;pointer-events:none;
+  transition:opacity .22s ease,transform .25s ease;
+}
+.oshi-favorite-toast.visible{opacity:1;transform:translate(-50%,0) scale(1)}
+@media(max-width:560px){
+  #spotList .spot-card.oshi-compact-card{padding:18px 17px 20px;gap:12px}
+  #spotList .oshi-compact-card .spot-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #spotList .oshi-compact-card .spot-actions .save-spot{grid-column:2;grid-row:1}
+  #spotList .oshi-compact-card .spot-actions .locate-spot{grid-column:1/-1;grid-row:2}
+  #spotList .oshi-compact-card .spot-actions button{padding:11px 8px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  #spotList .oshi-compact-card .save-spot.oshi-burst,
+  #spotList .oshi-compact-card .save-spot.oshi-burst .oshi-heart-icon,
+  #spotList .oshi-compact-card .oshi-floating-heart{animation:none!important}
+}
+
+
+/* ORIGINAL FILE css/style-41.css */
+
+/* STEP 03: area label, source verification date, category-based map icons. */
+#spotList .oshi-compact-card .oshi-area-above-title{
+  display:flex;align-items:center;gap:7px;flex-wrap:wrap;
+  width:fit-content;border-radius:999px;background:#fff4de;
+  color:#916778;font-size:12px;font-weight:800;padding:6px 12px;
+  margin:0 0 -5px;letter-spacing:0;
+}
+#spotList .oshi-compact-card .oshi-source-date{
+  margin:-9px 0 1px;font-size:11px;color:#947b82;line-height:1.5;
+}
+.oshi-map-pin{
+  display:grid;place-items:center;width:42px;height:42px;border-radius:50% 50% 50% 8px;
+  background:#fff;border:2px solid #cf8fa7;box-shadow:0 3px 11px #593c4a4a;
+  transform:rotate(-45deg);
+}
+.oshi-map-pin span{display:block;transform:rotate(45deg);font-size:22px;line-height:1}
+.oshi-map-marker{background:transparent!important;border:0!important}
+.oshi-detail-heart,.oshi-detail-action,.detail-save{
+  position:relative;overflow:visible!important;transform-origin:center;
+}
+.oshi-detail-heart.oshi-detail-pop,.oshi-detail-action.oshi-detail-pop,.detail-save.oshi-detail-pop{
+  animation:oshi-detail-jump .55s cubic-bezier(.2,.8,.25,1.35);
+}
+@keyframes oshi-detail-jump{
+  0%{transform:scale(1)}32%{transform:scale(1.25) rotate(-8deg)}
+  64%{transform:scale(.91) rotate(5deg)}100%{transform:scale(1)}
+}
+.oshi-detail-floating-heart{
+  position:fixed;pointer-events:none;z-index:12050;color:#e783aa;
+  font-size:18px;font-weight:900;left:var(--x);top:var(--y);
+  animation:oshi-detail-float .85s ease-out forwards;
+}
+@keyframes oshi-detail-float{
+  0%{opacity:0;transform:translate(-50%,-50%) scale(.35)}
+  15%{opacity:1}
+  100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.15) rotate(20deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  .oshi-detail-pop,.oshi-detail-floating-heart{animation:none!important}
+}
+@media(max-width:550px){
+  #spotList .oshi-compact-card .oshi-area-above-title{font-size:11px}
+}
+
+
+/* ORIGINAL FILE css/style-42.css */
+
+/* STEP03 map navigation: clear focus state and fallback controls. */
+#mapBox.oshi-map-selected{outline:3px solid #f1a9bf;outline-offset:4px;transition:outline-color .3s}
+.oshi-map-message{position:relative;display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:10px 0 12px;padding:12px 14px;background:#fff4de;border:1px solid #f0d6ce;border-radius:12px;font-size:12px;color:#6b4758;line-height:1.55}
+.oshi-map-message a{color:#9b4a6a;font-weight:800;text-decoration:underline}
+.oshi-map-message[hidden]{display:none!important}
+#spotList .spot-card .locate-spot:focus-visible{outline:3px solid #bf6e8c;outline-offset:2px}
+
+
+/* ORIGINAL FILE css/style-43.css */
+
+#spotMap{min-height:520px}
+.oshi-kim-location-control{position:absolute;z-index:550;bottom:18px;left:15px;right:15px;max-width:370px;border-radius:16px;border:1px solid #e4a6b9;background:#fffaf3;box-shadow:0 5px 20px #40293622;padding:10px 13px;display:flex;align-items:center;gap:9px;text-align:left;color:#674555;font-size:12px;font-weight:750;cursor:pointer;line-height:1.45}
+.oshi-kim-location-control span:first-child{font-size:23px}
+.oshi-kim-location-control small{display:block;font-size:10px;color:#9f7282;margin-top:2px}
+.oshi-kim-location-control[hidden]{display:none!important}
+.oshi-kim-location-control:focus-visible{outline:3px solid #bd6d8b;outline-offset:3px}
+.oshi-location-note{font-size:11px;color:#8a6370;margin:6px 0 12px}
+
+
+/* ORIGINAL FILE css/style-44.css */
+
+/* STEP 03: region-first selection is a strict filter (not a proximity sort). */
+#manualArea { min-width:170px;max-width:min(100%,340px); }
+.oshi-region-count {font-weight:700;color:#9b687b;font-size:12px;margin-left:7px}
+#spotList .oshi-compact-card .oshi-area-above-title {margin-bottom:0}
+
+
+/* ORIGINAL FILE css/style-45.css */
+
+/* Detail modal: favorite control anchored at the upper right. */
+.oshi-detail-panel{position:relative}
+.oshi-detail-heart{right:18px!important;top:18px!important;z-index:9!important;isolation:isolate}
+.oshi-detail-heart.is-saved,.oshi-original-fav.is-saved{background:#ffced8!important;color:#b54476!important}
+.oshi-detail-heart,.oshi-original-fav{transition:background-color .22s,color .22s,box-shadow .22s}
+.oshi-detail-heart.heart-bounce,.oshi-original-fav.heart-bounce{animation:oshi-detail-heart-bounce .62s cubic-bezier(.18,.85,.25,1.15) both}
+@keyframes oshi-detail-heart-bounce{0%{transform:scale(1)}24%{transform:scale(1.30) rotate(-10deg)}49%{transform:scale(.89) rotate(9deg)}75%{transform:scale(1.13)}100%{transform:scale(1)}}
+.oshi-heart-spark{position:fixed;z-index:999999;pointer-events:none;color:#ea74a4;font-size:21px;font-weight:bold;left:var(--x);top:var(--y);animation:oshi-detail-heart-spark .8s ease-out forwards}
+@keyframes oshi-detail-heart-spark{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(15deg) scale(1.12)}}
+.oshi-fav-notice{position:fixed;bottom:22px;left:50%;transform:translate(-50%,18px);opacity:0;pointer-events:none;z-index:9999999;background:#5b3c4a;color:white;border-radius:100px;padding:11px 19px;font-size:13px;font-weight:700;box-shadow:0 6px 20px #38253255;transition:opacity .2s,transform .2s;white-space:nowrap;max-width:95vw;text-align:center}
+.oshi-fav-notice.shown{opacity:1;transform:translate(-50%,0)}
+/* Non-TWICE details also receive an upper-right favorite button. */
+.detail-dialog{position:relative!important}
+.detail-dialog>.detail-close{margin-right:55px}
+.oshi-original-fav{position:absolute;right:17px;top:15px;border:1px solid #f0c6d3;border-radius:50%;width:46px;height:46px;background:white;color:#b96586;font-size:27px;cursor:pointer;display:grid;place-items:center;z-index:4;box-shadow:0 3px 12px #5e495322}
+.detail-dialog .detail-save{display:none!important}
+.oshi-location-station{line-height:1.7}
+.oshi-location-station small{display:block;font-size:11px;color:#937482;margin-top:3px}
+@media(prefers-reduced-motion:reduce){.oshi-detail-heart.heart-bounce,.oshi-original-fav.heart-bounce,.oshi-heart-spark{animation:none!important}}
+
+
+/* ORIGINAL FILE css/style-46.css */
+
+/* One unified STEP 03 detail dialog; later rules intentionally override legacy dialogs. */
+.oshi-unified-overlay{position:fixed;inset:0;background:rgba(48,31,40,.62);z-index:12000;display:flex;align-items:center;justify-content:center;padding:18px;}
+.oshi-unified-dialog{width:min(740px,100%);max-height:92dvh;overflow:auto;position:relative;border-radius:27px;background:#fff;box-shadow:0 24px 85px #3627354d;color:#40343a;}
+.oshi-unified-top{position:relative;padding:31px 32px 24px;background:linear-gradient(135deg,#fffdf9,#fff5ee 74%,#ffeaf0);}
+.oshi-unified-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-right:102px;margin-bottom:15px;}
+.oshi-unified-group{color:#af7188;font-size:13px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;}
+.oshi-unified-buttons{display:flex;gap:8px;position:absolute;top:23px;right:25px;}
+.oshi-unified-iconbutton{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:white;border:1.5px solid #edccda;color:#9a6278;font-size:25px;cursor:pointer;box-shadow:0 4px 13px #a16d8120;transition:background .2s,color .2s;}
+.oshi-unified-iconbutton:hover{background:#fff0f4}.oshi-unified-iconbutton.oshi-saved{color:#e4558b;background:#fff0f5}
+.oshi-unified-title{font-size:clamp(24px,4.5vw,36px);line-height:1.22;letter-spacing:-.05em;font-weight:900;margin:0 0 22px;overflow-wrap:anywhere;}
+.oshi-unified-summary{background:#fff;border:1px solid #f3e3e7;border-radius:19px;padding:14px 19px;display:grid;gap:16px;}
+.oshi-unified-summaryline{display:grid;grid-template-columns:23px 1fr;align-items:start;gap:12px;font-size:14px;line-height:1.6;}
+.oshi-unified-summaryline svg{width:21px;height:21px;stroke:#a66c83;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-top:1px;}
+.oshi-unified-summaryline strong{font-weight:800}.oshi-unified-muted{color:#907a83;font-size:12px;display:block;}
+.oshi-unified-source a{color:#a34e77;text-decoration:underline;text-underline-offset:3px;word-break:break-all;}
+.oshi-unified-tabs{display:flex;position:sticky;top:0;background:white;border-bottom:1px solid #f0e1e7;z-index:2;}
+.oshi-unified-tab{flex:1;background:white;border:0;border-bottom:3px solid transparent;padding:14px 5px;font-size:13px;font-weight:800;color:#897781;cursor:pointer;}
+.oshi-unified-tab[aria-selected=true]{color:#a84a76;border-bottom-color:#e9a4bc;}
+.oshi-unified-body{padding:25px 32px 31px;line-height:1.8;color:#5d4e57;font-size:14px;}
+.oshi-unified-body [hidden]{display:none!important;}
+.oshi-unified-details{display:grid;gap:11px;margin:15px 0;}
+.oshi-unified-detailrow{padding:12px 15px;background:#fffaf7;border-radius:12px;}
+.oshi-unified-detailrow b{display:block;color:#754e61;font-size:12px;margin-bottom:4px;}
+.oshi-unified-warning{background:#fff4de;border-radius:12px;padding:12px 14px;color:#735e5a;font-size:12px;margin-top:15px;}
+.oshi-unified-map{border:0;width:100%;height:235px;border-radius:14px;margin-top:15px;background:#fff4de;}
+.oshi-unified-photos{background:#fff4de;border-radius:15px;padding:35px;text-align:center;}
+.oshi-unified-fav-bounce{animation:oshiUnifiedBounce .57s cubic-bezier(.2,.9,.3,1.1)!important;}
+@keyframes oshiUnifiedBounce{0%{transform:scale(1)}27%{transform:scale(1.32) rotate(-12deg)}53%{transform:scale(.83) rotate(9deg)}76%{transform:scale(1.15)}100%{transform:scale(1)}}
+.oshi-unified-burst{position:fixed;pointer-events:none;z-index:13000;left:var(--x);top:var(--y);font-size:20px;color:#ea6c9e;animation:oshiUnifiedBurst .85s ease-out forwards;}
+@keyframes oshiUnifiedBurst{0%{opacity:0;transform:translate(-50%,-50%) scale(.35)}18%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.05) rotate(15deg)}}
+.oshi-unified-toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,15px);opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:14000;background:#624557;color:white;padding:11px 19px;border-radius:99px;box-shadow:0 9px 30px #432b3a40;font-weight:800;font-size:13px;text-align:center;max-width:94vw;}
+.oshi-unified-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:550px){.oshi-unified-overlay{padding:9px}.oshi-unified-top{padding:26px 17px 19px}.oshi-unified-body{padding:20px 17px}.oshi-unified-buttons{right:14px;top:14px}.oshi-unified-header{padding-right:95px}.oshi-unified-iconbutton{height:40px;width:40px}.oshi-unified-summary{padding:12px}}
+@media(prefers-reduced-motion:reduce){.oshi-unified-fav-bounce,.oshi-unified-burst{animation:none!important}}
+
+
+/* ORIGINAL FILE css/style-47.css */
+
+/* Photo-first editorial layout requested for STEP 03 details. */
+.oshi-editorial-dialog{width:min(820px,100%);background:#fff;max-height:95dvh;border-radius:24px;overflow:auto;}
+.oshi-editorial-hero{position:relative;min-height:clamp(520px,76vh,740px);background:#eac7d1;background-image:linear-gradient(145deg,#f9dce4,#f8edd8);background-size:cover;background-position:center 24%;display:flex;align-items:flex-end;padding:95px 28px 25px;}
+.oshi-editorial-hero:has(.oshi-editorial-photo-caption){isolation:isolate}
+.oshi-editorial-back{position:absolute;top:22px;left:23px;z-index:3;width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:#24252a;font-size:29px;cursor:pointer;box-shadow:0 4px 14px #0002}
+.oshi-editorial-dialog .oshi-unified-buttons{top:22px;right:23px;z-index:4;}
+.oshi-editorial-dialog .oshi-unified-iconbutton{border:0;border-radius:50%;width:52px;height:52px;color:#24252a;box-shadow:0 4px 14px #0002;font-size:29px}
+.oshi-editorial-dialog .oshi-unified-heart.oshi-saved{color:#df6493;background:#fff0f5}
+.oshi-editorial-card{position:relative;z-index:2;background:#fff;border-radius:25px;padding:25px 30px 28px;width:100%;box-shadow:0 7px 24px #281e242e;}
+.oshi-editorial-card .oshi-unified-group{font-size:12px;letter-spacing:.09em;margin-bottom:8px;}
+.oshi-editorial-card .oshi-unified-title{font-size:clamp(25px,4.4vw,37px);margin:0 0 18px;color:#26252b;letter-spacing:-.045em}
+.oshi-editorial-summary{display:grid;gap:12px}
+.oshi-editorial-summary .oshi-unified-summaryline{font-size:15px;grid-template-columns:22px 1fr;gap:13px;color:#29272b;line-height:1.45}
+.oshi-editorial-summary .oshi-unified-summaryline svg{stroke:#25252b;stroke-width:2}
+.oshi-editorial-summary .oshi-unified-muted{font-size:11px;color:#847780;margin-top:3px;}
+.oshi-editorial-dialog .oshi-unified-tabs{position:relative;top:auto;background:white;border-bottom:1px solid #eee;}
+.oshi-editorial-dialog .oshi-unified-tab{font-size:15px;padding:17px 8px;color:#8b8790}
+.oshi-editorial-dialog .oshi-unified-tab[aria-selected=true]{color:#242429;border-bottom-color:#26252b;}
+.oshi-editorial-photo-caption{position:absolute;right:30px;top:86px;padding:5px 10px;border-radius:30px;background:#ffffffce;color:#665961;font-size:10px;font-weight:700;}
+@media(max-width:620px){
+ .oshi-unified-overlay{padding:0}
+ .oshi-editorial-dialog{width:100%;height:100dvh;max-height:100dvh;border-radius:0}
+ .oshi-editorial-hero{padding:95px 15px 20px;min-height:clamp(520px,76vh,750px)}
+ .oshi-editorial-card{padding:21px 20px 24px;border-radius:23px}
+ .oshi-editorial-back{left:16px;top:18px;width:45px;height:45px}
+ .oshi-editorial-dialog .oshi-unified-buttons{top:18px;right:16px;}
+ .oshi-editorial-dialog .oshi-unified-iconbutton{width:45px;height:45px}
+ .oshi-editorial-photo-caption{right:19px;top:72px}
+}
+
+
+/* ORIGINAL FILE css/style-48.css */
+
+/* STEP 01 only: photos are taken from each group's existing ALL member image. */
+.selection .group .group-art{isolation:isolate;background:#ffced8}
+.selection .group .group-art .oshi-step01-cover-photo{
+ position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;
+ object-position:center 35%;z-index:0;pointer-events:none;
+ transition:transform .35s ease;
+}
+.selection .group:hover .oshi-step01-cover-photo,
+.selection .group:focus-visible .oshi-step01-cover-photo{transform:scale(1.045)}
+.selection .group .group-art .oshi-step01-cover-shade{
+ position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(180deg,rgba(23,19,27,0) 18%,rgba(25,16,27,.12) 50%,rgba(27,16,26,.68) 100%);
+}
+.selection .group .group-art .art-word{
+ z-index:3!important;left:7%!important;top:auto!important;bottom:12%!important;
+ max-width:88%;transform:none!important;letter-spacing:-.055em!important;
+ font-size:clamp(34px,4.2vw,64px)!important;line-height:.92!important;
+ color:#fff!important;text-shadow:0 2px 16px #210d1a99!important;
+}
+.selection .group .group-art .art-word span{color:#fff!important;text-shadow:inherit}
+.selection .group .group-art .art-mini,
+.selection .group .group-art .art-symbol,
+.selection .group .group-art .art-orbit{display:none!important}
+.selection .group .group-art::after{z-index:4;border-color:rgba(255,255,255,.7)}
+.selection .group .group-art .oshi-step01-cover-photo[src=""]{display:none}
+@media(max-width:700px){
+ .selection .group .group-art .art-word{font-size:clamp(28px,7.2vw,48px)!important;bottom:10%!important}
+}
+@media(max-width:370px){
+ .selection .group .group-art .art-word{font-size:clamp(25px,7vw,36px)!important}
+}
+@media(prefers-reduced-motion:reduce){.selection .group .oshi-step01-cover-photo{transition:none!important}}
+
+
+/* ORIGINAL FILE css/style-49.css */
+
+/* STEP 03 map popups: same compact content on desktop and mobile. */
+#spotMap .leaflet-popup-content-wrapper{border-radius:19px!important;box-shadow:0 10px 25px #54404b32!important}
+#spotMap .leaflet-popup-content{margin:15px 13px!important;width:auto!important;min-width:0!important;line-height:1.45!important}
+#spotMap .leaflet-popup-content-wrapper{max-width:min(320px,calc(100vw - 46px))!important;overflow-wrap:anywhere}
+#spotMap .oshi-map-compact{width:min(275px,calc(100vw - 82px));max-width:100%;display:grid;gap:10px;color:#51414a;font-family:inherit;box-sizing:border-box}
+#spotMap .oshi-map-compact-title{display:block;font-size:16px;line-height:1.3;font-weight:850;overflow-wrap:break-word;padding-right:15px}
+#spotMap .oshi-map-compact-content{font-size:12px;line-height:1.55!important;margin:0!important;color:#7b6670;overflow-wrap:anywhere}
+#spotMap .oshi-map-compact-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#spotMap .oshi-map-compact-actions button{min-width:0;min-height:40px;padding:9px 7px!important;border-radius:12px;font-size:12px;font-weight:800;line-height:1.35;cursor:pointer;white-space:normal}
+#spotMap .oshi-map-compact-favorite{border:1px solid #f2bdcf;background:#ffced8;color:#704658}
+#spotMap .oshi-map-compact-detail{border:1px solid #e9bac7;background:#fff4de;color:#775260}
+#spotMap .oshi-map-compact-favorite[aria-pressed="true"]{background:#f7abc5;color:#653a4a}
+#spotMap .oshi-map-heart-bounce{animation:oshiPopupHeart .48s ease-out}
+@keyframes oshiPopupHeart{0%,100%{transform:scale(1)}35%{transform:scale(1.13)}65%{transform:scale(.94)}}
+#spotMap .leaflet-popup-close-button{z-index:2!important;top:7px!important;right:7px!important}
+@media(max-width:480px){#spotMap .leaflet-popup-content{margin:13px 11px!important}#spotMap .oshi-map-compact{width:min(248px,calc(100vw - 80px))}#spotMap .oshi-map-compact-title{font-size:15px}#spotMap .oshi-map-compact-actions button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#spotMap .oshi-map-heart-bounce{animation:none}}
+
+
+/* ORIGINAL FILE css/style-50.css */
+
+.oshi-editorial-hero.oshi-has-place-photo{background-position:center center!important}
+.oshi-reference-photo{width:100%;max-height:500px;object-fit:contain;display:block;border-radius:15px;background:#fff4de}
+.oshi-reference-photo-note{font-size:12px;color:#866e7b;margin-top:12px;line-height:1.6}
+.oshi-unified-photos.oshi-photo-evidence{padding:15px;background:#fff9f4}
+
+
+/* ORIGINAL FILE css/style-51.css */
+
+.oshi-original-source-block{display:grid;gap:8px;min-width:0;margin:1px 0 4px;}
+.oshi-original-source-label{font-size:11px;font-weight:800;color:#98758a;letter-spacing:.02em;}
+.oshi-original-links{display:flex;gap:7px;flex-wrap:wrap;align-items:center;}
+.oshi-original-links a{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border:1px solid #e8b9cb;border-radius:20px;background:#fff5f7;color:#8f456b!important;font-size:12px;font-weight:750;text-decoration:none!important;max-width:100%;overflow-wrap:anywhere;line-height:1.4;}
+.oshi-original-links a:hover,.oshi-original-links a:focus-visible{background:#ffdde8;outline:2px solid #cb7e9f;outline-offset:1px;}
+.oshi-original-links .oshi-link-place{background:#fff8e8;border-color:#e9d5ba;color:#8b6552!important;}
+.oshi-original-unverified{font-size:11px;color:#927985;line-height:1.5;}
+.oshi-original-explain{margin:16px 0 0;padding:14px;background:#fff9f2;border-radius:14px;}
+.oshi-original-explain h3{font-size:13px;color:#8c5773;margin:0 0 10px;}
+@media(max-width:520px){.oshi-original-links a{font-size:11px;padding:7px 9px}}
+
+
+/* ORIGINAL FILE css/style-52.css */
+
+.oshi-original-program{display:grid;gap:6px;padding:11px 0 13px;border-bottom:1px solid #f1e8ec;min-width:0}
+.oshi-original-program:first-child{padding-top:0}.oshi-original-program:last-child{border-bottom:0;padding-bottom:0}
+.oshi-original-program-name{font-size:15px;font-weight:800;color:#48373f;line-height:1.5}
+.oshi-original-program-url{display:grid;gap:4px;min-width:0;color:#a34a74!important;text-decoration:none!important;padding:9px 11px;background:#fff2f6;border:1px solid #eac3d0;border-radius:11px}
+.oshi-original-program-url:hover,.oshi-original-program-url:focus-visible{background:#ffe2ec;outline:2px solid #d391a9;outline-offset:2px}
+.oshi-original-program-action{font-size:13px;font-weight:850}.oshi-original-url-text{font-size:11px;overflow-wrap:anywhere;word-break:break-all;text-decoration:underline;text-underline-offset:2px;color:#795a6a}
+.oshi-original-confirmed{color:#9b4266!important;font-weight:850}.oshi-original-caveat{display:block;font-size:11px;line-height:1.65;margin-top:7px;color:#887981}
+.oshi-original-extra{display:grid;gap:5px;margin-top:10px}.oshi-original-extra a,.oshi-original-summary-link{color:#96526d!important;font-weight:750;text-underline-offset:3px;overflow-wrap:anywhere}
+.oshi-original-missing{color:#8b7480}.oshi-original-summary-link{display:inline-block;margin-top:5px;font-size:12px}
+@media(max-width:520px){.oshi-original-program-name{font-size:14px}.oshi-original-program-url{padding:10px}.oshi-original-url-text{font-size:10px}}
+
+
+/* ORIGINAL FILE css/style-53.css */
+
+/* STEP 04: consistent action alignment across every saved place */
+#favorites .fav-list {max-width:none;gap:15px}
+#favorites .fav-item {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:24px;row-gap:10px;padding:22px 25px;border-radius:21px;min-width:0}
+#favorites .fav-main {min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+#favorites .fav-name {font-size:19px;line-height:1.35;overflow-wrap:anywhere}
+#favorites .fav-detail {font-size:13px;overflow-wrap:anywhere;line-height:1.55}
+#favorites .chip-status {display:inline-flex;max-width:100%;width:auto;align-self:flex-start;padding:7px 13px;margin-top:2px;border-radius:999px;font-size:12px;line-height:1.45;white-space:normal}
+#favorites .oshi-fav-actions {display:flex;gap:10px;align-items:center;justify-content:flex-end;flex-shrink:0}
+#favorites .oshi-fav-actions .soft-button {display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-width:90px;min-height:46px;margin:0;padding:11px 17px;border:1.5px solid #edbdca;border-radius:999px;background:#fff4de;color:#81596c;font-weight:750;font-size:13px;cursor:pointer;transition:background .15s,transform .15s}
+#favorites .oshi-fav-actions .soft-button:hover {background:#ffdee6;transform:translateY(-1px)}
+#favorites .oshi-fav-actions .oshi-fav-detail {background:#ffced8;border-color:#ffced8}
+#favorites .oshi-fav-actions .soft-button:focus-visible {outline:3px solid #c7829c;outline-offset:2px}
+/* STEP 05: permit native date/time controls and their translated options to fit cleanly */
+#course .course-settings>label {min-width:0}
+#course .course-settings select,#course .course-settings input {min-width:0;max-width:100%;width:100%;font:inherit}
+#course .course-settings select {overflow:hidden;text-overflow:ellipsis}
+@media(max-width:680px) {
+ #favorites .fav-item {padding:19px 17px;grid-template-columns:minmax(0,1fr);row-gap:15px}
+ #favorites .oshi-fav-actions {width:100%;justify-content:flex-end;gap:8px}
+ #favorites .oshi-fav-actions .soft-button {flex:1;min-width:0;max-width:180px;min-height:44px}
+ #course .course-settings {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #course .course-settings>label:first-child {grid-column:1/-1}
+}
+@media(max-width:360px){#course .course-settings{grid-template-columns:minmax(0,1fr)}#course .course-settings>label:first-child{grid-column:auto}}
+
+
+/* ORIGINAL FILE css/style-54.css */
+
+#oshiStep06{display:none;min-height:65vh;padding:38px 20px 90px;background:#fff9f4}#oshiStep06.active{display:block}#oshiStep06 .step06-shell{max-width:880px;margin:auto}#oshiStep06 .step06-kicker{color:#b77b91;font-size:13px;font-weight:800;letter-spacing:2px}#oshiStep06 h2{font-size:clamp(26px,4vw,40px);color:#624b58;margin:12px 0}#oshiStep06 .step06-note{color:#8d7c82;line-height:1.7}#oshiStep06 .step06-panel{background:white;border:1px solid #f1dce3;border-radius:22px;padding:24px;margin:24px 0;box-shadow:0 10px 30px #9a697514}#oshiStep06 .step06-stop{display:flex;gap:16px;align-items:flex-start;padding:19px 0;border-bottom:1px solid #f5e7ec}#oshiStep06 .step06-stop:last-child{border-bottom:0}#oshiStep06 .step06-number{background:#f9e2e9;color:#aa617d;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;flex:none;font-weight:800}#oshiStep06 .step06-stop b{display:block;color:#594750;font-size:17px}#oshiStep06 .step06-stop small{display:block;color:#887b81;margin-top:5px;line-height:1.5}#oshiStep06 .step06-stop a{display:inline-block;margin-top:9px;color:#a45c78;text-decoration:underline;font-weight:700}#oshiStep06 .step06-actions,.oshi-save-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}#oshiStep06 button,.oshi-save-actions button{cursor:pointer;border:0;border-radius:999px;padding:14px 24px;font-weight:800}#oshiStep06 .step06-primary,.oshi-save-actions .step06-primary{background:#cf7897;color:white}#oshiStep06 .step06-secondary{background:#f7e9ee;color:#84566b}.oshi-save-area{margin:26px 0;padding:23px;background:#fff6f9;border:1px solid #f0d8e2;border-radius:20px}.oshi-save-area h3{margin:0 0 8px;color:#755565}.oshi-save-area p{color:#8c7881;margin:0 0 16px}.oshi-progress-track{height:15px;background:#eadce2;border-radius:999px;overflow:hidden}.oshi-progress-fill{height:100%;width:0;background:linear-gradient(90deg,#edb2c6,#c96f94);border-radius:999px;transition:width .08s linear}.oshi-progress-number{font-weight:900;color:#ae6280;text-align:right;margin:8px 0}.oshi-save-area button:disabled{opacity:.55;cursor:wait}
+
+
+/* ORIGINAL FILE css/style-55.css */
+
+#oshiStep06 .oshi-library-heading{font-size:13px;font-weight:850;color:#87566c;margin:16px 0}
+#oshiStep06 .oshi-library-card{background:white;border:1px solid #efd2dc;border-radius:18px;padding:19px 22px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 3px 12px #7542580b}
+#oshiStep06 .oshi-library-info{display:grid;gap:8px;min-width:0;flex:1}
+#oshiStep06 .oshi-library-info strong{font-size:16px;color:#594452;overflow-wrap:anywhere;line-height:1.5}
+#oshiStep06 .oshi-library-info small{font-size:12px;color:#8f7882;line-height:1.5}
+#oshiStep06 .oshi-library-badge{font-size:10px;font-weight:850;letter-spacing:.04em;color:#a35578;width:max-content;background:#fff0f5;border-radius:99px;padding:5px 9px}
+#oshiStep06 .oshi-library-card-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#oshiStep06 .oshi-library-card-actions button,#oshiStep06 .oshi-library-detail-header button{font-size:12px;font-weight:800;border-radius:99px;padding:10px 14px;min-height:39px;white-space:nowrap}
+#oshiStep06 .oshi-library-open{background:#a94e77;color:white;border:1px solid #a94e77}
+#oshiStep06 .oshi-library-small-button{background:#fff8fa;color:#845669;border:1px solid #e7bccb}
+#oshiStep06 .oshi-library-danger{color:#a34762}
+#oshiStep06 .oshi-library-detail-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#fff7fa;border:1px solid #eac6d5;border-radius:14px;padding:15px 17px;margin:14px 0}
+#oshiStep06 .oshi-library-detail-header strong{font-size:15px;color:#684656;line-height:1.5;overflow-wrap:anywhere}
+#oshiStep06 .step06-actions [hidden]{display:none!important}
+@media(max-width:650px){#oshiStep06 .oshi-library-card{padding:15px;flex-direction:column;align-items:stretch;gap:13px}#oshiStep06 .oshi-library-card-actions{width:100%}#oshiStep06 .oshi-library-card-actions button{flex:1;padding:10px 8px}#oshiStep06 .oshi-library-detail-header strong{font-size:14px}}
+
+
+/* ORIGINAL FILE css/style-56.css */
+
+/* STEP 05 / STEP 06 shared visual system: same layout, palette and controls. */
+#oshiStep06.flow-page{display:none;min-height:calc(100svh - 82px);background:#FFF4DE;padding:32px 24px 90px}
+#oshiStep06.flow-page.active{display:block}
+#oshiStep06 .step06-shell{max-width:1080px;margin:auto}
+#oshiStep06 .flow-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:34px}
+#oshiStep06 #step06Back{background:#fff;border:1px solid #e9c5c6;border-radius:50px;padding:11px 19px;color:#805d67;font-size:inherit;font-weight:700}
+#oshiStep06 .flow-progress{font-size:12px;font-weight:800;color:#a17b85;letter-spacing:.12em}
+#oshiStep06 .step06-kicker{color:#b27085;font-size:11px;font-weight:800;letter-spacing:.18em}
+#oshiStep06 #step06Title{font-size:clamp(31px,5vw,52px);line-height:1.25;letter-spacing:-.05em;margin:12px 0;color:#433738;font-weight:800}
+#oshiStep06 #step06Title em{font-style:normal;color:#bd7189}
+#oshiStep06 #step06Intro{font-size:14px;line-height:1.8;color:#867276;margin:0 0 23px}
+#oshiStep06 .step06-panel{margin:20px 0 16px;background:#fff;border:0;border-radius:18px;padding:24px 26px;box-shadow:var(--shadow,0 6px 20px #76545a17)}
+#oshiStep06 .step06-panel h3{font-size:20px;color:#493b40;letter-spacing:-.03em;margin:0 0 10px}
+#oshiStep06 .step06-note{font-size:13px;color:#867276;line-height:1.8}
+#oshiStep06 .step06-stop{background:#fff;border:1px solid #f2e3e2;border-radius:18px;padding:19px 20px;margin:12px 0;display:flex;align-items:center;gap:16px}
+#oshiStep06 .step06-stop:last-child{border-bottom:1px solid #f2e3e2}
+#oshiStep06 .step06-number{background:#FFF0F3;color:#a85e7c;border-radius:999px;width:40px;height:40px;display:grid;place-items:center;font-size:14px;font-weight:800;flex:none}
+#oshiStep06 .step06-stop b{color:#433738;font-size:18px}
+#oshiStep06 .step06-stop small{font-size:12px;color:#937a83;margin-top:6px}
+#oshiStep06 .step06-stop a{color:#985377;font-size:13px}
+#oshiStep06 .step06-leg{background:#FFF9FA;border-left:4px dashed #E0A1BA;border-radius:0 14px 14px 0;padding:15px 19px;margin:7px 12px 7px 24px;color:#875d71;font-size:13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#oshiStep06 .step06-leg a{color:#96516e;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+#oshiStep06 .step06-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:27px 0}
+#oshiStep06 .step06-actions button,.oshi-save-area .oshi-save-actions button{cursor:pointer;border:1px solid #FFCED8;border-radius:50px;padding:13px 21px;font-size:14px;font-weight:800;min-height:46px;box-shadow:none;transition:transform .15s ease,background .15s ease}
+#oshiStep06 #step06Edit,.oshi-save-area .oshi-save-actions #oshiSaveButton{background:#FFCED8;color:#68404e}
+#oshiStep06 #step06Delete{background:#fff;color:#86536a;border-color:#e9c5c6}
+#oshiStep06 .step06-actions button:hover,.oshi-save-area .oshi-save-actions button:hover{transform:translateY(-1px)}
+.oshi-save-area{margin:24px 0;background:#fff;border:1px solid #f1dce1;border-radius:18px;padding:23px 25px;box-shadow:var(--shadow,0 6px 20px #76545a17)}
+.oshi-save-area h3{color:#433738;font-size:20px;margin:0 0 8px}
+.oshi-save-area p{font-size:13px;color:#867276;line-height:1.8;margin:0 0 16px}
+.oshi-progress-track{height:12px;background:#fff0f3;border-radius:999px;overflow:hidden;border:1px solid #f2dce4}
+.oshi-progress-fill{background:linear-gradient(90deg,#ffced8,#c77d9b);height:100%;width:0;border-radius:999px}
+.oshi-progress-number{color:#ae6380;text-align:right;font-weight:800;font-size:14px;margin:8px 0}
+.oshi-save-area .oshi-save-actions{display:flex;justify-content:center;margin-top:18px}
+.oshi-save-area .oshi-save-actions #oshiSaveButton{width:auto;max-width:100%;padding:14px 30px}
+@media(max-width:760px){#oshiStep06.flow-page{min-height:calc(100svh - 66px);padding:22px 17px 65px}#oshiStep06 .flow-top{margin-bottom:25px}#oshiStep06 .step06-panel{padding:18px 15px}#oshiStep06 .step06-stop{padding:16px 13px}#oshiStep06 .step06-leg{margin-left:10px}#oshiStep06 .step06-actions button{flex:1;min-width:160px}.oshi-save-area{padding:19px 16px}}
+
+
+/* ORIGINAL FILE css/style-57.css */
+
+/* Phase 2: adjust only idol filters, course option controls, and primary actions. */
+#selection .gender-pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:740px;gap:9px;margin:15px auto 18px}
+#selection .gender-pick button{box-sizing:border-box;width:100%;max-width:none;min-width:0;min-height:52px;padding:12px 9px;border-radius:16px;font-size:clamp(12px,2.6vw,15px);font-weight:800;white-space:nowrap;cursor:pointer}
+#selection .gender-pick button.active{background:#ffced8;border-color:#bd7790;color:#684153}
+#selection .group-grid .group.hidden-gender:not(.oshi-filter-hide){display:flex}
+#selection .group-grid .group.oshi-filter-hide{display:none!important}
+#selection #oshiSupportedArtistNote.oshi-note-collapsed{max-height:0!important;opacity:0!important;margin-top:0!important;margin-bottom:0!important;padding-top:0!important;padding-bottom:0!important;border-width:0!important;overflow:hidden;pointer-events:none}
+#selection .oshi-supported-names{display:none}
+#selection .oshi-phase2-selected{font-size:12px;text-align:center;color:#926d7e;margin:-8px auto 15px;font-weight:700}
+#selection .oshi-phase2-selected[hidden]{display:none!important}
+#selection #oshiSupportedArtistNote{transition:opacity .23s ease,max-height .23s ease,margin .23s ease,padding .23s ease;max-height:180px}
+#selection .group[aria-pressed="true"]{border-color:#d788a6;box-shadow:0 0 0 2px #f9d8e4,var(--shadow)}
+#course .course-settings{gap:13px}
+#course .course-settings>label{font-size:clamp(13px,1.7vw,15px);gap:8px;cursor:pointer}
+#course .course-settings select,#course .course-settings input{min-height:48px;padding:10px 12px;font-size:15px;border-radius:14px}
+#course .course-settings input:focus-visible,#course .course-settings select:focus-visible{outline:3px solid #e8aabd;outline-offset:2px;border-color:#c87f9b}
+#course .fav-list input[type="checkbox"],#course .fav-list input[type="radio"]{min-width:20px;min-height:20px;accent-color:#d77e9e}
+#course .fav-list label,#course .course-settings label{cursor:pointer}
+#course .fav-list :checked{accent-color:#d77e9e}
+#selection .back,#members .back,#spots .flow-back,#course .flow-back{min-height:44px}
+#memberNext,#oshiMapNextCourse,#toCourse,#createCourse,#oshiFreeMake,#oshiAutoMake,#oshiSaveFree,#oshiSavePremium,#course .flow-actionbar .pink-button,#spots .flow-actionbar .pink-button,#spots .flow-actionbar button,#course .oshi-main-cta{min-height:50px;padding:13px 19px;font-size:clamp(13px,1.6vw,16px);font-weight:800;white-space:nowrap;max-width:100%;box-sizing:border-box}
+#course .flow-actionbar,#spots .flow-actionbar,#members .member-footer{flex-wrap:wrap;max-width:100%}
+#course .flow-actionbar button,#spots .flow-actionbar button{flex:0 1 auto}
+@media(max-width:430px){#selection .gender-pick{gap:5px}#selection .gender-pick button{padding:11px 3px;font-size:12px;min-height:48px}#course .course-settings>label{flex:1 1 100%;width:100%!important;max-width:100%}#spots .flow-actionbar button,#course .flow-actionbar button{max-width:100%;font-size:13px;padding:13px 10px}#memberNext{font-size:14px}}
+@media(max-width:350px){#selection .gender-pick button{font-size:11px;letter-spacing:-.04em}}
+@media(prefers-reduced-motion:reduce){#selection #oshiSupportedArtistNote{transition:none}}
+
+
+/* ORIGINAL FILE css/style-58.css */
+
+/* Keep the existing pastel language and make already-present route/source actions discoverable. */
+#oshiStep06 .oshi-phase3-detail-button{display:inline-flex;align-items:center;justify-content:center;margin:10px 0 2px;padding:10px 15px;min-height:44px;border:1px solid #dca5bb;border-radius:12px;background:#fff2f6;color:#864760;font:inherit;font-size:13px;font-weight:750;white-space:nowrap;cursor:pointer;max-width:100%}
+#oshiStep06 .oshi-phase3-detail-button:hover,#oshiStep06 .oshi-phase3-detail-button:focus-visible{background:#ffe5ee;outline:2px solid #d695ac;outline-offset:2px}
+#oshiStep06 .oshi-phase3-spot-name{cursor:pointer;text-decoration:underline;text-decoration-color:#eac3d1;text-underline-offset:4px}
+#oshiStep06 .oshi-phase3-spot-name:focus-visible{outline:2px solid #b5708f;border-radius:4px}
+#oshiStep06 .step06-stop{align-items:flex-start}
+#oshiStep06 .step06-stop>div{min-width:0;flex:1}
+#oshiStep06 .step06-stop a,#oshiStep06 .step06-leg a,.oshi-detail-link,.oshi-original-links a,.oshi-original-source-block a{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:38px;line-height:1.35;padding:7px 11px;margin:5px 5px 3px 0;border-radius:10px;background:#fff4f7;border:1px solid #eccbd5;color:#8d4966;font-weight:650;text-decoration:none;overflow-wrap:anywhere}
+#oshiStep06 .step06-stop a:hover,#oshiStep06 .step06-leg a:hover,.oshi-detail-link:hover,.oshi-original-links a:hover{background:#ffe9f0}
+.oshi-phase3-saved-badge{display:inline-flex;margin:5px 8px 8px 0;padding:8px 11px;border-radius:20px;background:#fff0f5;color:#9b5671;font-size:12px;font-weight:750}
+.oshi-detail-heart[hidden],.oshi-detail-action[hidden],.detail-save[hidden],.oshi-unified-heart[hidden]{display:none!important}
+.oshi-phase3-source{margin:15px 0;padding:13px 15px;background:#fff9fa;border-top:2px solid #e8afc4;border-radius:12px}
+.oshi-phase3-source-heading{color:#854965;font-size:15px;margin:12px 0 8px;padding-top:9px;border-top:1px solid #e6c6d1}.oshi-original-program-url{min-height:38px;display:inline-flex;align-items:center;border:1px solid #e6c6d1;border-radius:9px;background:#fff8fa;padding:6px 10px}.oshi-phase3-source h3{font-size:15px;color:#874762;margin:0 0 8px}
+.oshi-phase3-source a{display:inline-flex;min-height:38px;align-items:center;padding:7px 10px;margin:3px 6px 3px 0;color:#854965;background:#fff;border:1px solid #e8ccd5;border-radius:10px;font-size:13px;font-weight:650;word-break:break-word}
+.oshi-phase3-source small{display:block;margin:7px 0;color:#8f7781;font-size:11px;line-height:1.55}
+.oshi-phase3-map-help{font-size:12px;color:#896a7a;margin:8px 0;line-height:1.6}
+.oshi-phase3-notice{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);z-index:999999;padding:12px 18px;background:#fff4f7;color:#803f5c;border:1px solid #e7b8c9;border-radius:12px;box-shadow:0 9px 24px #58354630}
+@media(max-width:375px){#oshiStep06 .oshi-phase3-detail-button{font-size:12px;padding:9px 10px}#oshiStep06 .step06-stop{gap:10px}}
+
+
+/* ORIGINAL FILE css/style-59.css */
+
+
+/* OSHIMICHI phase 4-1: all route features free, detail-only PREMIUM demo */
+#oshiTiers .oshi-tier-switch,#oshiTiers #oshiTrialCount{display:none!important}
+#course #oshiFreeBody,#course #oshiPremiumBody,
+#course.oshi-premium-mode #oshiFreeBody,#course.oshi-premium-mode #oshiPremiumBody{display:block!important}
+#course .oshi-premium-body{margin-top:18px}
+#course .oshi-premium-head .oshi-premium-badge{background:#fff4f7;color:#a35775}
+#course .oshi-premium-head h3{margin-bottom:0}
+.oshi-p41-lock{border:1px solid #ead4ba;background:linear-gradient(120deg,#fffaf6,#fff3f7);padding:14px 16px;border-radius:17px;margin-top:16px;color:#775166}
+.oshi-p41-lock h3{font-size:15px;margin:4px 0 8px;line-height:1.5}
+.oshi-p41-lock p{font-size:12px;line-height:1.7;margin:5px 0 9px}
+.oshi-p41-lock .oshi-p41-badge{font-size:11px;font-weight:800;letter-spacing:.02em;color:#ab7b45}
+.oshi-p41-lock button,.oshi-p41-plan-button{border:1px solid #e9b6c7;background:#fff;border-radius:999px;padding:11px 15px;font:inherit;font-size:12px;font-weight:800;color:#905069;cursor:pointer;min-height:44px;white-space:nowrap}
+.oshi-p41-lock .oshi-p41-story{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.8}
+.oshi-p41-preview{color:#936b7c}
+.oshi-p41-comparison{margin:12px 0;background:#fff9fb;border:1px solid #f0dbe3;border-radius:14px;padding:12px 14px;font-size:12px;line-height:1.8;text-align:left}
+.oshi-p41-comparison strong{display:block;font-size:13px}
+#oshiP41Reset{border:1px solid #e5b9c8;border-radius:12px;background:#fff;padding:10px 14px;margin-top:8px;color:#91546e;font-weight:700;cursor:pointer}
+.oshi-p41-toplink{margin-left:auto}
+@media(max-width:390px){.oshi-p41-lock{padding:12px}.oshi-p41-lock button{width:100%;white-space:normal}.oshi-p41-toplink{margin-left:0}}
+
+
+
+/* ORIGINAL FILE css/style-60.css */
+
+/* Route cards alone: the original JYP-style card and controls remain authoritative. */
+#courseResult .oshi-v7-route-coupon,
+#step06Contents .oshi-v7-route-coupon {
+ display:inline-flex; align-items:center; flex-wrap:wrap; justify-content:flex-start;
+ gap:4px 7px; width:fit-content; max-width:100%; min-width:0;
+ box-sizing:border-box; margin:5px 0 0; padding:0; border:0;
+ background:transparent; box-shadow:none; border-radius:0;
+ color:#95516d; font-size:11px; line-height:1.4;
+}
+#courseResult .oshi-v7-route-coupon-label,
+#step06Contents .oshi-v7-route-coupon-label {
+ display:inline; min-width:0; font-size:11px; font-weight:650;
+ color:#95516d; overflow-wrap:break-word;
+}
+#courseResult .oshi-v7-route-coupon-demo,
+#step06Contents .oshi-v7-route-coupon-demo {
+ display:inline; padding:0; color:#a68a96; font-size:10px; line-height:1.4;
+}
+#courseResult .oshi-v7-route-coupon button,
+#step06Contents .oshi-v7-route-coupon button {
+ display:inline-flex; align-items:center; justify-content:center; flex:none;
+ margin:0; min-width:0; min-height:30px; padding:4px 10px;
+ border:1px solid #dba1ba; border-radius:999px; background:#fff9fc;
+ box-shadow:none; color:#994b72; font-size:11px; font-weight:750;
+ white-space:nowrap; line-height:1.2; cursor:pointer;
+}
+#courseResult .oshi-v7-route-coupon button:hover,
+#step06Contents .oshi-v7-route-coupon button:hover{background:#ffedf5}
+#courseResult .oshi-v7-route-coupon button:focus-visible,
+#step06Contents .oshi-v7-route-coupon button:focus-visible{outline:2px solid #c74780;outline-offset:2px}
+#courseResult .oshi-course-spot .course-main,
+#step06Contents .step06-stop > div:not(.step06-number){min-width:0}
+@media(max-width:430px){
+ #courseResult .oshi-v7-route-coupon,
+ #step06Contents .oshi-v7-route-coupon{gap:3px 6px;font-size:10.5px}
+ #courseResult .oshi-v7-route-coupon-label,
+ #step06Contents .oshi-v7-route-coupon-label{font-size:10.5px}
+ #courseResult .oshi-v7-route-coupon button,
+ #step06Contents .oshi-v7-route-coupon button{font-size:10.5px;min-height:32px;padding:5px 9px}
+}
+
+
+/* ORIGINAL FILE css/style-61.css */
+
+  .oshi-gps-intro-overlay{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:rgba(45,30,39,.48);padding:18px;box-sizing:border-box}
+  .oshi-gps-intro-overlay[hidden]{display:none!important}
+  .oshi-gps-intro-card{position:relative;width:min(100%,410px);max-height:calc(100dvh - 36px);overflow-y:auto;box-sizing:border-box;padding:28px 22px 20px;background:#fffcf8;border:1px solid #efd5df;border-radius:24px;box-shadow:0 18px 54px rgba(69,39,52,.18);text-align:center;color:#523b45}
+  .oshi-gps-intro-dismiss{position:absolute;top:10px;right:10px;display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:#fff4f7;color:#a44b76;font-size:24px;cursor:pointer;line-height:1}
+  .oshi-gps-intro-pin{display:flex;align-items:center;justify-content:center;margin:0 auto 10px;width:54px;height:54px;background:#fff1f6;border-radius:50%;color:#c74780}
+  .oshi-gps-intro-card h2{margin:0 12px 10px;font-size:19px;line-height:1.45;font-weight:750;overflow-wrap:break-word}
+  .oshi-gps-intro-desc{margin:0 0 20px;font-size:14px;line-height:1.65;color:#806a74}
+  .oshi-gps-intro-actions{display:grid;gap:9px}
+  .oshi-gps-intro-actions button{min-height:46px;width:100%;box-sizing:border-box;border-radius:999px;padding:10px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:normal}
+  .oshi-gps-intro-start{border:1px solid #c74780;background:#c74780;color:#fff}
+  .oshi-gps-intro-skip{border:1px solid #e5bccd;background:#fff;color:#a34874}
+  .oshi-gps-intro-note{margin:14px 0 0;color:#967983;font-size:12px;line-height:1.5}
+  .oshi-gps-intro-card button:focus-visible{outline:3px solid #b16c98;outline-offset:3px}
+  @media(max-width:360px){.oshi-gps-intro-card{padding:26px 17px 18px}.oshi-gps-intro-card h2{font-size:17px}}
+
+
+/* ORIGINAL FILE css/style-62.css */
+
+/* STEP 03 only: keep original venue cards, click functions and data intact. */
+#spotList .spot-card.oshi-step03-card-reworked{padding-top:18px!important;display:flex;flex-direction:column;gap:0}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-v83-card-head{display:flex;align-items:center;justify-content:flex-start;min-height:0;padding:0;margin-bottom:5px;gap:8px}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-v83-card-head:empty{display:none}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-step03-tappable{cursor:pointer;border-radius:7px}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-step03-tappable:hover{color:#A82F65}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-step03-tappable:focus-visible{outline:2px solid #C74780;outline-offset:3px}
+#spotList .spot-card.oshi-step03-card-reworked .spot-title{display:flex;align-items:center;gap:7px;margin-top:4px}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-step03-title-arrow{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:14px;line-height:1;color:#C74780;border:1px solid #EBC2D2;background:#FFF2F7;border-radius:50%;width:22px;height:22px;transition:background .2s}
+#spotList .spot-card.oshi-step03-card-reworked .spot-title:hover .oshi-step03-title-arrow{background:#FBD8E6}
+#spotList .spot-card.oshi-step03-card-reworked .spot-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)!important;gap:8px!important;align-items:stretch!important;width:100%;margin-top:8px;min-width:0}
+#spotList .spot-card.oshi-step03-card-reworked .spot-actions>.save-spot{position:relative!important;inset:auto!important;grid-column:1/-1!important;grid-row:1!important;display:flex!important;width:100%!important;min-width:0!important;max-width:none!important;min-height:49px!important;height:49px!important;align-items:center;justify-content:center;gap:6px;border-radius:999px!important;padding:10px 12px!important;background:#DB6397!important;border:1px solid #C74780!important;color:#FFF!important;font-weight:800!important;font-size:15px!important;white-space:nowrap!important;box-sizing:border-box!important;z-index:1}
+#spotList .spot-card.oshi-step03-card-reworked .spot-actions>.save-spot[aria-pressed="true"]{background:#A82F65!important;border-color:#A82F65!important;color:#FFF!important}
+#spotList .spot-card.oshi-step03-card-reworked .spot-actions>.save-spot .oshi-heart-icon{font-size:19px;line-height:1}
+#spotList .spot-card.oshi-step03-card-reworked .spot-actions>.locate-spot{margin:0!important;grid-column:1!important;grid-row:2!important;display:flex!important;align-items:center;justify-content:center;width:100%!important;min-width:0!important;min-height:44px!important;height:44px!important;padding:7px 7px!important;white-space:nowrap!important;border-radius:999px!important;box-sizing:border-box!important}
+#spotList .spot-card.oshi-step03-card-reworked .spot-actions>.oshi-v7-detail-action{margin:0!important;grid-column:2!important;grid-row:2!important;display:flex!important;align-items:center;justify-content:center;width:100%!important;min-width:0!important;min-height:44px!important;height:44px!important;padding:7px 9px!important;white-space:nowrap!important;background:#FCE6EF!important;color:#A64873!important;border:1px solid #DB6397!important;border-radius:999px!important;box-sizing:border-box!important;font-weight:800!important;font-size:clamp(11px,2.5vw,13px)!important}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-step03-detail-hint{font-size:11.5px;color:#987E8A;line-height:1.45;text-align:center;margin:6px 0 0;letter-spacing:-.01em}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-source-status{margin-top:7px}
+#spotList .spot-card.oshi-step03-card-reworked .oshi-v6-coupon{margin:8px 0 2px}
+@media(max-width:370px){
+ #spotList .spot-card.oshi-step03-card-reworked .spot-actions{grid-template-columns:minmax(0,1fr)!important}
+ #spotList .spot-card.oshi-step03-card-reworked .spot-actions>.save-spot{grid-row:1!important}
+ #spotList .spot-card.oshi-step03-card-reworked .spot-actions>.locate-spot{margin:0!important;grid-column:1!important;grid-row:2!important}
+ #spotList .spot-card.oshi-step03-card-reworked .spot-actions>.oshi-v7-detail-action{margin:0!important;grid-column:1!important;grid-row:3!important;font-size:13px!important}
+}
+@media(prefers-reduced-motion:reduce){#spotList .spot-card.oshi-step03-card-reworked .oshi-step03-title-arrow{transition:none}}
+
+
+/* ORIGINAL FILE css/style-63.css */
+
+/* Travel-condition departure picker and its existing GPS control only. */
+#course #originSelect{box-sizing:border-box;width:100%;height:46px;min-height:46px;padding:0 36px 0 14px;background-color:#fff;border:1px solid #dca8bb;border-radius:13px;color:inherit;font-weight:400;line-height:1.4;font-size:14px;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b86b89' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:16px 16px}
+#course #originSelect:focus-visible{outline:2px solid #c96b92;outline-offset:2px;box-shadow:none}
+#course #originSelect + .oshi-origin-feedback{box-sizing:border-box;display:flex;flex-direction:row;align-items:center;width:100%;min-width:0;min-height:0;height:auto;margin:8px 0 0;padding:10px 11px;gap:9px;border:1px solid #efd8e0;border-radius:13px;background:#fff9fb;box-shadow:none;line-height:1.4;text-align:left}
+#course #originSelect + .oshi-origin-feedback[hidden]{display:none!important}
+#course #originSelect + .oshi-origin-feedback .oshi-origin-glyph{box-sizing:border-box;display:flex;flex:0 0 27px;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:#fbe5ee;color:#b9507c;font-size:19px;line-height:1;font-weight:400}
+#course #originSelect + .oshi-origin-feedback .oshi-origin-copy{display:flex;flex:1 1 0;flex-direction:column;min-width:0;gap:2px}
+#course #originSelect + .oshi-origin-feedback .oshi-origin-message{display:block;flex:none;min-width:0;margin:0;font-size:12.5px;font-weight:600;color:#815568;overflow-wrap:anywhere}
+#course #originSelect + .oshi-origin-feedback .oshi-origin-explanation{display:block;flex:none;min-width:0;margin:0;font-size:11.5px;font-weight:400;color:#9e8490;overflow-wrap:anywhere}
+#course #originSelect + .oshi-origin-feedback .oshi-origin-explanation:empty{display:none}
+#course #originSelect + .oshi-origin-feedback button{box-sizing:border-box;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:83px;max-width:42%;height:38px;min-height:38px;margin:0;padding:7px 12px;border:1px solid #d99db5;border-radius:22px;background:#ffedf4;color:#9a4973;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer}
+#course #originSelect + .oshi-origin-feedback button:disabled{opacity:.6;cursor:wait}
+#course #originSelect + .oshi-origin-feedback[data-mode="error"]{background:#fff9f7}
+@media(max-width:360px){#course #originSelect + .oshi-origin-feedback{gap:6px;padding:9px 8px}#course #originSelect + .oshi-origin-feedback .oshi-origin-glyph{flex-basis:23px;width:23px;height:23px}#course #originSelect + .oshi-origin-feedback button{min-width:74px;padding-inline:8px;font-size:11px}#course #originSelect + .oshi-origin-feedback .oshi-origin-message{font-size:11.5px}#course #originSelect + .oshi-origin-feedback .oshi-origin-explanation{font-size:10.5px}}

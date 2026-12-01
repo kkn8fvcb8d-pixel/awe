@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#FFF4DE" name="theme-color"/>
+<title>推し道 | あなたの「好き」を旅に</title>
+<script id="oshi-a7-korea-map-links" src="js/script-01.js"></script>
+<script id="oshi-source-data-bootstrap" src="js/script-02.js"></script>
+<link href="css/styles.css" rel="stylesheet"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body>
+<header><div class="nav"><button aria-label="推し道 · 홈으로 이동" class="logo" id="logoHome" title="Home" type="button"><span class="logo-jp">推し<span>道</span><i aria-hidden="true" class="logo-spark">✦</i></span><span class="logo-en">OSHIMICHI</span></button><div class="nav-right"><span class="nav-label">ソウル聖地巡礼ガイド</span><nav aria-label="My pages" class="oshi-quick-nav">
+<button aria-label="코스에 담은 장소" class="oshi-quick-link" data-go="favorites" id="navFavorites" type="button"><span aria-hidden="true">♡</span> <span class="oshi-quick-text">コースに追加</span></button>
+<button aria-label="나의 코스" class="oshi-quick-link" data-go="course" id="navCourse" type="button"><span aria-hidden="true">✧</span> <span class="oshi-quick-text">マイコース</span></button>
+</nav><button aria-label="언어 변경" class="language" id="langSwitch">한국어 / KR</button></div></div></header>
+<main>
+<section class="hero" id="home">
+<div class="hero-copy"><div class="copy-inner">
+<div class="eyebrow">K-POP × SEOUL TRAVEL</div>
+<div class="hero-brand"><h1>推し<span>道</span></h1><span aria-hidden="true" class="hero-star">✦</span></div><p class="romaji">OSHIMICHI</p>
+<h2>推しの足跡をたどる、<br/><em>あなただけのソウル旅。</em></h2>
+<p class="oshi-hero-audience" id="oshiHeroAudience">日本のK-POPファンのためのソウル聖地巡礼ガイド</p><p class="description">推しが訪れたスポットを見つけて、行きたい場所を選ぶだけ。あなただけの聖地巡礼ルートを無料で作成できます。</p>
+<button class="cta" id="start">聖地巡礼をはじめる <span aria-hidden="true">→</span></button>
+</div></div>
+<div aria-label="TWICEとStray Kidsのコラージュ" class="hero-visual oshi-hero-visual">
+<div aria-hidden="true" class="oshi-hero-aura"></div>
+<div aria-hidden="true" class="oshi-hero-sticker oshi-hero-sticker-top">✦   K-POP × SEOUL</div>
+<img alt="TWICEとStray Kidsが一緒に並ぶパステルカラーのコラージュ" class="oshi-hero-collage" decoding="async" fetchpriority="high" src="assets/hero-image-01.webp"/>
+<div aria-hidden="true" class="oshi-hero-caption"><span>♡</span> YOUR OSHI, YOUR SEOUL <span>✦</span></div>
+</div>
+</section>
+<section aria-label="サービスの特徴" class="benefits"><div class="benefits-inner">
+<div class="benefit"><div aria-hidden="true" class="benefit-icon">✓</div><div><strong>出典がわかる</strong><p>元の動画やSNSの情報を確認できます。</p></div></div>
+<div class="benefit"><div aria-hidden="true" class="benefit-icon">文</div><div><strong>日本語で安心</strong><p>場所や訪問情報を日本語でチェック。</p></div></div>
+<div class="benefit"><div aria-hidden="true" class="benefit-icon">↗</div><div><strong>自分だけのルート</strong><p>行きたい聖地を選んで旅の順番を計画。</p></div></div>
+</div></section>
+<section aria-hidden="true" class="selection" id="selection">
+<div class="selection-inner">
+<div class="selection-nav"><button aria-label="ホームに戻る" class="back" id="back">← <span>戻る</span></button><span class="selection-index">01 <span>/ 06</span></span></div>
+<div class="selection-intro"><span class="step"><span class="step-line"></span> STEP 01 · PICK YOUR ARTIST</span>
+<h2>誰と、ソウルを<span class="title-heart">♡</span><br/><em>旅したい？</em></h2>
+<p class="sub">まずは好きなグループを選んでね。<br/>あなたの推しの足跡を探しに行こう。</p></div>
+<div class="selection-rule"><span id="pickPrompt">CHOOSE YOUR FAVORITE</span><span>✦   ✦   ✦</span></div>
+<div aria-label="アイドルの絞り込み" class="gender-pick" id="genderPick" role="group"><button aria-pressed="true" class="active" data-gender="all" type="button">すべて</button><button aria-pressed="false" data-gender="girls" type="button">女性アイドル</button><button aria-pressed="false" data-gender="boys" type="button">男性アイドル</button></div>
+<div aria-live="polite" class="oshi-supported-artist-note" id="oshiSupportedArtistNote" role="note">
+<p class="oshi-supported-head" id="oshiSupportedHead">現在、4組のアーティストの聖地巡礼に対応しています ♡</p>
+<p class="oshi-supported-names"><span>TWICE</span><span>IVE</span><span>Stray Kids</span><span>SEVENTEEN</span></p>
+<p class="oshi-supported-foot" id="oshiSupportedFoot">今後も対応アーティストを順次追加する予定です。</p>
+</div><div class="group-grid">
+<button aria-label="TWICEを選択" class="group twice" data-name="TWICE">
+<span aria-hidden="true" class="group-art"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-word twice-word">TWICE</span><span class="art-mini">ONE IN A MILLION</span><span class="art-symbol">♡</span></span>
+<span class="group-info"><span class="group-name"><strong>TWICE</strong><small>ガールズグループ</small></span><span aria-hidden="true" class="group-arrow">↗</span></span>
+</button>
+<button aria-label="Stray Kidsを選択" class="group skz" data-name="Stray Kids">
+<span aria-hidden="true" class="group-art"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-word skz-word">Stray<br/>Kids<span>✦</span></span><span class="art-mini">YOU MAKE STRAY KIDS STAY</span></span>
+<span class="group-info"><span class="group-name"><strong>Stray Kids</strong><small>ボーイズグループ</small></span><span aria-hidden="true" class="group-arrow">↗</span></span>
+</button>
+<button aria-label="IVEを選択" class="group ive" data-name="IVE">
+<span aria-hidden="true" class="group-art"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-word ive-word">IVE<span> ♡</span></span><span class="art-mini">I HAVE IVE</span></span>
+<span class="group-info"><span class="group-name"><strong>IVE</strong><small data-group-kind="girls">ガールズグループ</small></span><span aria-hidden="true" class="group-arrow">↗</span></span>
+</button>
+<button aria-label="SEVENTEENを選択" class="group seventeen" data-name="SEVENTEEN">
+<span aria-hidden="true" class="group-art"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-word seventeen-word">SEVEN<br/>TEEN<span> ✦</span></span><span class="art-mini">SAY THE NAME · SEVENTEEN</span></span>
+<span class="group-info"><span class="group-name"><strong>SEVENTEEN</strong><small data-group-kind="boys">ボーイズグループ</small></span><span aria-hidden="true" class="group-arrow">↗</span></span>
+</button>
+<article class="oshi-v7-coming" id="oshiV7Coming"><span aria-hidden="true" class="oshi-v7-coming-glow">✧</span><strong>COMING SOON</strong><span id="oshiV7ComingTitle">新しいアーティストを追加予定</span><p id="oshiV7ComingText">もっとたくさんの推しの聖地へ！</p><button id="oshiV7RequestOpen" type="button">アーティスト追加リクエスト</button></article>
+</div>
+<section aria-labelledby="futureTitle" class="future-artists" id="futureArtists">
+<span class="oshi-coming-badge">✦ COMING SOON</span>
+<h3 class="future-head" id="futureTitle">♡ もっとたくさんの推しに出会えます！</h3>
+<p class="future-sub" id="futureSub">現在対応している4組に加え、今後も新しいアーティストを順次追加する予定です。</p>
+<p class="oshi-coming-foot" id="oshiComingFoot">COMING SOON · 新しいアーティストを追加予定</p>
+<div aria-hidden="true" class="future-grid oshi-future-compat" hidden=""><button aria-disabled="true" class="future-card" data-future-card="girls" disabled="" type="button"><span data-future="girls">女性グループ</span></button><button aria-disabled="true" class="future-card" data-future-card="boys" disabled="" type="button"><span data-future="boys">男性グループ</span></button></div>
+</section>
+<div class="selection-bottom"><span class="tiny-heart">♡</span><p>推しを選ぶと、関連する聖地を探せるよ。</p></div>
+<div aria-live="polite" class="notice" id="notice" role="status"></div>
+</div>
+</section>
+<section aria-hidden="true" class="member-page" id="members">
+<div class="member-wrap">
+<div class="selection-nav"><button class="back" id="memberBack">← <span data-i18n="back">戻る</span></button><span class="selection-index">02 <span>/ 06</span></span></div>
+<div class="member-header"><span class="step">✦   STEP 02 · PICK YOUR BIAS</span><h2 data-i18n-html="memberTitle">あなたの<em>推し</em>は誰？ ♡</h2><p data-i18n-html="memberDesc">好きなメンバーを複数選べるよ。<br/>「全員」はまとめて表示されるよ！</p></div>
+<div class="selected-band"><span data-i18n="selectedGroup">選んだグループ</span> · <strong id="groupLabel">TWICE</strong></div>
+<div class="member-grid" id="memberGrid"></div><p class="photo-library-note" id="photoNote"></p>
+<div class="member-footer"><button class="cta" disabled="" id="memberNext"><span data-i18n="memberNext">この推しで進む</span> <span aria-hidden="true">→</span></button></div>
+<p class="member-caption" data-i18n="memberFoot">メンバーはいつでも選び直せるよ ♡</p>
+<div aria-live="polite" class="member-result" id="memberResult" role="status"></div>
+</div>
+</section>
+<section aria-hidden="true" class="flow-page" id="spots"><div class="flow-shell">
+<div class="flow-top"><button class="flow-back" data-go="members">← <span data-x="back">戻る</span></button><span class="flow-progress">03 / 06 · MAP</span></div>
+<span class="flow-eyebrow">✦ STEP 03 · SEICHI MAP</span><h2 class="flow-heading" data-x="mapTitle">推しの<em>聖地マップ</em> ♡</h2><p class="flow-sub" data-x="mapDesc">行きたい場所を見つけて♡を押すと、コースに追加できます。</p>
+<div class="flow-identity" id="spotIdentity"></div><div class="geo-panel"><div><strong id="geoTitle">📍 現在地から探す</strong><p aria-live="polite" id="geoStatus" role="status">位置情報を許可すると近くの聖地から表示します。</p></div><button class="pink-button" id="findNearby" type="button">◎ 現在地を取得</button></div><div class="flow-toolbar"><input aria-label="場所を検索" class="search-input" data-placeholder="search" id="spotSearch" placeholder="エリア・場所名で検索"/><span class="flow-count" id="spotCount"></span></div>
+<div class="extra-filters" id="spotFilters"><label><span id="categoryLabel">カテゴリー</span><select id="categoryFilter"><option value="all">すべて</option><option value="filming">撮影地</option><option value="cafe">カフェ</option><option value="restaurant">飲食店</option><option value="other">その他</option></select></label><label class="check-filter"><input id="verifiedOnly" type="checkbox"/><span id="verifiedLabel">出典確認済のみ</span></label></div><div class="manual-wrap"><label for="manualArea" id="manualLabel">位置情報が使えない場合：</label><select id="manualArea"><option value="">地域を選択</option><option value="hongdae">弘大 / 홍대</option><option value="myeongdong">明洞 / 명동</option><option value="gangnam">江南 / 강남</option><option value="seongsu">聖水 / 성수</option><option value="jamsil">蚕室 / 잠실</option></select></div><div class="map-layout"><div class="map-box" id="mapBox"><div aria-label="ソウル聖地デモマップ" id="spotMap" role="region"></div><div aria-live="polite" class="map-fallback" id="mapFallbackAlt"></div></div><div class="spot-list" id="spotList"></div></div>
+<div class="flow-actionbar"><button class="outline-button" data-go="favorites" data-x="viewFavorites">＋ コースに追加したスポットを見る</button></div><p class="flow-note" data-x="demoNotice">デモ用の架空スポットです。アーティストの訪問や営業状況を確認した実在の聖地ではありません。</p>
+</div></section>
+<section aria-hidden="true" class="flow-page" id="favorites"><div class="flow-shell">
+<div class="flow-top"><button class="flow-back" data-go="spots">← <span data-x="back">戻る</span></button><span class="flow-progress">04 / 06 · FAVORITES</span></div>
+<span class="flow-eyebrow">♡ STEP 04 · MY FAVORITES</span><h2 class="flow-heading" data-x="favTitle"><em>コースに追加したスポット</em></h2><p class="flow-sub" data-x="favDesc">気になる聖地を保存しました。追加したいときはマップに戻ろう。</p>
+<div class="fav-list" id="favoriteList"></div><div class="flow-actionbar"><button class="outline-button" data-go="spots" data-x="addMore">＋ もっと聖地を探す</button><button class="pink-button" data-x="toCourse" id="toCourse">今日のコースへ →</button></div>
+</div></section>
+<section aria-hidden="true" class="flow-page" id="course"><div class="flow-shell">
+<div class="flow-top"><button class="flow-back" data-go="favorites">← <span data-x="back">戻る</span></button><span class="flow-progress">04 / 05 · TODAY'S COURSE</span></div>
+<span class="flow-eyebrow">✦ STEP 05 · TODAY'S COURSE</span><h2 class="flow-heading" data-x="courseTitle">今日の<em>巡礼コース</em> ✧</h2><p class="flow-sub" data-x="courseDesc">コースに追加したスポットから今日行く場所を選びましょう。</p>
+<div class="oshi-tiers" id="oshiTiers">
+<div aria-label="FREE / PREMIUM" class="oshi-tier-switch" role="group">
+<button aria-pressed="true" class="oshi-tier" id="oshiFreeTab" type="button"><b>FREE</b><span data-o="freeTag"></span></button>
+<button aria-pressed="false" class="oshi-tier oshi-tier-premium" id="oshiPremiumTab" type="button"><b>✦ PREMIUM</b><span data-o="premiumTag"></span></button>
+</div>
+<div class="oshi-mode-summary"><div><b id="oshiTierTitle"></b><p id="oshiTierDescription"></p><small class="oshi-mode-note" id="oshiTrialCount"></small></div><button class="oshi-promo-btn" data-o="plans" id="oshiViewPlans" type="button">パス・機能比較</button></div>
+</div>
+<div class="oshi-free-body" id="oshiFreeBody"><div class="course-config"><strong id="configTitle">旅の条件</strong><div class="course-settings">
+<label><span id="originLabel">出発地点</span><select id="originSelect"><option selected="" value="">地域を選択</option><option value="current">現在地 (GPS)</option><option value="hongdae">弘大</option><option value="myeongdong">明洞</option><option value="gangnam">江南</option><option value="seongsu">聖水</option><option value="jamsil">蚕室</option></select></label>
+<label><span id="dateLabel">旅行日</span><input id="travelDate" type="date"/></label>
+<label><span id="startLabel">開始時間</span><input id="travelTime" type="time" value="10:00"/></label>
+<label><span id="durationLabel">旅行可能時間</span><select id="durationSelect"><option value="120">2時間</option><option value="180">3時間</option><option value="240">半日（4時間）</option><option selected="" value="480">1日（8時間）</option></select></label>
+<label><span id="travelModeLabel">移動方法</span><select id="travelMode"><option value="walk">徒歩</option><option value="transit">公共交通</option></select></label>
+</div><div class="date-hint" id="timeDisclaimer">移動時間は実際の経路ではなく仮の余裕時間です。</div></div><div class="fav-list" id="courseSelectList"></div><div class="flow-actionbar"><button class="pink-button" data-x="makeCourse" id="createCourse">選んだ場所でコースを作る →</button></div><div aria-live="polite" class="course-result" id="courseResult"></div>
+<div class="oshi-premium-actions"><button class="oshi-mini-btn" data-o="saveFree" id="oshiSaveFree" type="button"></button><button class="oshi-mini-btn" data-o="savedCourses" id="oshiOpenFreeSaved" type="button"></button></div><div class="oshi-plan-list" id="oshiFreeSavedList"></div></div>
+<div class="oshi-premium-body" id="oshiPremiumBody">
+<section class="oshi-premium-board"><div class="oshi-premium-head"><span class="oshi-premium-badge">PREMIUM · DEMO</span><h3 data-o="autoTitle"></h3></div><p class="oshi-premium-sub" data-o="autoIntro"></p>
+<fieldset class="oshi-artist-fieldset"><legend data-o="artistLegend"></legend><div class="oshi-artist-chips" id="oshiPremiumArtists"></div></fieldset>
+<div class="oshi-premium-controls">
+<label><span data-o="origin"></span><select id="oshiPremiumOrigin"><option value="">지역 선택 / 地域を選択</option><option value="current">GPS</option><option value="hongdae">Hongdae</option><option value="myeongdong">Myeongdong</option><option value="gangnam">Gangnam</option><option value="seongsu">Seongsu</option><option value="jamsil">Jamsil</option></select></label>
+<label><span data-o="timeBudget"></span><select id="oshiPremiumDuration"><option value="120">2h</option><option value="180">3h</option><option value="240">4h</option><option selected="" value="480">8h</option></select></label>
+<label><span data-o="startTime"></span><input id="oshiPremiumTime" type="time" value="10:00"/></label>
+<label><span data-o="travelDate"></span><input id="oshiPremiumDate" type="date"/></label>
+<label><span data-o="travelMode"></span><select id="oshiPremiumTransport"><option value="walk">Walk</option><option value="transit">Transit</option></select></label>
+</div>
+<label style="display:inline-flex;gap:8px;align-items:center;font-size:12px;color:#775663;font-weight:750"><input checked="" id="oshiSavedOnly" style="accent-color:#af5a80" type="checkbox"/><span data-o="savedOnly"></span></label>
+<div class="oshi-premium-actions"><button class="oshi-auto-btn" data-o="autoButton" id="oshiAutoBuild" type="button"></button><button class="oshi-mini-btn" data-o="nearbyButton" id="oshiNearbyButton" type="button"></button><button class="oshi-mini-btn" data-o="rebuildButton" id="oshiRebuild" type="button"></button></div>
+<div class="oshi-premium-hint" id="oshiPremiumHint"></div><div aria-live="polite" id="oshiAutoResult"></div>
+<div class="oshi-premium-actions"><button class="oshi-mini-btn" data-o="savePremium" id="oshiSavePremium" type="button"></button><button class="oshi-mini-btn" data-o="savedCourses" id="oshiShowSaved" type="button"></button></div>
+<div class="oshi-plan-list" id="oshiSavedList"></div>
+</section>
+</div>
+<div aria-hidden="true" class="oshi-promo-sheet" id="oshiPlansModal"><div aria-labelledby="oshiPlansTitle" aria-modal="true" class="oshi-promo-dialog oshi-pass-dialog" role="dialog">
+<button aria-label="Close" class="oshi-close" id="oshiPlansClose" type="button">×</button>
+<div class="oshi-pass-heading"><span class="oshi-premium-badge oshi-pass-badge">♛ PREMIUM</span><h3 id="oshiPlansTitle"></h3><p data-o="planIntro"></p></div>
+<div aria-label="Premium demo pass" class="oshi-plan-cards oshi-pass-choices" role="group">
+<button aria-pressed="true" class="oshi-plan-card" data-plan="1" type="button"><strong data-o="plan1"></strong><span class="oshi-pass-price" data-o="price1"></span><small data-o="passBenefit1"></small></button>
+<button aria-pressed="false" class="oshi-plan-card" data-plan="3" type="button"><strong data-o="plan3"></strong><span class="oshi-pass-price" data-o="price3"></span><small data-o="passBenefit3"></small><em data-o="passSavings"></em></button>
+</div>
+<div aria-live="polite" class="oshi-pass-status" hidden="" id="oshiPassStatus"></div>
+<div class="oshi-plan-detail oshi-pass-benefits" id="oshiPlanDetail"></div>
+<div class="oshi-pass-counts" id="oshiPassCounts"></div>
+<div class="oshi-p41-comparison oshi-pass-comparison" id="oshiP41Comparison"></div>
+<button class="oshi-auto-btn oshi-pass-activate" data-o="demoActivate" id="oshiStartDemo" type="button"></button>
+<button class="oshi-pass-free" id="oshiP41Reset" type="button"></button>
+<p class="oshi-note-demo oshi-pass-disclaimer" data-o="planDisclaimer"></p>
+</div></div>
+<p class="flow-note" data-x="routeNotice">デモ版：訪問順は地点間の直線距離に基づく目安です。実際の移動時間や営業情報は反映されません。</p>
+</div></section>
+<section aria-hidden="true" class="flow-page" id="oshiStep06"><div class="flow-shell step06-shell"><div class="flow-top"><button class="flow-back" id="step06Back" type="button">← <span data-x="back">戻る</span></button><span class="flow-progress">05 / 05 · MY OSHI ROUTE</span></div><span class="flow-eyebrow step06-kicker">✦ STEP 05 · MY OSHI ROUTE</span><h2 class="flow-heading" id="step06Title">나의 <em>성지순례 코스</em> ✧</h2><p class="flow-sub" id="step06Intro">확정한 방문 순서를 언제든 다시 확인할 수 있어요.</p><div id="step06Contents"></div><div class="flow-actionbar step06-actions"><button class="pink-button" id="step06Edit" type="button">방문 순서 다시 편집</button><button class="outline-button" id="step06Delete" type="button">저장된 코스 삭제</button></div></div></section>
+</main>
+<footer class="footer"><b>推し道 · OSHIMICHI</b><br/>推しの足跡から、旅がはじまる。</footer>
+<script src="js/script-03.js"></script>
+<script src="js/script-04.js"></script>
+<script src="js/script-05.js"></script>
+<script src="js/script-06.js"></script>
+<script id="oshi-a3-business-hours-js" src="js/script-07.js"></script>
+
+<script src="js/script-08.js"></script>
+<script src="js/script-09.js"></script>
+<script src="js/script-10.js"></script>
+<script src="js/script-11.js"></script>
+<script src="js/script-12.js"></script>
+
+<script src="js/script-13.js"></script>
+
+<script src="js/script-14.js"></script>
+
+<script src="js/script-15.js"></script>
+
+<script src="js/script-16.js"></script>
+
+<script src="js/script-17.js"></script>
+\n
+<script src="js/script-18.js"></script>
+
+<script src="js/script-19.js"></script>
+
+
+
+<script id="oshi-step01-group-photo-cover-script" src="js/script-20.js"></script>
+
+
+<script id="oshi-twice-reference-photo-loader" src="js/script-21.js"></script>
+<script src="js/script-22.js"></script>
+<script src="js/script-23.js"></script>
+<script id="oshi-seventeen-venue-data" src="js/script-24.js"></script>
+<script id="oshi-ive-places-photos" src="js/script-25.js"></script>
+
+
+<script id="oshi-original-source-links-js" src="js/script-26.js"></script>
+<script src="js/script-27.js"></script>
+
+<script id="oshi-step45-polish-js" src="js/script-28.js"></script>
+<script id="oshi-step05-visit-motion-js" src="js/script-29.js"></script>
+
+
+<script id="oshi-step06-script" src="js/script-30.js"></script>
+
+<script id="oshi-monetization-js" src="js/script-31.js"></script>
+<script id="oshi-step05-gps-clarity-script" src="js/script-32.js"></script>
+<script id="oshi-b4-b7-language-state-guard" src="js/script-33.js"></script>
+<script id="oshi-shared-save-labels" src="js/script-34.js"></script>
+<script id="oshi-final-four-step-navigation" src="js/script-35.js"></script>
+<script id="oshi-step01-artist-expansion-translation" src="js/script-36.js"></script>
+<script src="js/script-37.js"></script>
+\n<script id="oshi-phase1-course-ux" src="js/script-38.js"></script>
+<script id="oshi-phase2-script" src="js/script-39.js"></script>
+<script id="oshi-phase3-enhance" src="js/script-40.js"></script>
+
+<script src="js/script-41.js"></script>
+<script id="oshi-phase4-2-coupon-code" src="js/script-42.js"></script>
+<script src="js/script-43.js"></script><script id="oshi-v6-script" src="js/script-44.js"></script>
+<script id="oshiV7Features" src="js/script-45.js"></script>
+<script src="js/script-46.js"></script><script id="oshi-v81-detail-polish-script" src="js/script-47.js"></script><script id="oshi-v82-polish-script" src="js/script-48.js"></script>
+<script id="oshi-v83-spot-top-reservation-script" src="js/script-49.js"></script>
+
+
+<script id="oshi-step03-gps-intro" src="js/script-50.js"></script>
+
+<script id="oshi-step03-card-accessibility-script" src="js/script-51.js"></script>
+
+<script id="oshi-premium-pass-refresh-script" src="js/script-52.js"></script>
+</body>
+</html>
